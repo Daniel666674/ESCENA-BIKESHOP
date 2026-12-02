@@ -11072,5 +11072,19 @@ window.ESCENA_AUDIT = [
    "kit-de-trinquetes-optimus-v1"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-02T17:38:03.248Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "5 productos editados",
+  "created": [],
+  "edited": [
+   "rin-federal-stance-xl-negro",
+   "stem-s-m-enduro-morado",
+   "stem-s-m-enduro-cromada",
+   "stem-s-m-enduro-cobre",
+   "stem-s-m-enduro-gris"
+  ],
+  "deleted": []
  }
 ];
