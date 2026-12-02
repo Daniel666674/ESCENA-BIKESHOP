@@ -11086,5 +11086,17 @@ window.ESCENA_AUDIT = [
    "stem-s-m-enduro-gris"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-02T17:42:10.223Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "3 productos editados",
+  "created": [],
+  "edited": [
+   "bielas-cult-hawk-cromada",
+   "kit-hardware-bielas-negro",
+   "manzana-federal-motion"
+  ],
+  "deleted": []
  }
 ];
