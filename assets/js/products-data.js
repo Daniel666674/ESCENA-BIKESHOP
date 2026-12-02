@@ -8,6 +8,7 @@ window.ESCENA_PRODUCTS = [
   "sku": "TMN-SNA-002",
   "units": 1,
   "imgFit": "cover",
+  "imgPos": "100% 50%",
   "sizes": [
    {
     "label": "9.4\"",
