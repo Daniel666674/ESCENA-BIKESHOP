@@ -11098,5 +11098,16 @@ window.ESCENA_AUDIT = [
    "manzana-federal-motion"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-02T17:43:13.074Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "2 productos editados",
+  "created": [],
+  "edited": [
+   "freecoaster-alienation-venus-negro",
+   "cassette-alienation-iluminati-negro"
+  ],
+  "deleted": []
  }
 ];
