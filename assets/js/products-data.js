@@ -1,5 +1,25 @@
 window.ESCENA_PRODUCTS = [
  {
+  "n": "Timon Snafu Noa Cromado",
+  "brand": "Snafu",
+  "cat": "manubrios",
+  "spec": "",
+  "price": 440000,
+  "sku": "TMN-SNA-002",
+  "units": 1,
+  "imgFit": "cover",
+  "sizes": [
+   {
+    "label": "9.4\"",
+    "units": 1,
+    "price": 440000
+   }
+  ],
+  "slug": "timon-snafu-noa-cromado",
+  "order": 90,
+  "img": "assets/img/products/timon-snafu-noa-cromado-mx6ipx4uyn4l.jpg?v=1796239669013"
+ },
+ {
   "n": "Timon Snafu Noa Negro",
   "brand": "Snafu",
   "cat": "manubrios",
@@ -1071,7 +1091,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "timon-federal-bruno-v3-negro",
-  "order": 110,
+  "order": 120,
   "img": "assets/img/products/timon-federal-bruno-v3-negro-mwdxxfc7afnd.jpg?v=1794511694149"
  },
  {
@@ -1091,7 +1111,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "timon-tall-order-180-negro",
-  "order": 140,
+  "order": 150,
   "img": "assets/img/products/timon-tall-order-180-negro-mwdxcanva3h0.jpg?v=1794510710721"
  },
  {
@@ -1174,7 +1194,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "timon-s-m-hoder-negro",
-  "order": 190,
+  "order": 200,
   "img": "assets/img/products/timon-s-m-hoder-negro-mw44l0dssxy6.jpg?v=1793918210531"
  },
  {
@@ -1194,7 +1214,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "timon-s-m-hoder-dorado",
-  "order": 180,
+  "order": 190,
   "img": "assets/img/products/timon-s-m-hoder-dorado-mw44l23n8ens.jpg?v=1793918212370"
  },
  {
@@ -1214,7 +1234,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "timon-s-m-perfect-10-industrial",
-  "order": 170,
+  "order": 180,
   "img": "assets/img/products/timon-s-m-perfect-10-industrial-mw42yq2ium8r.jpg?v=1793915491002"
  },
  {
@@ -1234,7 +1254,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "timon-s-m-perfect-10-negro",
-  "order": 160,
+  "order": 170,
   "img": "assets/img/products/timon-s-m-perfect-10-negro-mw42yrp6tlec.jpg?v=1793915492918"
  },
  {
@@ -1284,7 +1304,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "timon-stolen-roll-cromado",
-  "order": 150,
+  "order": 160,
   "img": "assets/img/products/timon-stolen-roll-cromado-mw3snobj6yys.jpg?v=1793898180949"
  },
  {
@@ -1314,7 +1334,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "timon-stolen-roll-negro",
-  "order": 130,
+  "order": 140,
   "img": "assets/img/products/timon-stolen-roll-negro-mw3sf0htna0q.jpg?v=1793897775719"
  },
  {
@@ -2994,7 +3014,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "timon-merritt-slaughter-4pc-negro",
-  "order": 90,
+  "order": 100,
   "img": "assets/img/products/timon-merritt-slaughter-4pc-negro-mue04z0fal11.jpg?v=1792523555864"
  },
  {
@@ -7266,7 +7286,7 @@ window.ESCENA_PRODUCTS = [
    ]
   },
   "slug": "timon-federal-assaut",
-  "order": 100,
+  "order": 110,
   "img": "assets/img/products/timon-federal-assaut.jpg?v=1792523555864"
  },
  {
@@ -7289,7 +7309,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "timon-colony-rick-4-piezas",
-  "order": 120,
+  "order": 130,
   "img": "assets/img/products/timon-colony-rick-4-piezas.jpg?v=1792523555864"
  },
  {
@@ -7457,7 +7477,7 @@ window.ESCENA_PRODUCTS = [
     1
    ]
   },
-  "order": 230,
+  "order": 240,
   "img": "assets/img/products/timon-gw-gorila-4pc-negro-2.jpg?v=1792523555864"
  },
  {
@@ -7505,7 +7525,7 @@ window.ESCENA_PRODUCTS = [
     2
    ]
   },
-  "order": 200,
+  "order": 210,
   "img": "assets/img/products/timon-gw-destructor-tornasol.jpg?v=1792523555864"
  },
  {
@@ -10797,7 +10817,7 @@ window.ESCENA_PRODUCTS = [
     "units": 0
    }
   ],
-  "order": 210,
+  "order": 220,
   "img": "assets/img/products/manubrio-cromoly-negro-03.jpg?v=1792523555864"
  },
  {
@@ -10815,7 +10835,7 @@ window.ESCENA_PRODUCTS = [
     "units": 0
    }
   ],
-  "order": 220,
+  "order": 230,
   "img": "assets/img/products/manubrio-cromoly-negro-04-mt8wbjgs18xl.jpg?v=1792523555864"
  }
 ];
