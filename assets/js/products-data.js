@@ -3939,11 +3939,11 @@ window.ESCENA_PRODUCTS = [
   "spec": "",
   "price": 160000,
   "sku": "LLA-CLT-001",
-  "units": 3,
+  "units": 2,
   "sizes": [
    {
     "label": "2.40\"",
-    "units": 3,
+    "units": 2,
     "price": 160000
    }
   ],
@@ -8985,7 +8985,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Pivotal • Negro",
   "price": 160000,
   "sku": "SIL-FIT-001",
-  "units": 1,
+  "units": 0,
   "imgs": [
    "assets/img/products/silla-pivotal-fitbikeco-negra.jpg?v=1792523555864",
    "assets/img/products/silla-pivotal-fitbikeco-negra-2.jpg?v=1792523555864",
