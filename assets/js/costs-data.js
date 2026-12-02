@@ -508,6 +508,6 @@ window.ESCENA_COSTS = {
  "stem-shadow-ravager-cromada": 160000,
  "stem-gw-elite-negra": 44000,
  "conix-federal-h24-cromada": 40000,
- "timon-snafu-noa-negro": 344000,
+ "timon-snafu-noa-negro": 352000,
  "timon-snafu-noa-cromado": 352000
 };
