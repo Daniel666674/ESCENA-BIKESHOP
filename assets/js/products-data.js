@@ -6108,7 +6108,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Delantero • Cromado • Carcasa Aluminio 6061-T6 • Eje Chromoly Hembra • Rodamientos Sellados 6002-2RS • Pernos Hembra 10mm • 36H",
   "price": 300000,
   "sku": "MZD-FED-001",
-  "units": 1,
+  "units": 0,
   "imgPos": "50% 50%",
   "slug": "manzana-federal-motion",
   "imgs": [
@@ -6118,7 +6118,8 @@ window.ESCENA_PRODUCTS = [
   "colors": [
    {
     "label": "Cromada",
-    "units": 1
+    "units": 1,
+    "price": 300000
    }
   ],
   "order": 60,
@@ -7043,7 +7044,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "",
   "price": 890000,
   "sku": "BIE-CLT-001",
-  "units": 3,
+  "units": 2,
   "imgs": [
    "assets/img/products/bielas-cult-hawk-cromada.jpg?v=1792523555864",
    "assets/img/products/bielas-cult-hawk-cromada.jpg?v=1792523555864",
@@ -7052,7 +7053,8 @@ window.ESCENA_PRODUCTS = [
   "sizes": [
    {
     "label": "165mm",
-    "units": 3
+    "units": 2,
+    "price": 890000
    }
   ],
   "slug": "bielas-cult-hawk-cromada",
