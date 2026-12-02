@@ -11157,5 +11157,16 @@ window.ESCENA_AUDIT = [
    "timon-merritt-slaughter-4pc-negro"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-02T19:36:43.792Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "2 productos editados, 1 foto subida",
+  "created": [],
+  "edited": [
+   "timon-snafu-noa-negro",
+   "timon-snafu-noa-cromado"
+  ],
+  "deleted": []
  }
 ];
