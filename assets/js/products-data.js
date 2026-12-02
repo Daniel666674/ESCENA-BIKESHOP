@@ -3447,11 +3447,11 @@ window.ESCENA_PRODUCTS = [
   "spec": "Centro MID - Rodamiento Sellado - Incluye buje y arandelas - 22mm",
   "price": 140000,
   "sku": "CJC-FND-001",
-  "units": 2,
+  "units": 0,
   "sizes": [
    {
     "label": "22mm",
-    "units": 2
+    "units": 0
    }
   ],
   "imgFit": "cover",
