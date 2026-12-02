@@ -11217,5 +11217,43 @@ window.ESCENA_AUDIT = [
    "cana-cult-salvation-v4-negra-topload"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-02T20:11:19.707Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto nuevo, 27 productos editados, 1 foto subida",
+  "created": [
+   "stem-snafu-tornasol-top-load"
+  ],
+  "edited": [
+   "stem-gw-elite-negra",
+   "stem-sunday-freeze-negra",
+   "stem-fiend-mills-fl-cromada",
+   "cana-shadow-finest-negra-topload",
+   "cana-odyssey-cfl3",
+   "cana-federal-front-load-negra",
+   "federal-stem-plata",
+   "stem-shadow-ravager-cromada",
+   "cana-shadow-ravage-topload",
+   "mutanty-savage-v2-stem-plata",
+   "cana-shadow-chula-48mm",
+   "stem-shadow-chula-cromada",
+   "bsd-stem-negro",
+   "stem-volume-staple-morada",
+   "stem-volume-staple-negro",
+   "stem-kink-track-negro",
+   "stem-kink-track-cromada",
+   "stem-plata-pulido",
+   "cana-volume-bison-frontload",
+   "cana-volume-bison-negra-frontload",
+   "stem-profile-racing-acoustic-negra",
+   "stem-s-m-enduro-cromada",
+   "stem-s-m-enduro-cobre",
+   "stem-s-m-enduro-gris",
+   "stem-s-m-enduro-morado",
+   "cana-s-m-enduro-40mm-negra",
+   "stem-cult-salvation-cromada"
+  ],
+  "deleted": []
  }
 ];
