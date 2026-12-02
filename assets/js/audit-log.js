@@ -11109,5 +11109,17 @@ window.ESCENA_AUDIT = [
    "cassette-alienation-iluminati-negro"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-02T17:51:16.588Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "3 productos editados",
+  "created": [],
+  "edited": [
+   "llanta-cult-fast-loose-negra-2-40",
+   "silla-pivotal-fitbikeco-negra",
+   "madero-skate-terror"
+  ],
+  "deleted": []
  }
 ];
