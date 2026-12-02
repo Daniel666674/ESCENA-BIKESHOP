@@ -11168,5 +11168,15 @@ window.ESCENA_AUDIT = [
    "timon-snafu-noa-cromado"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-02T19:43:19.603Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto editado",
+  "created": [],
+  "edited": [
+   "timon-snafu-noa-cromado"
+  ],
+  "deleted": []
  }
 ];
