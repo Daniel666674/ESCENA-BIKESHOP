@@ -96,27 +96,27 @@ window.ESCENA_PRODUCTS = [
   "n": "Stem S&M Enduro Morado",
   "brand": "S&M",
   "cat": "stems",
-  "spec": "",
+  "spec": "Carga Superior Alcance: 40mm Altura: 34 mm DIÁMETRO DE SUJECIÓN: 22,2 mm PESO: 331,7 g (11,7 oz)",
   "price": 350000,
   "sku": "CAN-SNM-004",
-  "units": 0,
+  "units": 1,
   "imgFit": "cover",
   "sizes": [
    {
     "label": "40mm",
-    "units": 0,
+    "units": 1,
     "price": 350000
    }
   ],
   "slug": "stem-s-m-enduro-morado",
-  "order": 130,
+  "order": 100,
   "img": "assets/img/products/stem-s-m-enduro-morado-mwsej19mtla0.jpg?v=1795386102573"
  },
  {
   "n": "Stem S&M Enduro Cromada",
   "brand": "S&M",
   "cat": "stems",
-  "spec": "",
+  "spec": "Carga Superior Alcance: 40mm Altura: 34 mm DIÁMETRO DE SUJECIÓN: 22,2 mm PESO: 331,7 g (11,7 oz)",
   "price": 350000,
   "sku": "CAN-SNM-003",
   "units": 1,
@@ -129,7 +129,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "stem-s-m-enduro-cromada",
-  "order": 120,
+  "order": 130,
   "img": "assets/img/products/stem-s-m-enduro-cromada-mwsecj7s4jeo.jpg?v=1795385802502"
  },
  {
@@ -149,7 +149,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "stem-s-m-enduro-cobre",
-  "order": 110,
+  "order": 120,
   "img": "assets/img/products/stem-s-m-enduro-cobre-mwse43xy96jc.jpg?v=1795385406248"
  },
  {
@@ -169,7 +169,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "stem-s-m-enduro-gris",
-  "order": 100,
+  "order": 110,
   "img": "assets/img/products/stem-s-m-enduro-gris-mwsecnbaj8ip.jpg?v=1795385805434"
  },
  {
@@ -854,7 +854,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Aluminio 6066 Doble pared Costura soldada 36 hoyos 15 mm de alto 40 mm de ancho Distancia entre ejes: 394 mm  peso 0,524 kg/18,5 onzas",
   "price": 350000,
   "sku": "RIN-FED-002",
-  "units": 2,
+  "units": 0,
   "imgFit": "cover",
   "slug": "rin-federal-stance-xl-negro",
   "order": 20,
