@@ -11121,5 +11121,15 @@ window.ESCENA_AUDIT = [
    "madero-skate-terror"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-02T18:13:03.211Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto editado",
+  "created": [],
+  "edited": [
+   "cajas-de-centro-fiend-ransom-cromada-22mm"
+  ],
+  "deleted": []
  }
 ];
