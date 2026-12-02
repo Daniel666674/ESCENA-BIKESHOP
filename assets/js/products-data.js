@@ -3163,7 +3163,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "",
   "price": 720000,
   "sku": "MZT-ALI-001",
-  "units": 2,
+  "units": 1,
   "imgFit": "cover",
   "imgs": [
    "assets/img/products/freecoaster-alienation-venus-negro-mubtzsosuo79.jpg?v=1792523555864",
@@ -3172,11 +3172,13 @@ window.ESCENA_PRODUCTS = [
   "colors": [
    {
     "label": "Derecho",
-    "units": 2
+    "units": 1,
+    "price": 720000
    },
    {
     "label": "Izquierdo",
-    "units": 0
+    "units": 0,
+    "price": 720000
    }
   ],
   "slug": "freecoaster-alienation-venus-negro",
