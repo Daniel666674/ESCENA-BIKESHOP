@@ -6658,7 +6658,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Goma · 165mm · 32mm · incluye Tapon",
   "price": 50000,
   "sku": "GRP-ANM-001",
-  "units": 1,
+  "units": 0,
   "imgs": [
    "assets/img/products/grips-animal-edwin-v2.jpg?v=1792523555864",
    "assets/img/products/grips-animal-edwin-v2-2.jpg?v=1792523555864",
@@ -6667,7 +6667,7 @@ window.ESCENA_PRODUCTS = [
   "colors": [
    {
     "label": "Verde",
-    "units": 1
+    "units": 0
    },
    {
     "label": "Negro",
@@ -6710,23 +6710,23 @@ window.ESCENA_PRODUCTS = [
   "spec": "Goma · 165mm · 30mm · Incluye tapon",
   "price": 20000,
   "sku": "GRP-ONT-001",
-  "units": 85,
+  "units": 26,
   "imgs": [
-   "assets/img/products/grips-ontrail-yeti.jpg?v=1792523555864",
-   "assets/img/products/grips-ontrail-yeti-2.jpg?v=1792523555864",
    "assets/img/products/grips-ontrail-yeti-3.jpg?v=1792523555864",
-   "assets/img/products/grips-ontrail-yeti-4.jpg?v=1792523555864",
    "assets/img/products/grips-ontrail-yeti-5.jpg?v=1792523555864",
+   "assets/img/products/grips-ontrail-yeti-2.jpg?v=1792523555864",
+   "assets/img/products/grips-ontrail-yeti.jpg?v=1792523555864",
+   "assets/img/products/grips-ontrail-yeti-4.jpg?v=1792523555864",
    "assets/img/products/grips-ontrail-yeti-6.jpg?v=1792523555864"
   ],
   "colors": [
    {
     "label": "Negro",
-    "units": 20
+    "units": 0
    },
    {
     "label": "Rojo",
-    "units": 15
+    "units": 2
    },
    {
     "label": "Gris",
@@ -6734,11 +6734,11 @@ window.ESCENA_PRODUCTS = [
    },
    {
     "label": "Azul",
-    "units": 15
+    "units": 3
    },
    {
     "label": "Cafe",
-    "units": 15
+    "units": 1
    },
    {
     "label": "Naranja",
@@ -6747,23 +6747,26 @@ window.ESCENA_PRODUCTS = [
   ],
   "slug": "grips-ontrail-yeti",
   "imgColorMap": {
-   "Negro": [
+   "Gris": [
     0
    ],
-   "Azul": [
+   "Rojo": [
     1
    ],
-   "Gris": [
+   "Azul": [
     2
    ],
-   "Rojo": [
+   "Negro": [
+    3
+   ],
+   "Naranja": [
     4
    ],
    "Cafe": [
     5
    ]
   },
-  "img": "assets/img/products/grips-ontrail-yeti.jpg?v=1792523555864"
+  "img": "assets/img/products/grips-ontrail-yeti-3.jpg?v=1792523555864"
  },
  {
   "n": "Grips STL Y2",
@@ -6772,7 +6775,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Goma · 180mm · 32mm ·  Incluye tapon",
   "price": 25000,
   "sku": "GRP-STL-002",
-  "units": 18,
+  "units": 12,
   "imgs": [
    "assets/img/products/grips-stl-y2.jpg?v=1792523555864",
    "assets/img/products/grips-stl-y2-2.jpg?v=1792523555864",
@@ -6785,11 +6788,11 @@ window.ESCENA_PRODUCTS = [
   "colors": [
    {
     "label": "Morado/Negro",
-    "units": 1
+    "units": 4
    },
    {
     "label": "Aqua/Negro",
-    "units": 5
+    "units": 0
    },
    {
     "label": "Negro/Blanco",
@@ -6797,10 +6800,10 @@ window.ESCENA_PRODUCTS = [
    },
    {
     "label": "Rojo/Negro",
-    "units": 4
+    "units": 0
    },
    {
-    "label": "Azul/blnaco",
+    "label": "Azul/blanco",
     "units": 2
    },
    {
@@ -6822,9 +6825,6 @@ window.ESCENA_PRODUCTS = [
    "Multicolor": [
     2
    ],
-   "Azul/blnaco": [
-    3
-   ],
    "Rojo/Negro": [
     4
    ],
@@ -6845,7 +6845,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Goma · 165mm · 32mm · incluye Tapon",
   "price": 45000,
   "sku": "GRP-STR-001",
-  "units": 3,
+  "units": 0,
   "slug": "grips-stranger-piston",
   "img": "assets/img/products/grips-stranger-piston.jpg?v=1792523555864"
  },
@@ -7004,39 +7004,43 @@ window.ESCENA_PRODUCTS = [
   "spec": "Goma · 170mm · 31mm ·  insignia de Michael Harkous",
   "price": 50000,
   "sku": "GRP-PRM-001",
-  "units": 11,
+  "units": 5,
   "imgs": [
-   "assets/img/products/grips-primo-cali.jpg?v=1792523555864",
    "assets/img/products/grips-primo-cali-2.jpg?v=1792523555864",
    "assets/img/products/grips-primo-cali-3.jpg?v=1792523555864",
+   "assets/img/products/grips-primo-cali.jpg?v=1792523555864",
    "assets/img/products/grips-primo-cali-4.jpg?v=1792523555864"
   ],
   "colors": [
    {
     "label": "Negro",
-    "units": 6
+    "units": 0,
+    "price": 50000
    },
    {
     "label": "Verde Militar",
-    "units": 3
+    "units": 3,
+    "price": 50000
    },
    {
     "label": "Azul",
-    "units": 2
+    "units": 2,
+    "price": 50000
    },
    {
     "label": "Aqua",
-    "units": 0
+    "units": 0,
+    "price": 50000
    }
   ],
   "imgColorMap": {
-   "Negro": [
+   "Azul": [
     0
    ],
-   "Azul": [
+   "Verde Militar": [
     1
    ],
-   "Verde Militar": [
+   "Negro": [
     2
    ],
    "Aqua": [
@@ -7044,7 +7048,7 @@ window.ESCENA_PRODUCTS = [
    ]
   },
   "slug": "grips-primo-cali",
-  "img": "assets/img/products/grips-primo-cali.jpg?v=1792523555864"
+  "img": "assets/img/products/grips-primo-cali-2.jpg?v=1792523555864"
  },
  {
   "n": "Bielas Optimus medusa Derecha 8T Cromada",
@@ -7107,7 +7111,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "",
   "price": 890000,
   "sku": "BIE-CLT-001",
-  "units": 2,
+  "units": 0,
   "imgs": [
    "assets/img/products/bielas-cult-hawk-cromada.jpg?v=1792523555864",
    "assets/img/products/bielas-cult-hawk-cromada.jpg?v=1792523555864",
@@ -7116,8 +7120,7 @@ window.ESCENA_PRODUCTS = [
   "sizes": [
    {
     "label": "165mm",
-    "units": 2,
-    "price": 890000
+    "units": 0
    }
   ],
   "slug": "bielas-cult-hawk-cromada",
@@ -8890,33 +8893,33 @@ window.ESCENA_PRODUCTS = [
   "spec": "Goma · 153mm · Flangeless · nervadura tetraédrica",
   "price": 50000,
   "sku": "GRP-FND-001",
-  "units": 4,
+  "units": 1,
   "imgs": [
-   "assets/img/products/grips-fiend-palmere.jpg?v=1792523555864",
-   "assets/img/products/grips-fiend-palmere-2.jpg?v=1792523555864"
+   "assets/img/products/grips-fiend-palmere-2.jpg?v=1792523555864",
+   "assets/img/products/grips-fiend-palmere.jpg?v=1792523555864"
   ],
   "colors": [
    {
     "label": "Negro",
-    "units": 4,
+    "units": 0,
     "price": 50000
    },
    {
     "label": "Morado",
-    "units": 0,
+    "units": 1,
     "price": 50000
    }
   ],
   "order": 20,
   "imgColorMap": {
-   "Negro": [
+   "Morado": [
     0
    ],
-   "Morado": [
+   "Negro": [
     1
    ]
   },
-  "img": "assets/img/products/grips-fiend-palmere.jpg?v=1792523555864"
+  "img": "assets/img/products/grips-fiend-palmere-2.jpg?v=1792523555864"
  },
  {
   "slug": "grips-federal-command-negro",
@@ -8926,7 +8929,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Goma · 168mm · 32mm · acanalado multidireccional",
   "price": 50000,
   "sku": "GRP-FED-001",
-  "units": 2,
+  "units": 0,
   "order": 100,
   "img": "assets/img/products/grips-federal-command-negro.jpg?v=1792523555864"
  },
@@ -10248,7 +10251,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Goma · Rojo/Blanco splash",
   "price": 50000,
   "sku": "FIEND-PUNOS-ROJO-BLANCO",
-  "units": 3,
+  "units": 4,
   "order": 30,
   "imgs": [
    "assets/img/products/fiend-punos-rojo-blanco.jpg?v=1792523555864",
@@ -10258,18 +10261,15 @@ window.ESCENA_PRODUCTS = [
   "colors": [
    {
     "label": "Negro",
-    "units": 3,
-    "price": 50000
+    "units": 4
    },
    {
     "label": "Negro/Translucido",
-    "units": 0,
-    "price": 50000
+    "units": 0
    },
    {
     "label": "Rojo/Translucido",
-    "units": 0,
-    "price": 50000
+    "units": 0
    }
   ],
   "imgColorMap": {
