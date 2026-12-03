@@ -11266,5 +11266,23 @@ window.ESCENA_AUDIT = [
    "manzana-delantera-primo-balance"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-03T20:56:55.111Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "9 productos editados",
+  "created": [],
+  "edited": [
+   "grips-fiend-palmere",
+   "fiend-punos-rojo-blanco",
+   "grips-federal-command-negro",
+   "grips-animal-edwin-v2",
+   "grips-primo-cali",
+   "grips-stranger-piston",
+   "grips-stl-y2",
+   "grips-ontrail-yeti",
+   "bielas-cult-hawk-cromada"
+  ],
+  "deleted": []
  }
 ];
