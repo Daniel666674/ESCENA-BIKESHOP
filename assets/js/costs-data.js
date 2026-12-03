@@ -511,5 +511,8 @@ window.ESCENA_COSTS = {
  "timon-snafu-noa-negro": 352000,
  "timon-snafu-noa-cromado": 352000,
  "stem-snafu-v2-negra": 288000,
- "stem-snafu-tornasol-top-load": 315000
+ "stem-snafu-tornasol-top-load": 315000,
+ "plato-snafu-ola-tornasol-28t": 224000,
+ "plato-snafu-ola-negro": 200000,
+ "plato-snafu-ola-cromado-28t": 200000
 };
