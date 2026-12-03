@@ -11294,5 +11294,28 @@ window.ESCENA_AUDIT = [
    "cadena-tall-order-cromada-510"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-03T21:23:36.004Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto nuevo, 12 productos editados, 1 foto subida",
+  "created": [
+   "plato-snafu-ola-cromado-28t"
+  ],
+  "edited": [
+   "plato-snafu-ola-tornasol-28t",
+   "plato-gw-corona-negro",
+   "plato-gw-corona-negro-2",
+   "plato-gw-kl215-negro",
+   "plato-trueno-exotic-tornasol",
+   "plato-xposure-infinity-25t",
+   "plato-federal-logo-guard-28t",
+   "plato-trueno-exotic",
+   "plato-mutanty-diamond-negro-28t",
+   "plato-fate-guardia-negro-28t",
+   "plato-mutanty-diamond-cromado-28t",
+   "plato-snafu-ola-negro"
+  ],
+  "deleted": []
  }
 ];
