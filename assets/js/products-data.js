@@ -7677,7 +7677,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Diseño nuevo y ajustado Materiales de primera calidad Lona y sintético Spadex",
   "price": 75000,
   "sku": "GUA-MUT-005",
-  "units": 4,
+  "units": 1,
   "imgs": [
    "assets/img/products/guantes-mutanty-venom-negro.jpg?v=1792523555864",
    "assets/img/products/guantes-mutanty-venom-negro-2.jpg?v=1792523555864",
@@ -7686,19 +7686,23 @@ window.ESCENA_PRODUCTS = [
   "sizes": [
    {
     "label": "S",
-    "units": 1
+    "units": 1,
+    "price": 75000
    },
    {
     "label": "M",
-    "units": 1
+    "units": 0,
+    "price": 75000
    },
    {
     "label": "L",
-    "units": 1
+    "units": 0,
+    "price": 75000
    },
    {
     "label": "XL",
-    "units": 1
+    "units": 0,
+    "price": 75000
    }
   ],
   "slug": "guantes-mutanty-venom-negro",
@@ -7712,7 +7716,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Diseño nuevo y ajustado Materiales de primera calidad Lona y sintético Spadex",
   "price": 75000,
   "sku": "GUA-MUT-004",
-  "units": 4,
+  "units": 1,
   "imgs": [
    "assets/img/products/guantes-mutanty-venom-vinotinto.jpg?v=1792523555864",
    "assets/img/products/guantes-mutanty-venom-vinotinto-2.jpg?v=1792523555864",
@@ -7721,19 +7725,23 @@ window.ESCENA_PRODUCTS = [
   "sizes": [
    {
     "label": "S",
-    "units": 1
+    "units": 0,
+    "price": 75000
    },
    {
     "label": "M",
-    "units": 1
+    "units": 1,
+    "price": 75000
    },
    {
     "label": "L",
-    "units": 1
+    "units": 0,
+    "price": 75000
    },
    {
     "label": "XL",
-    "units": 1
+    "units": 0,
+    "price": 75000
    }
   ],
   "slug": "guantes-mutanty-venom-vinotinto",
@@ -7747,7 +7755,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Diseño nuevo y ajustado Materiales de primera calidad Lona y sintético Spadex",
   "price": 75000,
   "sku": "GUA-MUT-003",
-  "units": 4,
+  "units": 0,
   "imgs": [
    "assets/img/products/guantes-mutanty-venom-verde-militar.jpg?v=1792523555864",
    "assets/img/products/guantes-mutanty-venom-verde-militar-2.jpg?v=1792523555864",
@@ -7756,19 +7764,23 @@ window.ESCENA_PRODUCTS = [
   "sizes": [
    {
     "label": "S",
-    "units": 1
+    "units": 0,
+    "price": 75000
    },
    {
     "label": "M",
-    "units": 1
+    "units": 0,
+    "price": 75000
    },
    {
     "label": "L",
-    "units": 1
+    "units": 0,
+    "price": 75000
    },
    {
     "label": "XL",
-    "units": 1
+    "units": 0,
+    "price": 75000
    }
   ],
   "slug": "guantes-mutanty-venom-verde-militar",
@@ -7782,7 +7794,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Diseño nuevo y ajustado Materiales de primera calidad Lona y sintético Spadex",
   "price": 75000,
   "sku": "GUA-MUT-002",
-  "units": 4,
+  "units": 3,
   "imgs": [
    "assets/img/products/guantes-mutanty-venom-collage.jpg?v=1792523555864",
    "assets/img/products/guantes-mutanty-venom-collage-2.jpg?v=1792523555864",
@@ -7791,19 +7803,23 @@ window.ESCENA_PRODUCTS = [
   "sizes": [
    {
     "label": "S",
-    "units": 1
+    "units": 1,
+    "price": 75000
    },
    {
     "label": "M",
-    "units": 1
+    "units": 2,
+    "price": 75000
    },
    {
     "label": "L",
-    "units": 1
+    "units": 0,
+    "price": 75000
    },
    {
     "label": "XL",
-    "units": 1
+    "units": 0,
+    "price": 75000
    }
   ],
   "slug": "guantes-mutanty-venom-collage",
@@ -7830,15 +7846,15 @@ window.ESCENA_PRODUCTS = [
    },
    {
     "label": "M",
-    "units": 1
+    "units": 3
    },
    {
     "label": "L",
-    "units": 1
+    "units": 0
    },
    {
     "label": "XL",
-    "units": 1
+    "units": 0
    }
   ],
   "slug": "guantes-mutanty-venom-zoom",
