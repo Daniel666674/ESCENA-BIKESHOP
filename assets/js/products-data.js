@@ -4481,7 +4481,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "",
   "price": 75000,
   "sku": "CAD-TAL-001",
-  "units": 5,
+  "units": 0,
   "imgs": [
    "assets/img/products/cadena-tall-order-cromada-510-mtw4gbzpnqu0.jpg?v=1792523555864",
    "assets/img/products/cadena-tall-order-cromada-510-mtg1gctei92f.jpg?v=1792523555864",
