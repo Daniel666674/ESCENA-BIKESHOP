@@ -5735,7 +5735,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "",
   "price": 270000,
   "sku": "MZD-PRM-002",
-  "units": 1,
+  "units": 0,
   "slug": "manzana-delantera-primo-balance",
   "order": 110,
   "img": "assets/img/products/manzana-delantera-primo-balance-mt93b5l7in31.jpg?v=1792523555864"
@@ -6181,7 +6181,7 @@ window.ESCENA_PRODUCTS = [
   "colors": [
    {
     "label": "Cromada",
-    "units": 1,
+    "units": 0,
     "price": 300000
    }
   ],
