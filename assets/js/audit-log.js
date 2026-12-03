@@ -11332,5 +11332,15 @@ window.ESCENA_AUDIT = [
    "guantes-gw-largos-full-reflective"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-03T21:48:54.294Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto nuevo, 1 foto subida",
+  "created": [
+   "guantes-gw-largo-ak1-negro"
+  ],
+  "edited": [],
+  "deleted": []
  }
 ];
