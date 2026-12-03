@@ -11342,5 +11342,15 @@ window.ESCENA_AUDIT = [
   ],
   "edited": [],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-03T22:54:54.021Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto nuevo, 1 foto subida",
+  "created": [
+   "guantes-largo-camo-full-gw"
+  ],
+  "edited": [],
+  "deleted": []
  }
 ];
