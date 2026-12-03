@@ -1,5 +1,39 @@
 window.ESCENA_PRODUCTS = [
  {
+  "n": "Guantes Largo Camo Full GW",
+  "brand": "GW",
+  "cat": "guantes",
+  "spec": "uero sintético en palma para alta resistencia, durabilidad y transpiración. Toalla suave en pulgar. Espuma / Gel cortado y ubicado de acuerdo a la anatomía de la mano. Cierre en velcro. Pantalla táctil compatible con el dedo índice y el pulgar. Guantes de ciclismo GW dedo largo. Guantes para bicicleta de hombre y mujer. Ideal para   mtb, ruta, y bmx. Materiales: 20% Polyester, 30% Nylon, 30% Poliuretano, 20% Elastano. Color: Gris.",
+  "price": 59000,
+  "sku": "GUA-GWB-002",
+  "units": 1,
+  "imgFit": "cover",
+  "sizes": [
+   {
+    "label": "S",
+    "units": 0,
+    "price": 59000
+   },
+   {
+    "label": "M",
+    "units": 1,
+    "price": 59000
+   },
+   {
+    "label": "L",
+    "units": 0,
+    "price": 59000
+   },
+   {
+    "label": "XL",
+    "units": 0,
+    "price": 59000
+   }
+  ],
+  "slug": "guantes-largo-camo-full-gw",
+  "img": "assets/img/products/guantes-largo-camo-full-gw-mx85jv7nbnn9.jpg?v=1796338483924"
+ },
+ {
   "n": "Guantes Gw Largo Ak1 Negro",
   "brand": "GW",
   "cat": "guantes",
