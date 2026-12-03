@@ -514,5 +514,6 @@ window.ESCENA_COSTS = {
  "stem-snafu-tornasol-top-load": 315000,
  "plato-snafu-ola-tornasol-28t": 224000,
  "plato-snafu-ola-negro": 200000,
- "plato-snafu-ola-cromado-28t": 200000
+ "plato-snafu-ola-cromado-28t": 200000,
+ "guantes-gw-largo-ak1-negro": 38400
 };
