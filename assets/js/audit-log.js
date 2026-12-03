@@ -11284,5 +11284,15 @@ window.ESCENA_AUDIT = [
    "bielas-cult-hawk-cromada"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-03T20:59:18.365Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto editado",
+  "created": [],
+  "edited": [
+   "cadena-tall-order-cromada-510"
+  ],
+  "deleted": []
  }
 ];
