@@ -1,5 +1,29 @@
 window.ESCENA_PRODUCTS = [
  {
+  "n": "Guantes Gw Largo Ak1 Negro",
+  "brand": "GW",
+  "cat": "guantes",
+  "spec": "",
+  "price": 48000,
+  "sku": "PZA-GWB-001",
+  "units": 3,
+  "imgFit": "cover",
+  "slug": "guantes-gw-largo-ak1-negro",
+  "sizes": [
+   {
+    "label": "S",
+    "units": 1,
+    "price": 48000
+   },
+   {
+    "label": "M",
+    "units": 2,
+    "price": 48000
+   }
+  ],
+  "img": "assets/img/products/guantes-gw-largo-ak1-negro-mx835td2acy6.jpg?v=1796334471621"
+ },
+ {
   "n": "Plato Snafu Ola Cromado 28T",
   "brand": "Snafu",
   "cat": "pinones",
