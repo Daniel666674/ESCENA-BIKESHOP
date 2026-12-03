@@ -11317,5 +11317,20 @@ window.ESCENA_AUDIT = [
    "plato-snafu-ola-negro"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-03T21:32:15.483Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "6 productos editados",
+  "created": [],
+  "edited": [
+   "guantes-mutanty-venom-negro",
+   "guantes-mutanty-venom-vinotinto",
+   "guantes-mutanty-venom-verde-militar",
+   "guantes-mutanty-venom-collage",
+   "guantes-mutanty-venom-zoom",
+   "guantes-gw-largos-full-reflective"
+  ],
+  "deleted": []
  }
 ];
