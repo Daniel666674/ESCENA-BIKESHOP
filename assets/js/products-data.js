@@ -1,5 +1,64 @@
 window.ESCENA_PRODUCTS = [
  {
+  "n": "Plato Snafu Ola Cromado 28T",
+  "brand": "Snafu",
+  "cat": "pinones",
+  "spec": "Aluminio 7075 mecanizado por CNC Se incluyen espaciadores de husillo de acero de 19 mm y 22 mm. Grosor: 5,5 mm Dientes: 1/8” Diámetro interior: 15/16” (24 mm) Peso: 2.1 oz",
+  "price": 250000,
+  "sku": "PLT-SNA-003",
+  "units": 1,
+  "imgFit": "cover",
+  "sizes": [
+   {
+    "label": "28T",
+    "units": 1,
+    "price": 250000
+   }
+  ],
+  "slug": "plato-snafu-ola-cromado-28t",
+  "order": 260,
+  "img": "assets/img/products/plato-snafu-ola-cromado-28t-mx829r2ltw39.jpg?v=1796332975970"
+ },
+ {
+  "n": "Plato Snafu Ola Negro",
+  "brand": "Snafu",
+  "cat": "pinones",
+  "spec": "Aluminio 7075 mecanizado por CNC Se incluyen espaciadores de husillo de acero de 19 mm y 22 mm. Grosor: 5,5 mm Dientes: 1/8” Diámetro interior: 15/16” (24 mm) Peso: 2.1 oz",
+  "price": 250000,
+  "sku": "PLT-SNA-002",
+  "units": 1,
+  "imgFit": "cover",
+  "sizes": [
+   {
+    "label": "28T",
+    "units": 1,
+    "price": 250000
+   }
+  ],
+  "slug": "plato-snafu-ola-negro",
+  "order": 250,
+  "img": "assets/img/products/plato-snafu-ola-negro-mx82762ylboe.jpg?v=1796332858963"
+ },
+ {
+  "n": "Plato Snafu Ola Tornasol 28T",
+  "brand": "Snafu",
+  "cat": "pinones",
+  "spec": "Aluminio 7075 mecanizado por CNC Se incluyen espaciadores de husillo de acero de 19 mm y 22 mm. Grosor: 5,5 mm Dientes: 1/8” Diámetro interior: 15/16” (24 mm) Peso: 2.1 oz",
+  "price": 280000,
+  "sku": "PLT-SNA-001",
+  "units": 1,
+  "sizes": [
+   {
+    "label": "28T",
+    "units": 1,
+    "price": 280000
+   }
+  ],
+  "slug": "plato-snafu-ola-tornasol-28t",
+  "order": 240,
+  "img": "assets/img/products/plato-snafu-ola-tornasol-28t-mx822u9ae8qm.jpg?v=1796332684788"
+ },
+ {
   "n": "Stem Snafu Tornasol Top Load",
   "brand": "Snafu",
   "cat": "stems",
@@ -4788,7 +4847,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "plato-gw-corona-negro-2",
-  "order": 320,
+  "order": 350,
   "img": "assets/img/products/plato-gw-corona-negro-2-mtc2bs5knssc.jpg?v=1792523555864"
  },
  {
@@ -4807,7 +4866,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "plato-gw-corona-negro",
-  "order": 330,
+  "order": 360,
   "img": "assets/img/products/plato-gw-corona-negro-mtc2btia8ta6.jpg?v=1792523555864"
  },
  {
@@ -4826,7 +4885,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "plato-gw-kl215-negro",
-  "order": 310,
+  "order": 340,
   "img": "assets/img/products/plato-gw-kl215-negro-mtc2bum5xvex.jpg?v=1792523555864"
  },
  {
@@ -4983,7 +5042,7 @@ window.ESCENA_PRODUCTS = [
     2
    ]
   },
-  "order": 290,
+  "order": 320,
   "img": "assets/img/products/plato-xposure-infinity-25t-mtby9bitqkmu.jpg?v=1792523555864"
  },
  {
@@ -5002,7 +5061,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "plato-trueno-exotic-tornasol",
-  "order": 300,
+  "order": 330,
   "img": "assets/img/products/plato-trueno-exotic-tornasol-mtby9fo7maek.jpg?v=1792523555864"
  },
  {
@@ -5026,7 +5085,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "plato-trueno-exotic",
-  "order": 270,
+  "order": 300,
   "img": "assets/img/products/plato-trueno-exotic-mtby9gou9qqd.jpg?v=1792523555864"
  },
  {
@@ -6911,7 +6970,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "plato-mutanty-diamond-cromado-28t",
-  "order": 240,
+  "order": 270,
   "img": "assets/img/products/plato-mutanty-diamond-cromado-28t.jpg?v=1792523555864"
  },
  {
@@ -6935,7 +6994,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "plato-mutanty-diamond-negro-28t",
-  "order": 260,
+  "order": 290,
   "img": "assets/img/products/plato-mutanty-diamond-negro-28t.jpg?v=1792523555864"
  },
  {
@@ -6953,7 +7012,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "plato-federal-logo-guard-28t",
-  "order": 280,
+  "order": 310,
   "img": "assets/img/products/plato-federal-logo-guard-28t.jpg?v=1792523555864"
  },
  {
@@ -8949,7 +9008,7 @@ window.ESCENA_PRODUCTS = [
     "price": 230000
    }
   ],
-  "order": 250,
+  "order": 280,
   "imgs": [
    "assets/img/products/plato-fate-guardia-negro-28t-mtbxajpaxai3.jpg?v=1792523555864",
    "assets/img/products/plato-fate-guardia-negro-28t-mtc1kpwr1mhm.jpg?v=1792523555864"
