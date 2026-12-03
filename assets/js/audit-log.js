@@ -11255,5 +11255,16 @@ window.ESCENA_AUDIT = [
    "stem-cult-salvation-cromada"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-03T20:00:17.266Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "2 productos editados",
+  "created": [],
+  "edited": [
+   "manzana-federal-motion",
+   "manzana-delantera-primo-balance"
+  ],
+  "deleted": []
  }
 ];
