@@ -516,5 +516,6 @@ window.ESCENA_COSTS = {
  "plato-snafu-ola-negro": 200000,
  "plato-snafu-ola-cromado-28t": 200000,
  "guantes-gw-largo-ak1-negro": 38400,
- "guantes-largo-camo-full-gw": 47200
+ "guantes-largo-camo-full-gw": 47200,
+ "llantas-primo-555-negra-2-45": 128000
 };
