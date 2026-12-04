@@ -11580,5 +11580,20 @@ window.ESCENA_AUDIT = [
    "llanta-merritt-phantom-aqua"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-04T23:14:37.319Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "6 productos editados",
+  "created": [],
+  "edited": [
+   "plato-sunday-sabretooth-v2-negro-28t",
+   "plato-fiend-omicron-guardia-28t",
+   "plato-s-m-goring-28t",
+   "plato-snafu-ola-tornasol-28t",
+   "plato-snafu-ola-negro",
+   "plato-snafu-ola-cromado-28t"
+  ],
+  "deleted": []
  }
 ];
