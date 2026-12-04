@@ -1,5 +1,24 @@
 window.ESCENA_PRODUCTS = [
  {
+  "n": "Llantas Trueno Block Negra 2.40\"",
+  "brand": "Trueno",
+  "cat": "llantas",
+  "spec": "Medida 20 X 2.40″ Diseño de excelente agarre Resistencia de aire 65psi",
+  "price": 70000,
+  "sku": "LLA-TRU-001",
+  "units": 2,
+  "imgFit": "cover",
+  "sizes": [
+   {
+    "label": "20X2.40\"",
+    "units": 2,
+    "price": 70000
+   }
+  ],
+  "slug": "llantas-trueno-block-negra-2-40",
+  "img": "assets/img/products/llantas-trueno-block-negra-2-40-mx9jebapibcl.jpg?v=1796422205631"
+ },
+ {
   "n": "Llantas Primo Churchill Negra 2.45\"",
   "brand": "Primo",
   "cat": "llantas",
