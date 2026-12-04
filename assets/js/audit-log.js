@@ -11504,5 +11504,17 @@ window.ESCENA_AUDIT = [
    "llantas-trueno-block-negra-2-40"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-04T22:30:50.923Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto nuevo, 1 producto editado, 1 foto subida",
+  "created": [
+   "llantas-maxxis-dth-2-30"
+  ],
+  "edited": [
+   "llanta-maxxis-dth-2-20"
+  ],
+  "deleted": []
  }
 ];
