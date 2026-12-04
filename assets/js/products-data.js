@@ -7182,7 +7182,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Goma · 170mm · 31mm ·  insignia de Michael Harkous",
   "price": 50000,
   "sku": "GRP-PRM-001",
-  "units": 5,
+  "units": 4,
   "imgs": [
    "assets/img/products/grips-primo-cali-2.jpg?v=1792523555864",
    "assets/img/products/grips-primo-cali-3.jpg?v=1792523555864",
@@ -7192,23 +7192,19 @@ window.ESCENA_PRODUCTS = [
   "colors": [
    {
     "label": "Negro",
-    "units": 0,
-    "price": 50000
+    "units": 0
    },
    {
     "label": "Verde Militar",
-    "units": 3,
-    "price": 50000
+    "units": 2
    },
    {
     "label": "Azul",
-    "units": 2,
-    "price": 50000
+    "units": 2
    },
    {
     "label": "Aqua",
-    "units": 0,
-    "price": 50000
+    "units": 0
    }
   ],
   "imgColorMap": {
