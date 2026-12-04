@@ -11389,5 +11389,18 @@ window.ESCENA_AUDIT = [
    "llanta-merritt-phantom-morada"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-04T21:39:06.284Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto nuevo, 2 productos editados, 1 foto subida",
+  "created": [
+   "llanta-primo-v-monster-negra-2-40"
+  ],
+  "edited": [
+   "llanta-merritt-phantom-morada",
+   "llantas-primo-555-negra-2-45"
+  ],
+  "deleted": []
  }
 ];
