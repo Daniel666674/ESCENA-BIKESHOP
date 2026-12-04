@@ -226,7 +226,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "plato-snafu-ola-cromado-28t",
-  "order": 260,
+  "order": 250,
   "img": "assets/img/products/plato-snafu-ola-cromado-28t-mx829r2ltw39.jpg?v=1796332975970"
  },
  {
@@ -246,7 +246,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "plato-snafu-ola-negro",
-  "order": 250,
+  "order": 240,
   "img": "assets/img/products/plato-snafu-ola-negro-mx82762ylboe.jpg?v=1796332858963"
  },
  {
@@ -265,7 +265,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "plato-snafu-ola-tornasol-28t",
-  "order": 240,
+  "order": 230,
   "img": "assets/img/products/plato-snafu-ola-tornasol-28t-mx822u9ae8qm.jpg?v=1796332684788"
  },
  {
@@ -3210,7 +3210,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "plato-fiend-omicron-guardia-28t",
-  "order": 220,
+  "order": 210,
   "imgPos": "50% 0%",
   "img": "assets/img/products/plato-fiend-omicron-guardia-28t-muhked28r7ny.jpg?v=1792523555864"
  },
@@ -5154,7 +5154,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "plato-sunday-sabretooth-v2-negro-28t",
-  "order": 210,
+  "order": 260,
   "img": "assets/img/products/plato-sunday-sabretooth-v2-negro-28t-mtbzlyqatati.jpg?v=1792523555864"
  },
  {
@@ -5178,7 +5178,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "plato-s-m-goring-28t",
-  "order": 230,
+  "order": 220,
   "img": "assets/img/products/plato-s-m-goring-28t-mtbyv869obzl.jpg?v=1792523555864"
  },
  {
