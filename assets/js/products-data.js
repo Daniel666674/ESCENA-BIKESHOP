@@ -332,7 +332,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "timon-snafu-noa-cromado",
-  "order": 90,
+  "order": 20,
   "img": "assets/img/products/timon-snafu-noa-cromado-mx6j14xhbofj.jpg?v=1796240192162"
  },
  {
@@ -352,7 +352,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "timon-snafu-noa-negro",
-  "order": 80,
+  "order": 10,
   "img": "assets/img/products/timon-snafu-noa-negro-mwznevdaftwm.jpg?v=1795824288227"
  },
  {
@@ -3257,7 +3257,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "timon-fiend-reynolds-cromado",
-  "order": 40,
+  "order": 90,
   "img": "assets/img/products/timon-fiend-reynolds-cromado-mue1lq40spd3.jpg?v=1792523555864"
  },
  {
@@ -3280,7 +3280,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "timon-cult-havens-gate-4pc-cromado",
-  "order": 10,
+  "order": 50,
   "img": "assets/img/products/timon-cult-havens-gate-4pc-cromado-mue14yksfrx6.jpg?v=1792524152401"
  },
  {
@@ -3303,7 +3303,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "timon-cult-crew-cromado",
-  "order": 60,
+  "order": 40,
   "img": "assets/img/products/timon-cult-crew-cromado-mue0vqucdf0h.jpg?v=1792523555864"
  },
  {
@@ -7638,7 +7638,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "timon-fiend-reynolds",
-  "order": 30,
+  "order": 70,
   "imgFit": "cover",
   "img": "assets/img/products/timon-fiend-reynolds.jpg?v=1792523555864"
  },
@@ -11038,7 +11038,7 @@ window.ESCENA_PRODUCTS = [
     "price": 380000
    }
   ],
-  "order": 20,
+  "order": 60,
   "img": "assets/img/products/timon-cult-heavens-gate-4p-cromado-2.jpg?v=1792523555864"
  },
  {
@@ -11080,7 +11080,7 @@ window.ESCENA_PRODUCTS = [
     2
    ]
   },
-  "order": 70,
+  "order": 30,
   "img": "assets/img/products/manubrio-cromoly-negro-01.jpg?v=1792523555864"
  },
  {
@@ -11109,7 +11109,7 @@ window.ESCENA_PRODUCTS = [
     "units": 0
    }
   ],
-  "order": 50,
+  "order": 80,
   "imgFit": "cover",
   "img": "assets/img/products/manubrio-cromoly-negro-02-mt8wj8u60l6q.jpg?v=1792523555864"
  },
