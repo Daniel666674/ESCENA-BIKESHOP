@@ -6827,7 +6827,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Goma · 165mm · 30mm · Incluye tapon",
   "price": 20000,
   "sku": "GRP-ONT-001",
-  "units": 26,
+  "units": 25,
   "imgs": [
    "assets/img/products/grips-ontrail-yeti-3.jpg?v=1792523555864",
    "assets/img/products/grips-ontrail-yeti-5.jpg?v=1792523555864",
@@ -6851,7 +6851,7 @@ window.ESCENA_PRODUCTS = [
    },
    {
     "label": "Azul",
-    "units": 3
+    "units": 2
    },
    {
     "label": "Cafe",
