@@ -10888,7 +10888,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "20 x 2.45\" · Banda direccional profundo · Negro",
   "price": 160000,
   "sku": "CORAZA_PRIMO_555_2.45",
-  "units": 0,
+  "units": 6,
   "order": 250,
   "imgs": [
    "assets/img/products/coraza_primo_555_2.45-3.jpg?v=1792523555864",
@@ -10900,7 +10900,7 @@ window.ESCENA_PRODUCTS = [
   "sizes": [
    {
     "label": "20x2.45\"",
-    "units": 0,
+    "units": 6,
     "price": 160000
    }
   ],
