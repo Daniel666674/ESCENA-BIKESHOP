@@ -11488,5 +11488,21 @@ window.ESCENA_AUDIT = [
   ],
   "edited": [],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-04T22:22:13.472Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto nuevo, 5 productos editados, 1 foto subida",
+  "created": [
+   "llanta-maxxis-dth-2-20"
+  ],
+  "edited": [
+   "llantas-primo-555-negra-2-45",
+   "llanta-primo-v-monster-negra-2-40",
+   "coraza_primo_555_2.45",
+   "llantas-primo-churchill-negra-2-45",
+   "llantas-trueno-block-negra-2-40"
+  ],
+  "deleted": []
  }
 ];
