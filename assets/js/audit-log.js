@@ -11595,5 +11595,15 @@ window.ESCENA_AUDIT = [
    "plato-snafu-ola-cromado-28t"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-04T23:15:36.159Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto editado",
+  "created": [],
+  "edited": [
+   "guantes-gw-largo-ak1-negro"
+  ],
+  "deleted": []
  }
 ];
