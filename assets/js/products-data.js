@@ -1,5 +1,24 @@
 window.ESCENA_PRODUCTS = [
  {
+  "n": "Llanta Primo V-Monster Negra 2.40\"",
+  "brand": "Primo",
+  "cat": "llantas",
+  "spec": "Compuesto resistente y excelente agarre Presión 100PSI Peso: 700 Gramos",
+  "price": 160000,
+  "sku": "LLA-PRM-002",
+  "units": 6,
+  "imgFit": "cover",
+  "sizes": [
+   {
+    "label": "20 X2.40\"",
+    "units": 6,
+    "price": 160000
+   }
+  ],
+  "slug": "llanta-primo-v-monster-negra-2-40",
+  "img": "assets/img/products/llanta-primo-v-monster-negra-2-40-mx9ia73n2x8r.jpg?v=1796420334151"
+ },
+ {
   "n": "Llantas Primo 555 Negra 2.45\"",
   "brand": "Primo",
   "cat": "llantas",
@@ -10,7 +29,7 @@ window.ESCENA_PRODUCTS = [
   "imgFit": "cover",
   "sizes": [
    {
-    "label": "2.45\"",
+    "label": "20 X 2.45\"",
     "units": 6,
     "price": 160000
    }
@@ -2692,8 +2711,9 @@ window.ESCENA_PRODUCTS = [
   "imgFit": "cover",
   "sizes": [
    {
-    "label": "2.50\"",
-    "units": 2
+    "label": "20 X 2.50\"",
+    "units": 2,
+    "price": 160000
    }
   ],
   "slug": "llanta-merritt-phantom-morada",
