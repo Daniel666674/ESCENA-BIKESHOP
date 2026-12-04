@@ -1,5 +1,25 @@
 window.ESCENA_PRODUCTS = [
  {
+  "n": "Llanta Maxxis DTH 2.20\"",
+  "brand": "Maxxis",
+  "cat": "llantas",
+  "spec": "Diseño Drop The Hammer (DTH): optimizado para velocidad y control Banda de rodadura semi-slick ranurada (M147): menor resistencia al rodamiento Carcasa 120 TPI: mayor flexibilidad, menor peso y mejor rendimiento EXO Protection: refuerzo lateral contra cortes y abrasión Silkworm Protection: capa adicional antipinchazos Construcción plegable (bead de aramida): más ligera que versiones con alambre",
+  "price": 128000,
+  "sku": "LLA-MAX-001",
+  "units": 4,
+  "tag": "Nuevo",
+  "imgFit": "cover",
+  "sizes": [
+   {
+    "label": "20X2.20\"",
+    "units": 4,
+    "price": 128000
+   }
+  ],
+  "slug": "llanta-maxxis-dth-2-20",
+  "img": "assets/img/products/llanta-maxxis-dth-2-20-mx9jthkn32z3.jpg?v=1796422913476"
+ },
+ {
   "n": "Llantas Trueno Block Negra 2.40\"",
   "brand": "Trueno",
   "cat": "llantas",
@@ -7,6 +27,7 @@ window.ESCENA_PRODUCTS = [
   "price": 70000,
   "sku": "LLA-TRU-001",
   "units": 2,
+  "tag": "Nuevo",
   "imgFit": "cover",
   "sizes": [
    {
@@ -26,6 +47,7 @@ window.ESCENA_PRODUCTS = [
   "price": 160000,
   "sku": "LLA-PRM-003",
   "units": 4,
+  "tag": "Nuevo",
   "imgFit": "cover",
   "sizes": [
    {
@@ -46,6 +68,7 @@ window.ESCENA_PRODUCTS = [
   "price": 160000,
   "sku": "LLA-PRM-002",
   "units": 6,
+  "tag": "Nuevo",
   "imgFit": "cover",
   "sizes": [
    {
@@ -66,6 +89,7 @@ window.ESCENA_PRODUCTS = [
   "price": 160000,
   "sku": "LLA-PRM-001",
   "units": 6,
+  "tag": "Nuevo",
   "imgFit": "cover",
   "sizes": [
    {
@@ -10940,6 +10964,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "imgFit": "cover",
+  "tag": "Nuevo",
   "img": "assets/img/products/coraza_primo_555_2.45-3.jpg?v=1792523555864"
  },
  {
