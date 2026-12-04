@@ -11544,5 +11544,41 @@ window.ESCENA_AUDIT = [
    "llanta-cinema-nathan-williams-negro-2-50"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-04T23:10:15.897Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto nuevo, 25 productos editados, 1 foto subida",
+  "created": [
+   "llantas-maxxis-hookworm-2-50"
+  ],
+  "edited": [
+   "llanta-maxxis-dth-2-20",
+   "llantas-maxxis-dth-2-30",
+   "llanta-cinema-nathan-williams-negro-2-50",
+   "llanta-chaoyang-freestyle-bmx-rin-16-2-125",
+   "llanta-cst-orbit-knobby-negra-rin-16-2-125",
+   "llanta-optimus-black-burn-negra-2-35",
+   "llanta-chaoyang-cutting-edge-negra-2-25",
+   "llantas-trueno-block-negra-2-40",
+   "llanta-innova-camufladas",
+   "llanta-tioga-factory-fs100-negra-2-10",
+   "llanta-innova-pro-gris-2-40",
+   "llanta-innova-pro-big-slick-cafe-2-40",
+   "llanta-innova-pro-negra-2-40",
+   "llanta-merritt-ft1-negra",
+   "llanta-merrit-option-negra",
+   "llanta-mutanty-whipper-azul-2-40",
+   "llanta-theory-proven-blanca-2-40",
+   "llanta-merritt-phantom-negra",
+   "llantas-primo-555-negra-2-45",
+   "coraza_primo_555_2.45",
+   "llanta-primo-v-monster-negra-2-40",
+   "llantas-primo-churchill-negra-2-45",
+   "llanta-merritt-phantom-morada",
+   "llanta-merritt-phantom-blanca",
+   "llanta-merritt-phantom-aqua"
+  ],
+  "deleted": []
  }
 ];
