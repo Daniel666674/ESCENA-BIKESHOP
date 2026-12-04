@@ -17,6 +17,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llantas-maxxis-dth-2-30",
+  "order": 440,
   "img": "assets/img/products/llantas-maxxis-dth-2-30-mx9k4tn4ijii.jpg?v=1796423442527"
  },
  {
@@ -37,6 +38,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llanta-maxxis-dth-2-20",
+  "order": 450,
   "img": "assets/img/products/llanta-maxxis-dth-2-20-mx9jthkn32z3.jpg?v=1796422913476"
  },
  {
@@ -57,6 +59,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llantas-trueno-block-negra-2-40",
+  "order": 380,
   "img": "assets/img/products/llantas-trueno-block-negra-2-40-mx9jebapibcl.jpg?v=1796422205631"
  },
  {
@@ -102,7 +105,7 @@ window.ESCENA_PRODUCTS = [
   "img": "assets/img/products/llanta-primo-v-monster-negra-2-40-mx9ia73n2x8r.jpg?v=1796420334151"
  },
  {
-  "n": "Llantas Primo 555 Negra 2.45\"",
+  "n": "Llantas Stranger Ballast Negra 2.45\"",
   "brand": "Primo",
   "cat": "llantas",
   "spec": "neumáticos de BMX orientados al estilo street y park, con medida de 20 x 2.45 pulgadas",
@@ -2698,7 +2701,7 @@ window.ESCENA_PRODUCTS = [
   "img": "assets/img/products/pedales-merritt-p1-aqua-muh9o74fjjvj.jpg?v=1792523555864"
  },
  {
-  "n": "Llanta Merritt FT1 Negra",
+  "n": "Llanta Merritt FT1 Negra 2.35\"",
   "brand": "Merritt",
   "cat": "llantas",
   "spec": "Material: compuesto de caucho dobleificaciones: -  - Tamaño: 20 x 2,35\" - Diámetro inflado: 62 mm - Firma de Brian Foster",
@@ -2712,9 +2715,8 @@ window.ESCENA_PRODUCTS = [
   ],
   "sizes": [
    {
-    "label": "2.35\"",
-    "units": 0,
-    "price": 150000
+    "label": "20X2.35\"",
+    "units": 0
    }
   ],
   "slug": "llanta-merritt-ft1-negra",
@@ -2722,7 +2724,7 @@ window.ESCENA_PRODUCTS = [
   "img": "assets/img/products/llanta-merritt-ft1-negra-muh7o3unm8tk.jpg?v=1792523555864"
  },
  {
-  "n": "Llanta Merrit Option Negra",
+  "n": "Llanta Merrit Option Negra 2.35\"",
   "brand": "Merritt",
   "cat": "llantas",
   "spec": "",
@@ -2736,9 +2738,8 @@ window.ESCENA_PRODUCTS = [
   ],
   "sizes": [
    {
-    "label": "2.35\"",
-    "units": 0,
-    "price": 150000
+    "label": "20X2.35\"",
+    "units": 0
    }
   ],
   "slug": "llanta-merrit-option-negra",
@@ -2746,7 +2747,7 @@ window.ESCENA_PRODUCTS = [
   "img": "assets/img/products/llanta-merrit-option-negra-muh7o6iso819.jpg?v=1792523555864"
  },
  {
-  "n": "Llanta Merritt Phantom Blanca",
+  "n": "Llanta Merritt Phantom Blanca 2.50\"",
   "brand": "Merritt",
   "cat": "llantas",
   "spec": "Material: compuesto de caucho doble - Medida: 20 x 2.50\" - Peso 649 gr",
@@ -2756,7 +2757,7 @@ window.ESCENA_PRODUCTS = [
   "imgFit": "cover",
   "sizes": [
    {
-    "label": "2.50\"",
+    "label": "20X2.50\"",
     "units": 0
    }
   ],
@@ -2785,7 +2786,7 @@ window.ESCENA_PRODUCTS = [
   "img": "assets/img/products/llanta-merritt-phantom-negra-muh7ob7hlxks.jpg?v=1792523555864"
  },
  {
-  "n": "Llanta Merritt Phantom Morada",
+  "n": "Llanta Merritt Phantom Morada 2.50\"",
   "brand": "Merritt",
   "cat": "llantas",
   "spec": "Material: compuesto de caucho doble - Medida: 20 x 2.50\" - Peso 649 gr",
@@ -2795,7 +2796,7 @@ window.ESCENA_PRODUCTS = [
   "imgFit": "cover",
   "sizes": [
    {
-    "label": "20 X 2.50\"",
+    "label": "20X2.50\"",
     "units": 2,
     "price": 160000
    }
@@ -2805,7 +2806,7 @@ window.ESCENA_PRODUCTS = [
   "img": "assets/img/products/llanta-merritt-phantom-morada-muh7od6uyrap.jpg?v=1792523555864"
  },
  {
-  "n": "Llanta Merritt Phantom Aqua",
+  "n": "Llanta Merritt Phantom Aqua 2.50\"",
   "brand": "Merritt",
   "cat": "llantas",
   "spec": "Material: compuesto de caucho doble - Medida: 20 x 2.50\" - Peso 649 gr",
@@ -2819,9 +2820,8 @@ window.ESCENA_PRODUCTS = [
   ],
   "sizes": [
    {
-    "label": "2.50\"",
-    "units": 2,
-    "price": 160000
+    "label": "20X2.50\"",
+    "units": 2
    }
   ],
   "slug": "llanta-merritt-phantom-aqua",
@@ -4615,9 +4615,8 @@ window.ESCENA_PRODUCTS = [
   "units": 0,
   "sizes": [
    {
-    "label": "2.40\"",
-    "units": 0,
-    "price": 80000
+    "label": "20X2.40\"",
+    "units": 0
    }
   ],
   "slug": "llanta-innova-pro-gris-2-40",
@@ -5507,7 +5506,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llanta-cinema-nathan-williams-negro-2-50",
-  "order": 420,
+  "order": 430,
   "imgFit": "cover",
   "img": "assets/img/products/llanta-cinema-nathan-williams-negro-2-50-mt9bxnx3uium.jpg?v=1792523555864"
  },
@@ -5579,13 +5578,12 @@ window.ESCENA_PRODUCTS = [
   "imgPos": "50% 0%",
   "sizes": [
    {
-    "label": "16x2.125\"",
-    "units": 1,
-    "price": 45000
+    "label": "16X2.125\"",
+    "units": 1
    }
   ],
   "slug": "llanta-cst-orbit-knobby-negra-rin-16-2-125",
-  "order": 380,
+  "order": 410,
   "imgFit": "cover",
   "img": "assets/img/products/llanta-cst-orbit-knobby-negra-rin-16-2-125-mt9a85n17q91.jpg?v=1792523555864"
  },
@@ -5610,12 +5608,12 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llanta-chaoyang-freestyle-bmx-rin-16-2-125",
-  "order": 400,
+  "order": 420,
   "imgFit": "cover",
   "img": "assets/img/products/llanta-chaoyang-freestyle-bmx-rin-16-2-125-mt9a872hdwt4.jpg?v=1792523555864"
  },
  {
-  "n": "Llanta Chaoyang Cutting Edge Negra - 2.25\"",
+  "n": "Llanta Chaoyang Cutting Edge Negra 2.25\"",
   "brand": "Chaoyang",
   "cat": "llantas",
   "spec": "20 x 2.25\" · Banda direccional profundo · Negro",
@@ -5629,9 +5627,8 @@ window.ESCENA_PRODUCTS = [
   ],
   "sizes": [
    {
-    "label": "20x2.25\"",
-    "units": 2,
-    "price": 45000
+    "label": "20X2.25\"",
+    "units": 2
    }
   ],
   "slug": "llanta-chaoyang-cutting-edge-negra-2-25",
@@ -5654,7 +5651,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llanta-optimus-black-burn-negra-2-35",
-  "order": 410,
+  "order": 400,
   "imgs": [
    "assets/img/products/llanta-optimus-black-burn-negra-2-35-mt98dsaikgps.jpg?v=1792523555864",
    "assets/img/products/llanta-optimus-black-burn-negra-2-35-mu33piezdyy0.jpg?v=1792523555864",
@@ -5710,7 +5707,7 @@ window.ESCENA_PRODUCTS = [
   "img": "assets/img/products/llanta-innova-pro-big-slick-cafe-2-40-mt97p10kiseh.jpg?v=1792523555864"
  },
  {
-  "n": "Llanta Innova Pro Negra - 2.40\"",
+  "n": "Llanta Innova Pro Negra 2.40\"",
   "brand": "Innova",
   "cat": "llantas",
   "spec": "20 x 2.40\" · Banda direccional profundo · Negro",
@@ -5719,9 +5716,8 @@ window.ESCENA_PRODUCTS = [
   "units": 10,
   "sizes": [
    {
-    "label": "20x2.40\"",
-    "units": 10,
-    "price": 80000
+    "label": "20X2.40\"",
+    "units": 10
    }
   ],
   "slug": "llanta-innova-pro-negra-2-40",
@@ -5769,7 +5765,7 @@ window.ESCENA_PRODUCTS = [
   "img": "assets/img/products/llanta-mutanty-whipper-azul-2-40-mt97p569adss.jpg?v=1792523555864"
  },
  {
-  "n": "Llanta Tioga Factory FS100 Negra - 2.10\"",
+  "n": "Llanta Tioga Factory FS100 Negra 2.10\"",
   "brand": "Tioga",
   "cat": "llantas",
   "spec": "20 x 2.10\" · Banda direccional profundo · Negro",
@@ -5782,9 +5778,8 @@ window.ESCENA_PRODUCTS = [
   ],
   "sizes": [
    {
-    "label": "20x2.10\"",
-    "units": 5,
-    "price": 80000
+    "label": "20X2.10\"",
+    "units": 5
    }
   ],
   "slug": "llanta-tioga-factory-fs100-negra-2-10",
@@ -6430,7 +6425,7 @@ window.ESCENA_PRODUCTS = [
   "img": "assets/img/products/manzana-federal-motion-mt8ym7zu9wwc.jpg?v=1792523555864"
  },
  {
-  "n": "Llanta Innova Pro IA-2128  Camufladas",
+  "n": "Llanta Innova Pro IA-2128  Camufladas 2.40\"",
   "brand": "Innova",
   "cat": "llantas",
   "spec": "Material resistente • Excelente agarre • Rin 20",
@@ -6479,9 +6474,8 @@ window.ESCENA_PRODUCTS = [
   ],
   "sizes": [
    {
-    "label": "20x2.40\"",
-    "units": 12,
-    "price": 80000
+    "label": "20X2.40\"",
+    "units": 12
    }
   ],
   "imgColorMap": {
@@ -10961,7 +10955,7 @@ window.ESCENA_PRODUCTS = [
  },
  {
   "slug": "coraza_primo_555_2.45",
-  "n": "Llanta Primo 555 - 2.45\"",
+  "n": "Llanta Primo 555 Negra 2.45\"",
   "brand": "Primo",
   "cat": "llantas",
   "spec": "Banda direccional profundo · Negro",
