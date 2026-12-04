@@ -11516,5 +11516,33 @@ window.ESCENA_AUDIT = [
    "llanta-maxxis-dth-2-20"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-04T22:38:03.424Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "19 productos editados",
+  "created": [],
+  "edited": [
+   "coraza_primo_555_2.45",
+   "llantas-primo-555-negra-2-45",
+   "llanta-merritt-phantom-morada",
+   "llanta-merritt-phantom-blanca",
+   "llanta-merritt-phantom-aqua",
+   "llanta-merrit-option-negra",
+   "llanta-merritt-ft1-negra",
+   "llanta-innova-pro-negra-2-40",
+   "llanta-innova-pro-gris-2-40",
+   "llanta-tioga-factory-fs100-negra-2-10",
+   "llanta-innova-camufladas",
+   "llanta-cst-orbit-knobby-negra-rin-16-2-125",
+   "llanta-chaoyang-cutting-edge-negra-2-25",
+   "llantas-maxxis-dth-2-30",
+   "llanta-maxxis-dth-2-20",
+   "llantas-trueno-block-negra-2-40",
+   "llanta-optimus-black-burn-negra-2-35",
+   "llanta-chaoyang-freestyle-bmx-rin-16-2-125",
+   "llanta-cinema-nathan-williams-negro-2-50"
+  ],
+  "deleted": []
  }
 ];
