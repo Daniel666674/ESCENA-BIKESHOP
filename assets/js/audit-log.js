@@ -11402,5 +11402,32 @@ window.ESCENA_AUDIT = [
    "llantas-primo-555-negra-2-45"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-04T21:47:44.840Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "18 productos editados, 1 foto subida",
+  "created": [],
+  "edited": [
+   "llanta-primo-v-monster-negra-2-40",
+   "coraza_primo_555_2.45",
+   "llanta-cinema-nathan-williams-negro-2-50",
+   "llanta-optimus-black-burn-negra-2-35",
+   "llanta-chaoyang-freestyle-bmx-rin-16-2-125",
+   "llanta-chaoyang-cutting-edge-negra-2-25",
+   "llanta-cst-orbit-knobby-negra-rin-16-2-125",
+   "llanta-innova-camufladas",
+   "llanta-tioga-factory-fs100-negra-2-10",
+   "llanta-innova-pro-gris-2-40",
+   "llanta-innova-pro-big-slick-cafe-2-40",
+   "llanta-innova-pro-negra-2-40",
+   "llanta-merritt-ft1-negra",
+   "llanta-merrit-option-negra",
+   "llanta-merritt-phantom-aqua",
+   "llanta-merritt-phantom-blanca",
+   "llanta-merritt-phantom-morada",
+   "llantas-primo-555-negra-2-45"
+  ],
+  "deleted": []
  }
 ];
