@@ -198,13 +198,19 @@ window.ESCENA_PRODUCTS = [
   "sizes": [
    {
     "label": "S",
-    "units": 1,
-    "price": 48000
+    "units": 1
    },
    {
     "label": "M",
-    "units": 2,
-    "price": 48000
+    "units": 2
+   },
+   {
+    "label": "L",
+    "units": 0
+   },
+   {
+    "label": "XL",
+    "units": 0
    }
   ],
   "img": "assets/img/products/guantes-gw-largo-ak1-negro-mx835td2acy6.jpg?v=1796334471621"
