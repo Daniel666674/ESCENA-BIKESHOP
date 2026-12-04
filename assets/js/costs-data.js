@@ -518,5 +518,6 @@ window.ESCENA_COSTS = {
  "guantes-gw-largo-ak1-negro": 38400,
  "guantes-largo-camo-full-gw": 47200,
  "llantas-primo-555-negra-2-45": 128000,
- "llanta-primo-v-monster-negra-2-40": 128000
+ "llanta-primo-v-monster-negra-2-40": 128000,
+ "llantas-primo-churchill-negra-2-45": 128000
 };
