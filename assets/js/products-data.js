@@ -1,5 +1,31 @@
 window.ESCENA_PRODUCTS = [
  {
+  "n": "Llantas Maxxis Hookworm 2.50\"",
+  "brand": "Maxxis",
+  "cat": "llantas",
+  "spec": "Maxxis buen agarre - Medida 26x2.50\" Ancho: 6.35 cm",
+  "price": 180000,
+  "sku": "LLA-MAX-003",
+  "units": 5,
+  "tag": "Nuevo",
+  "imgFit": "cover",
+  "sizes": [
+   {
+    "label": "24X2.50\"",
+    "units": 2,
+    "price": 180000
+   },
+   {
+    "label": "26X2.50\"",
+    "units": 3,
+    "price": 180000
+   }
+  ],
+  "slug": "llantas-maxxis-hookworm-2-50",
+  "order": 460,
+  "img": "assets/img/products/llantas-maxxis-hookworm-2-50-mx9ljhv3qsk7.jpg?v=1796425806428"
+ },
+ {
   "n": "Llantas Maxxis DTH 2.30\"",
   "brand": "Maxxis",
   "cat": "llantas",
@@ -17,7 +43,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llantas-maxxis-dth-2-30",
-  "order": 440,
+  "order": 450,
   "img": "assets/img/products/llantas-maxxis-dth-2-30-mx9k4tn4ijii.jpg?v=1796423442527"
  },
  {
@@ -38,7 +64,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llanta-maxxis-dth-2-20",
-  "order": 450,
+  "order": 320,
   "img": "assets/img/products/llanta-maxxis-dth-2-20-mx9jthkn32z3.jpg?v=1796422913476"
  },
  {
@@ -59,7 +85,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llantas-trueno-block-negra-2-40",
-  "order": 380,
+  "order": 390,
   "img": "assets/img/products/llantas-trueno-block-negra-2-40-mx9jebapibcl.jpg?v=1796422205631"
  },
  {
@@ -80,7 +106,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llantas-primo-churchill-negra-2-45",
-  "order": 270,
+  "order": 260,
   "img": "assets/img/products/llantas-primo-churchill-negra-2-45-mx9ixh7xpb49.jpg?v=1796421420215"
  },
  {
@@ -101,7 +127,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llanta-primo-v-monster-negra-2-40",
-  "order": 260,
+  "order": 250,
   "img": "assets/img/products/llanta-primo-v-monster-negra-2-40-mx9ia73n2x8r.jpg?v=1796420334151"
  },
  {
@@ -122,7 +148,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llantas-primo-555-negra-2-45",
-  "order": 240,
+  "order": 230,
   "img": "assets/img/products/llantas-primo-555-negra-2-45-mx9ile3rdskp.jpg?v=1796420856370"
  },
  {
@@ -2720,7 +2746,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llanta-merritt-ft1-negra",
-  "order": 320,
+  "order": 310,
   "img": "assets/img/products/llanta-merritt-ft1-negra-muh7o3unm8tk.jpg?v=1792523555864"
  },
  {
@@ -2743,7 +2769,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llanta-merrit-option-negra",
-  "order": 310,
+  "order": 300,
   "img": "assets/img/products/llanta-merrit-option-negra-muh7o6iso819.jpg?v=1792523555864"
  },
  {
@@ -2762,7 +2788,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llanta-merritt-phantom-blanca",
-  "order": 290,
+  "order": 280,
   "img": "assets/img/products/llanta-merritt-phantom-blanca-muh7o9z89e4p.jpg?v=1792523555864"
  },
  {
@@ -2782,7 +2808,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llanta-merritt-phantom-negra",
-  "order": 230,
+  "order": 220,
   "img": "assets/img/products/llanta-merritt-phantom-negra-muh7ob7hlxks.jpg?v=1792523555864"
  },
  {
@@ -2802,7 +2828,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llanta-merritt-phantom-morada",
-  "order": 280,
+  "order": 270,
   "img": "assets/img/products/llanta-merritt-phantom-morada-muh7od6uyrap.jpg?v=1792523555864"
  },
  {
@@ -2825,7 +2851,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llanta-merritt-phantom-aqua",
-  "order": 300,
+  "order": 290,
   "img": "assets/img/products/llanta-merritt-phantom-aqua-muh7oeo8zdrv.jpg?v=1792523555864"
  },
  {
@@ -4620,7 +4646,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llanta-innova-pro-gris-2-40",
-  "order": 350,
+  "order": 360,
   "imgFit": "cover",
   "img": "assets/img/products/llanta-innova-pro-gris-2-40-mtw344eh68fb.jpg?v=1792523555864"
  },
@@ -5506,7 +5532,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llanta-cinema-nathan-williams-negro-2-50",
-  "order": 430,
+  "order": 440,
   "imgFit": "cover",
   "img": "assets/img/products/llanta-cinema-nathan-williams-negro-2-50-mt9bxnx3uium.jpg?v=1792523555864"
  },
@@ -5525,7 +5551,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llanta-theory-proven-blanca-2-40",
-  "order": 220,
+  "order": 210,
   "imgFit": "cover",
   "img": "assets/img/products/llanta-theory-proven-blanca-2-40-mt9asiojm1i9.jpg?v=1792523555864"
  },
@@ -5583,7 +5609,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llanta-cst-orbit-knobby-negra-rin-16-2-125",
-  "order": 410,
+  "order": 420,
   "imgFit": "cover",
   "img": "assets/img/products/llanta-cst-orbit-knobby-negra-rin-16-2-125-mt9a85n17q91.jpg?v=1792523555864"
  },
@@ -5608,7 +5634,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llanta-chaoyang-freestyle-bmx-rin-16-2-125",
-  "order": 420,
+  "order": 430,
   "imgFit": "cover",
   "img": "assets/img/products/llanta-chaoyang-freestyle-bmx-rin-16-2-125-mt9a872hdwt4.jpg?v=1792523555864"
  },
@@ -5632,7 +5658,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llanta-chaoyang-cutting-edge-negra-2-25",
-  "order": 390,
+  "order": 400,
   "imgFit": "cover",
   "img": "assets/img/products/llanta-chaoyang-cutting-edge-negra-2-25-mt98dnsnam9b.jpg?v=1792523555864"
  },
@@ -5651,7 +5677,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llanta-optimus-black-burn-negra-2-35",
-  "order": 400,
+  "order": 410,
   "imgs": [
    "assets/img/products/llanta-optimus-black-burn-negra-2-35-mt98dsaikgps.jpg?v=1792523555864",
    "assets/img/products/llanta-optimus-black-burn-negra-2-35-mu33piezdyy0.jpg?v=1792523555864",
@@ -5703,7 +5729,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llanta-innova-pro-big-slick-cafe-2-40",
-  "order": 340,
+  "order": 350,
   "img": "assets/img/products/llanta-innova-pro-big-slick-cafe-2-40-mt97p10kiseh.jpg?v=1792523555864"
  },
  {
@@ -5721,7 +5747,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llanta-innova-pro-negra-2-40",
-  "order": 330,
+  "order": 340,
   "imgFit": "cover",
   "img": "assets/img/products/llanta-innova-pro-negra-2-40-mt97p2xd9627.jpg?v=1792523555864"
  },
@@ -5760,7 +5786,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llanta-mutanty-whipper-azul-2-40",
-  "order": 210,
+  "order": 330,
   "imgFit": "cover",
   "img": "assets/img/products/llanta-mutanty-whipper-azul-2-40-mt97p569adss.jpg?v=1792523555864"
  },
@@ -5783,7 +5809,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llanta-tioga-factory-fs100-negra-2-10",
-  "order": 360,
+  "order": 370,
   "imgFit": "cover",
   "img": "assets/img/products/llanta-tioga-factory-fs100-negra-2-10-mt97cv103qjz.jpg?v=1792523555864"
  },
@@ -6501,7 +6527,7 @@ window.ESCENA_PRODUCTS = [
     6
    ]
   },
-  "order": 370,
+  "order": 380,
   "imgFit": "cover",
   "img": "assets/img/products/llanta-innova-camufladas-mu3657vo50ya.jpg?v=1792523555864"
  },
@@ -10962,7 +10988,7 @@ window.ESCENA_PRODUCTS = [
   "price": 160000,
   "sku": "CORAZA_PRIMO_555_2.45",
   "units": 6,
-  "order": 250,
+  "order": 240,
   "imgs": [
    "assets/img/products/coraza_primo_555_2.45-3.jpg?v=1792523555864",
    "assets/img/products/coraza_primo_555_2.45.jpg?v=1792523555864",
