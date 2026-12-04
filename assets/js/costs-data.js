@@ -522,5 +522,6 @@ window.ESCENA_COSTS = {
  "llantas-primo-churchill-negra-2-45": 128000,
  "llantas-trueno-block-negra-2-40": 56000,
  "llanta-maxxis-dth-2-20": 102400,
- "llantas-maxxis-dth-2-30": 104000
+ "llantas-maxxis-dth-2-30": 104000,
+ "llantas-maxxis-hookworm-2-50": 144000
 };
