@@ -11429,5 +11429,15 @@ window.ESCENA_AUDIT = [
    "llantas-primo-555-negra-2-45"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-04T21:48:17.920Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto editado",
+  "created": [],
+  "edited": [
+   "coraza_primo_555_2.45"
+  ],
+  "deleted": []
  }
 ];
