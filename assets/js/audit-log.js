@@ -11605,5 +11605,23 @@ window.ESCENA_AUDIT = [
    "guantes-gw-largo-ak1-negro"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-04T23:22:35.488Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "9 productos editados",
+  "created": [],
+  "edited": [
+   "timon-snafu-noa-negro",
+   "manubrio-cromoly-negro-01",
+   "timon-cult-crew-cromado",
+   "manubrio-cromoly-negro-02",
+   "timon-fiend-reynolds-cromado",
+   "timon-fiend-reynolds",
+   "timon-cult-heavens-gate-4p-cromado",
+   "timon-cult-havens-gate-4pc-cromado",
+   "timon-snafu-noa-cromado"
+  ],
+  "deleted": []
  }
 ];
