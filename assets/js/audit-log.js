@@ -11352,5 +11352,15 @@ window.ESCENA_AUDIT = [
   ],
   "edited": [],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-04T21:25:46.438Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto editado",
+  "created": [],
+  "edited": [
+   "grips-ontrail-yeti"
+  ],
+  "deleted": []
  }
 ];
