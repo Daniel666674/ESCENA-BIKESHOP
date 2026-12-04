@@ -1,5 +1,25 @@
 window.ESCENA_PRODUCTS = [
  {
+  "n": "Llantas Maxxis DTH 2.30\"",
+  "brand": "Maxxis",
+  "cat": "llantas",
+  "spec": "Diseño liso con acanalado que puede ser usado en carreras de BMX, Dirt Jumps, Skateparks o calle.",
+  "price": 130000,
+  "sku": "LLA-MAX-002",
+  "units": 2,
+  "tag": "Nuevo",
+  "imgFit": "cover",
+  "sizes": [
+   {
+    "label": "26X2.30\"",
+    "units": 2,
+    "price": 130000
+   }
+  ],
+  "slug": "llantas-maxxis-dth-2-30",
+  "img": "assets/img/products/llantas-maxxis-dth-2-30-mx9k4tn4ijii.jpg?v=1796423442527"
+ },
+ {
   "n": "Llanta Maxxis DTH 2.20\"",
   "brand": "Maxxis",
   "cat": "llantas",
