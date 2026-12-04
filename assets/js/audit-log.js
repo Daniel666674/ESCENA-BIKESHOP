@@ -11468,5 +11468,15 @@ window.ESCENA_AUDIT = [
    "llanta-primo-v-monster-negra-2-40"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-04T22:02:39.323Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto editado",
+  "created": [],
+  "edited": [
+   "grips-primo-cali"
+  ],
+  "deleted": []
  }
 ];
