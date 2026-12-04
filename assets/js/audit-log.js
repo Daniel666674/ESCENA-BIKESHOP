@@ -11478,5 +11478,15 @@ window.ESCENA_AUDIT = [
    "grips-primo-cali"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-04T22:10:13.482Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto nuevo, 1 foto subida",
+  "created": [
+   "llantas-trueno-block-negra-2-40"
+  ],
+  "edited": [],
+  "deleted": []
  }
 ];
