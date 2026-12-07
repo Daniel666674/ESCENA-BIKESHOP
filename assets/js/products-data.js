@@ -1,5 +1,27 @@
 window.ESCENA_PRODUCTS = [
  {
+  "n": "Tenis Nucleo the hybrid",
+  "brand": "Nucleo",
+  "cat": "tenis",
+  "spec": "",
+  "price": 160000,
+  "sku": "TNS-NUC-001",
+  "units": 2,
+  "imgFit": "cover",
+  "sizes": [
+   {
+    "label": "39",
+    "units": 1
+   },
+   {
+    "label": "40",
+    "units": 1
+   }
+  ],
+  "slug": "tenis-nucleo-the-hybrid",
+  "img": "assets/img/products/tenis-nucleo-the-hybrid-mxdsxxz0p6lt.jpg?v=1796680105856"
+ },
+ {
   "n": "Llantas Maxxis Hookworm 2.50\"",
   "brand": "Maxxis",
   "cat": "llantas",
