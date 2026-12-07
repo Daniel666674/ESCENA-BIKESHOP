@@ -11623,5 +11623,15 @@ window.ESCENA_AUDIT = [
    "timon-snafu-noa-cromado"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-07T21:48:38.669Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto nuevo, 1 foto subida",
+  "created": [
+   "tenis-nucleo-the-hybrid"
+  ],
+  "edited": [],
+  "deleted": []
  }
 ];
