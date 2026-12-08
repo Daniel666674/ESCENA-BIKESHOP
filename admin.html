@@ -424,6 +424,41 @@
 
     .toast { position: fixed; top: 1.2rem; right: 1.4rem; z-index: 650; background: var(--ink); color: #fff; padding: .7rem 1.1rem; border-radius: 8px; font-size: .8rem; opacity: 0; transform: translateY(-8px); transition: opacity .2s, transform .2s; pointer-events: none; }
     .toast.show { opacity: 1; transform: translateY(0); }
+
+    /* ---- Editor visual (true drag/resize/edit canvas over a live iframe) ---- */
+    .ed-toolbar { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; margin-bottom: 1rem; }
+    .ed-toolbar-spacer { flex: 1; }
+    .ed-page-pick { font-size: .78rem; font-weight: 700; color: var(--muted); display: flex; align-items: center; gap: .4rem; }
+    .ed-page-pick select { font-family: inherit; font-size: .8rem; padding: .4rem .5rem; border: 1px solid var(--card-line); border-radius: 6px; }
+    .ed-shell { display: grid; grid-template-columns: 1fr 280px; gap: 1rem; align-items: start; }
+    @media (max-width: 900px) { .ed-shell { grid-template-columns: 1fr; } }
+    .ed-canvas-wrap { position: relative; border: 1px solid var(--card-line); border-radius: 10px; overflow: hidden; background: #fff; height: 78vh; }
+    .ed-frame { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    .ed-overlay { position: absolute; inset: 0; pointer-events: none; }
+    .ed-box {
+      position: absolute; box-sizing: border-box; border: 1.5px dashed rgba(124,58,237,.55);
+      pointer-events: auto; cursor: grab;
+    }
+    .ed-box:hover { border-color: #7C3AED; background: rgba(124,58,237,.06); }
+    .ed-box.is-selected { border: 2px solid #7C3AED; background: rgba(124,58,237,.08); cursor: move; }
+    .ed-box.is-dragging { cursor: grabbing; }
+    .ed-handle {
+      position: absolute; width: 10px; height: 10px; background: #7C3AED; border: 1.5px solid #fff;
+      border-radius: 2px; pointer-events: auto;
+    }
+    .ed-handle.nw { left: -5px; top: -5px; cursor: nwse-resize; }
+    .ed-handle.ne { right: -5px; top: -5px; cursor: nesw-resize; }
+    .ed-handle.sw { left: -5px; bottom: -5px; cursor: nesw-resize; }
+    .ed-handle.se { right: -5px; bottom: -5px; cursor: nwse-resize; }
+    .ed-side { border: 1px solid var(--card-line); border-radius: 10px; padding: 1rem; background: #fff; }
+    .ed-side-head { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; font-weight: 800; color: var(--muted); margin-bottom: .8rem; }
+    .ed-empty { font-size: .82rem; color: var(--muted); line-height: 1.5; }
+    .ed-inspector-id { font-size: .72rem; font-family: monospace; color: #7C3AED; background: #f5f0ff; display: inline-block; padding: .25rem .5rem; border-radius: 5px; margin-bottom: .8rem; word-break: break-all; }
+    .ed-hint { font-size: .78rem; color: var(--muted); line-height: 1.5; margin-bottom: .8rem; }
+    .ed-field-row { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; margin-bottom: .8rem; }
+    .ed-field-row label { font-size: .7rem; font-weight: 700; color: var(--muted); display: flex; flex-direction: column; gap: .3rem; }
+    .ed-field-row input { font-family: inherit; font-size: .8rem; padding: .4rem .5rem; border: 1px solid var(--card-line); border-radius: 6px; }
+    #edInspectorImage { margin-bottom: .8rem; }
   </style>
 </head>
 <body>
@@ -506,6 +541,7 @@
       <button type="button" class="admin-nav-btn" data-section="secAnaliticas">Analíticas</button>
       <button type="button" class="admin-nav-btn" data-section="secInventario">Inventario</button>
       <button type="button" class="admin-nav-btn" data-section="secPagina">Página principal</button>
+      <button type="button" class="admin-nav-btn" data-section="secEditor">Editor visual</button>
       <button type="button" class="admin-nav-btn" data-section="secActividad">Actividad</button>
       <button type="button" class="admin-nav-btn" data-section="secAgenda">Agenda</button>
     </div>
@@ -830,6 +866,55 @@
       </div>
       <button type="button" class="btn btn-violet btn-sm" id="siteTextSaveBtn" style="margin-top:1rem;">Guardar textos</button>
       <p class="pmodal-sizes-total" id="siteTextStatus"></p>
+      </section>
+
+      <section id="secEditor" style="display:none;">
+      <h2 class="section-title">Editor visual<span class="demo-tag" id="editorDirtyTag" style="display:none;background:#fdf0d5;color:#935f00;">Cambios sin publicar</span></h2>
+      <p class="section-sub">Haz clic en cualquier texto o foto marcada para seleccionarla: arrástrala, cambia su tamaño, edita el texto en el sitio, o reemplaza la foto. Los cambios solo se ven aquí hasta que des <b>Publicar</b>.</p>
+
+      <div class="ed-toolbar">
+        <label class="ed-page-pick">Página
+          <select id="edPageSelect">
+            <option value="inicio">Inicio</option>
+          </select>
+        </label>
+        <button type="button" class="btn btn-line btn-sm" id="edUndoBtn" disabled>&#8630; Deshacer</button>
+        <button type="button" class="btn btn-line btn-sm" id="edRedoBtn" disabled>&#8631; Rehacer</button>
+        <button type="button" class="btn btn-line btn-sm" id="edResetAllBtn">Quitar todos los cambios</button>
+        <span class="ed-toolbar-spacer"></span>
+        <button type="button" class="btn btn-violet btn-sm" id="edPublishBtn" disabled>Publicar cambios</button>
+      </div>
+
+      <div class="ed-shell">
+        <div class="ed-canvas-wrap">
+          <iframe id="edFrame" class="ed-frame" title="Vista editable del sitio"></iframe>
+          <div id="edOverlay" class="ed-overlay"></div>
+        </div>
+        <aside class="ed-side">
+          <div class="ed-side-head">Elemento seleccionado</div>
+          <div id="edInspectorEmpty" class="ed-empty">Haz clic en un texto o foto con borde punteado para editarlo.</div>
+          <div id="edInspector" style="display:none;">
+            <p class="ed-inspector-id" id="edSelId"></p>
+            <div id="edInspectorImage" style="display:none;">
+              <button type="button" class="btn btn-line btn-sm" id="edReplaceImageBtn">Reemplazar foto</button>
+              <input type="file" id="edImageInput" accept="image/jpeg,image/png,image/webp,image/*" style="display:none;" />
+            </div>
+            <div id="edInspectorText" style="display:none;">
+              <p class="ed-hint">Doble clic sobre el elemento, en el sitio, para editar el texto directamente.</p>
+            </div>
+            <div class="ed-field-row">
+              <label>Ancho<input type="text" id="edFieldWidth" placeholder="auto" /></label>
+              <label>Alto<input type="text" id="edFieldHeight" placeholder="auto" /></label>
+            </div>
+            <div class="ed-field-row">
+              <label>Tamaño de letra<input type="text" id="edFieldFontSize" placeholder="auto" /></label>
+              <label>Color<input type="text" id="edFieldColor" placeholder="auto" /></label>
+            </div>
+            <button type="button" class="btn btn-line btn-sm" id="edResetOneBtn">Restablecer este elemento</button>
+          </div>
+        </aside>
+      </div>
+      <p class="pmodal-sizes-total" id="editorStatus"></p>
       </section>
 
       <section id="secActividad" style="display:none;">
@@ -1556,6 +1641,440 @@
     });
   }
 
+  /* ============================================================================
+   * EDITOR VISUAL — true drag/resize/edit-in-place canvas over a live iframe
+   * of the real site. Same-origin iframe, so the editor reaches directly into
+   * its contentDocument (no postMessage plumbing needed). Elements are only
+   * editable if the page markup tags them with data-edit-id (see
+   * assets/js/page-overrides.js for the runtime that applies saved edits on
+   * every normal page load, and index.html for the first tagged page).
+   *
+   * Model: edDraft holds {editId: {html?, image?, style?}} for the page
+   * currently open. It starts as a clone of what's already published
+   * (window.ESCENA_OVERRIDES.published inside the iframe), gets mutated live
+   * as the admin drags/resizes/types/replaces photos, and is only written to
+   * assets/data/page-overrides.json on "Publicar cambios" — so dragging
+   * something around and changing your mind costs nothing.
+   * ============================================================================ */
+  var edPageKey = "inicio";
+  var edDraft = {};
+  var edHistory = [];
+  var edHistoryIndex = -1;
+  var edSelectedId = null;
+  var edBoxEls = {}; // editId -> {target, box}
+  var edOriginals = {}; // editId -> {html, image} as first seen this page-load, before any session edit
+  var edPendingImages = {}; // editId -> {dataUrl, mime}
+  var edDirty = false;
+  var edRafId = null;
+
+  function edClone(x) { return JSON.parse(JSON.stringify(x)); }
+
+  function parseRemotePageOverrides(text) {
+    if (!text) return {};
+    var m = text.match(/window\.ESCENA_PAGE_OVERRIDES\s*=\s*(\{[\s\S]*\})\s*;?\s*$/);
+    if (!m) return {};
+    try { var o = JSON.parse(m[1]); return (o && typeof o === "object") ? o : {}; } catch (e) { return {}; }
+  }
+
+  function edSetDirty(v) {
+    edDirty = v;
+    dirty = dirty || v; // feeds the site-wide "unpublished changes" warning
+    document.getElementById("editorDirtyTag").style.display = v ? "" : "none";
+    document.getElementById("edPublishBtn").disabled = !v;
+  }
+
+  function edPushHistory() {
+    edHistory = edHistory.slice(0, edHistoryIndex + 1);
+    edHistory.push(edClone(edDraft));
+    edHistoryIndex = edHistory.length - 1;
+    document.getElementById("edUndoBtn").disabled = edHistoryIndex <= 0;
+    document.getElementById("edRedoBtn").disabled = true;
+    edSetDirty(true);
+  }
+
+  function edApplyDraftToFrame() {
+    var win = edFrameWin();
+    if (win && win.ESCENA_OVERRIDES) win.ESCENA_OVERRIDES.applyAll(win.document, edDraft);
+  }
+
+  function edFrameWin() {
+    var f = document.getElementById("edFrame");
+    try { return f.contentWindow; } catch (e) { return null; }
+  }
+
+  function edLoadPage(pageKey) {
+    edPageKey = pageKey;
+    edSelectedId = null;
+    edDraft = {};
+    edHistory = [];
+    edHistoryIndex = -1;
+    edSetDirty(false);
+    document.getElementById("edInspector").style.display = "none";
+    document.getElementById("edInspectorEmpty").style.display = "";
+    document.getElementById("editorStatus").textContent = "Cargando página…";
+    var frame = document.getElementById("edFrame");
+    function onReady() {
+      var win = edFrameWin();
+      if (!win) return;
+      edDraft = edClone(win.ESCENA_OVERRIDES.published || {});
+      edPushHistory();
+      edHistoryIndex = 0; // the loaded state is the baseline, not an undoable "change"
+      document.getElementById("edUndoBtn").disabled = true;
+      edSetDirty(false);
+      edRebuildOverlay();
+      document.getElementById("editorStatus").textContent = Object.keys(edDraft).length
+        ? "Cargado — " + Object.keys(edDraft).length + " elemento(s) con cambios ya publicados."
+        : "Cargado — sin cambios publicados todavía en esta página.";
+    }
+    // window.ESCENA_PAGE_OVERRIDES loads synchronously in <head>, and
+    // page-overrides.js applies + exposes .published synchronously at the
+    // end of body — both run well before the iframe's load event, so this
+    // is normally ready on the very first check. The one retry only covers
+    // a page that doesn't include page-overrides.js at all (not yet wired
+    // for visual editing) racing a slow final check.
+    frame.onload = function () {
+      var attempts = 0;
+      (function poll() {
+        var win = edFrameWin();
+        if (win && win.ESCENA_OVERRIDES && win.ESCENA_OVERRIDES.published) { onReady(); return; }
+        attempts++;
+        if (attempts > 3) {
+          document.getElementById("editorStatus").textContent = "Esta página no tiene elementos marcados como editables todavía.";
+          edRebuildOverlay();
+          return;
+        }
+        setTimeout(poll, 150);
+      })();
+    };
+    frame.src = pageKey + "?editor=1&v=" + Date.now();
+  }
+
+  /* ---- Overlay: one .ed-box per [data-edit-id], repositioned every frame
+     while the tab is open (cheap: at most a few dozen elements) so drags,
+     iframe scrolling and window resizes never leave a stale box behind. ---- */
+  function edRebuildOverlay() {
+    var win = edFrameWin();
+    var overlay = document.getElementById("edOverlay");
+    overlay.innerHTML = "";
+    edBoxEls = {};
+    edOriginals = {};
+    if (!win) return;
+    win.document.querySelectorAll("[data-edit-id]").forEach(function (el) {
+      var id = el.getAttribute("data-edit-id");
+      var imgProp = win.ESCENA_OVERRIDES.getImageProp(el);
+      edOriginals[id] = {
+        html: imgProp ? null : el.innerHTML,
+        image: imgProp === "poster" ? el.poster : imgProp === "src" ? el.src : (el.style.backgroundImage || "").replace(/^url\(['"]?/, "").replace(/['"]?\)$/, "")
+      };
+      var box = document.createElement("div");
+      box.className = "ed-box";
+      box.dataset.editId = id;
+      ["nw", "ne", "sw", "se"].forEach(function (pos) {
+        var h = document.createElement("div");
+        h.className = "ed-handle " + pos;
+        h.dataset.handle = pos;
+        h.style.display = "none";
+        box.appendChild(h);
+      });
+      overlay.appendChild(box);
+      edBoxEls[id] = { target: el, box: box };
+    });
+    edSyncOverlayPositions();
+  }
+
+  // Note: the iframe and #edOverlay are both position:absolute; inset:0
+  // inside the same .ed-canvas-wrap, so an element's getBoundingClientRect()
+  // inside the iframe (origin = iframe's own top-left) already lines up with
+  // the overlay's coordinate space 1:1 — no offset math needed.
+  function edSyncOverlayPositions() {
+    var win = edFrameWin();
+    if (!win) return;
+    Object.keys(edBoxEls).forEach(function (id) {
+      var entry = edBoxEls[id];
+      var r;
+      try { r = entry.target.getBoundingClientRect(); } catch (e) { return; }
+      entry.box.style.left = (r.left) + "px";
+      entry.box.style.top = (r.top) + "px";
+      entry.box.style.width = Math.max(r.width, 4) + "px";
+      entry.box.style.height = Math.max(r.height, 4) + "px";
+    });
+  }
+
+  function edStartRaf() {
+    if (edRafId) return;
+    (function tick() {
+      if (!document.getElementById("secEditor") || document.getElementById("secEditor").style.display === "none") {
+        edRafId = null; return;
+      }
+      edSyncOverlayPositions();
+      edRafId = requestAnimationFrame(tick);
+    })();
+  }
+
+  function edSelect(id) {
+    Object.keys(edBoxEls).forEach(function (k) {
+      edBoxEls[k].box.classList.toggle("is-selected", k === id);
+      edBoxEls[k].box.querySelectorAll(".ed-handle").forEach(function (h) { h.style.display = k === id ? "" : "none"; });
+    });
+    edSelectedId = id;
+    if (!id) {
+      document.getElementById("edInspector").style.display = "none";
+      document.getElementById("edInspectorEmpty").style.display = "";
+      return;
+    }
+    document.getElementById("edInspector").style.display = "";
+    document.getElementById("edInspectorEmpty").style.display = "none";
+    document.getElementById("edSelId").textContent = id;
+    var win = edFrameWin();
+    var el = edBoxEls[id].target;
+    var imgProp = win.ESCENA_OVERRIDES.getImageProp(el);
+    document.getElementById("edInspectorImage").style.display = imgProp ? "" : "none";
+    document.getElementById("edInspectorText").style.display = imgProp ? "none" : "";
+    var cs = win.getComputedStyle(el);
+    var ov = (edDraft[id] && edDraft[id].style) || {};
+    document.getElementById("edFieldWidth").value = ov.width || "";
+    document.getElementById("edFieldHeight").value = ov.height || "";
+    document.getElementById("edFieldFontSize").value = ov.fontSize || "";
+    document.getElementById("edFieldColor").value = ov.color || "";
+  }
+
+  function edSetStyle(id, patch) {
+    edDraft[id] = edDraft[id] || {};
+    edDraft[id].style = Object.assign({}, edDraft[id].style, patch);
+    var win = edFrameWin();
+    win.ESCENA_OVERRIDES.applyOne(edBoxEls[id].target, { style: patch });
+  }
+
+  function edResetOne(id) {
+    delete edDraft[id];
+    var win = edFrameWin();
+    var el = edBoxEls[id].target;
+    var orig = edOriginals[id] || {};
+    var imgProp = win.ESCENA_OVERRIDES.getImageProp(el);
+    if (imgProp === "poster") el.poster = orig.image || "";
+    else if (imgProp === "src") el.src = orig.image || "";
+    else if (imgProp === "bg") el.style.backgroundImage = orig.image ? "url('" + orig.image + "')" : "";
+    else if (orig.html != null) el.innerHTML = orig.html;
+    ["transform", "width", "height", "fontSize", "color"].forEach(function (k) { el.style[k] = ""; });
+    delete edPendingImages[id];
+    edSyncOverlayPositions();
+    edPushHistory();
+    edSelect(id);
+  }
+
+  // One shared drag/resize state + ONE pair of window-level mousemove/mouseup
+  // listeners for the whole editor (registered once in initEditor), instead
+  // of a pair per box: boxes get torn down and rebuilt on every page
+  // load/reset, and window-level listeners don't get garbage-collected with
+  // them, so per-box listeners would otherwise accumulate for the life of
+  // the admin session.
+  var edDragState = null; // {id, mode:"move"|"resize", pos, startX, startY, startTranslate, startW, startH}
+
+  function edInit_Drag(box, id) {
+    box.addEventListener("mousedown", function (e) {
+      if (e.target.classList.contains("ed-handle")) return;
+      edSelect(id);
+      box.classList.add("is-dragging");
+      var m = /translate\(([-\d.]+)px,\s*([-\d.]+)px\)/.exec((edDraft[id] && edDraft[id].style && edDraft[id].style.transform) || "");
+      edDragState = {
+        id: id, mode: "move",
+        startX: e.clientX, startY: e.clientY,
+        startTranslate: m ? { x: parseFloat(m[1]), y: parseFloat(m[2]) } : { x: 0, y: 0 }
+      };
+      e.preventDefault();
+    });
+    box.querySelectorAll(".ed-handle").forEach(function (h) {
+      h.addEventListener("mousedown", function (e) {
+        e.stopPropagation(); e.preventDefault();
+        var r = edBoxEls[id].target.getBoundingClientRect();
+        edDragState = {
+          id: id, mode: "resize", pos: h.dataset.handle,
+          startW: r.width, startH: r.height, startX: e.clientX, startY: e.clientY
+        };
+      });
+    });
+    box.addEventListener("dblclick", function (e) {
+      var win = edFrameWin();
+      var el = edBoxEls[id].target;
+      if (win.ESCENA_OVERRIDES.getImageProp(el)) return; // images: use "Reemplazar foto" instead
+      box.style.pointerEvents = "none";
+      el.contentEditable = "true";
+      el.focus();
+      function commit() {
+        el.contentEditable = "false";
+        box.style.pointerEvents = "";
+        edDraft[id] = edDraft[id] || {};
+        edDraft[id].html = el.innerHTML;
+        edPushHistory();
+        el.removeEventListener("blur", commit);
+      }
+      el.addEventListener("blur", commit);
+    });
+  }
+
+  function edInit_GlobalDragListeners() {
+    window.addEventListener("mousemove", function (e) {
+      if (!edDragState) return;
+      var s = edDragState, win = edFrameWin(), entry = edBoxEls[s.id];
+      if (!win || !entry) return;
+      if (s.mode === "move") {
+        var dx = s.startTranslate.x + (e.clientX - s.startX);
+        var dy = s.startTranslate.y + (e.clientY - s.startY);
+        win.ESCENA_OVERRIDES.applyOne(entry.target, { style: { transform: "translate(" + dx + "px," + dy + "px)" } });
+      } else {
+        var ddx = e.clientX - s.startX, ddy = e.clientY - s.startY;
+        var sx = s.pos.indexOf("e") !== -1 ? 1 : -1;
+        var sy = s.pos.indexOf("s") !== -1 ? 1 : -1;
+        var w = Math.max(20, s.startW + ddx * sx);
+        var ht = Math.max(20, s.startH + ddy * sy);
+        win.ESCENA_OVERRIDES.applyOne(entry.target, { style: { width: w + "px", height: ht + "px" } });
+      }
+      edSyncOverlayPositions();
+    });
+    window.addEventListener("mouseup", function () {
+      if (!edDragState) return;
+      var s = edDragState, entry = edBoxEls[s.id];
+      edDragState = null;
+      if (!entry) return;
+      entry.box.classList.remove("is-dragging");
+      var el = entry.target;
+      edDraft[s.id] = edDraft[s.id] || {};
+      if (s.mode === "move") {
+        edDraft[s.id].style = Object.assign({}, edDraft[s.id].style, { transform: el.style.transform });
+      } else {
+        edDraft[s.id].style = Object.assign({}, edDraft[s.id].style, { width: el.style.width, height: el.style.height });
+        if (edSelectedId === s.id) edSelect(s.id); // refresh width/height fields
+      }
+      edPushHistory();
+    });
+  }
+
+  function edPickImageFile(file) {
+    if (!edSelectedId || !file) return;
+    var id = edSelectedId;
+    var img = new Image();
+    var reader = new FileReader();
+    reader.onload = function () {
+      img.onload = function () {
+        var maxW = 1600;
+        var scale = Math.min(1, maxW / img.width);
+        var c = document.createElement("canvas");
+        c.width = Math.round(img.width * scale);
+        c.height = Math.round(img.height * scale);
+        c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+        var dataUrl = c.toDataURL("image/jpeg", 0.85);
+        edPendingImages[id] = { dataUrl: dataUrl };
+        var win = edFrameWin();
+        win.ESCENA_OVERRIDES.applyOne(edBoxEls[id].target, { image: dataUrl });
+        edDraft[id] = edDraft[id] || {};
+        edDraft[id].image = dataUrl; // replaced with the real committed path at publish time
+        edPushHistory();
+      };
+      img.src = reader.result;
+    };
+    reader.readAsDataURL(file);
+  }
+
+  function edPublish() {
+    var btn = document.getElementById("edPublishBtn");
+    var status = document.getElementById("editorStatus");
+    btn.disabled = true;
+    status.textContent = "Subiendo fotos…";
+    var ids = Object.keys(edPendingImages);
+    ids.reduce(function (p, id) {
+      return p.then(function () {
+        var path = "assets/img/overrides/" + edPageKey + "-" + id + "-" + Date.now() + ".jpg";
+        var base64 = edPendingImages[id].dataUrl.split(",")[1];
+        return ghPutFile(path, base64, "Editor visual: foto de " + id, null, true).then(function () {
+          edDraft[id].image = path + "?v=" + Date.now();
+          delete edPendingImages[id];
+        });
+      });
+    }, Promise.resolve()).then(function () {
+      status.textContent = "Publicando…";
+      // Same "window.X = {...};" convention as site-text.js (see
+      // parseRemoteSiteText/saveSiteText above) — assets/js/, not
+      // assets/data/, which tools/generate-feeds.py treats as build-time-
+      // only output never committed to git (see that script's header).
+      return ghPutWithRetry("assets/js/page-overrides-data.js", "Editor visual: " + edPageKey, function (text) {
+        var all = parseRemotePageOverrides(text);
+        all[edPageKey] = edDraft;
+        return "window.ESCENA_PAGE_OVERRIDES = " + JSON.stringify(all, null, 1) + ";\n";
+      }, false);
+    }).then(function () {
+      edSetDirty(false);
+      var win = edFrameWin();
+      if (win && win.ESCENA_OVERRIDES) win.ESCENA_OVERRIDES.published = edClone(edDraft);
+      status.textContent = "Publicado ✓";
+      showToast("Editor visual publicado");
+    }).catch(function (e) {
+      status.textContent = "Error al publicar: " + e.message;
+      btn.disabled = false;
+    });
+  }
+
+  function initEditor() {
+    var overlay = document.getElementById("edOverlay");
+    overlay.addEventListener("mousedown", function (e) {
+      var box = e.target.closest(".ed-box");
+      if (box && !e.target.classList.contains("ed-handle")) edSelect(box.dataset.editId);
+    });
+    // Wire drag/resize/dblclick handlers once per box, right after each
+    // overlay rebuild (edRebuildOverlay recreates the boxes from scratch).
+    var _origRebuild = edRebuildOverlay;
+    edRebuildOverlay = function () {
+      _origRebuild();
+      Object.keys(edBoxEls).forEach(function (id) { edInit_Drag(edBoxEls[id].box, id); });
+    };
+
+    document.getElementById("edPageSelect").addEventListener("change", function (e) { edLoadPage(e.target.value); });
+    document.getElementById("edUndoBtn").addEventListener("click", function () {
+      if (edHistoryIndex <= 0) return;
+      edHistoryIndex--;
+      edDraft = edClone(edHistory[edHistoryIndex]);
+      edApplyDraftToFrame();
+      document.getElementById("edRedoBtn").disabled = false;
+      document.getElementById("edUndoBtn").disabled = edHistoryIndex <= 0;
+      edSetDirty(edHistoryIndex > 0);
+    });
+    document.getElementById("edRedoBtn").addEventListener("click", function () {
+      if (edHistoryIndex >= edHistory.length - 1) return;
+      edHistoryIndex++;
+      edDraft = edClone(edHistory[edHistoryIndex]);
+      edApplyDraftToFrame();
+      document.getElementById("edUndoBtn").disabled = false;
+      document.getElementById("edRedoBtn").disabled = edHistoryIndex >= edHistory.length - 1;
+      edSetDirty(true);
+    });
+    document.getElementById("edResetAllBtn").addEventListener("click", function () {
+      if (!confirm("¿Quitar todos los cambios sin publicar de esta página?")) return;
+      edLoadPage(edPageKey);
+    });
+    document.getElementById("edResetOneBtn").addEventListener("click", function () {
+      if (edSelectedId) edResetOne(edSelectedId);
+    });
+    document.getElementById("edPublishBtn").addEventListener("click", edPublish);
+    document.getElementById("edReplaceImageBtn").addEventListener("click", function () {
+      document.getElementById("edImageInput").click();
+    });
+    document.getElementById("edImageInput").addEventListener("change", function (e) {
+      if (e.target.files[0]) edPickImageFile(e.target.files[0]);
+      e.target.value = "";
+    });
+    ["edFieldWidth", "edFieldHeight", "edFieldFontSize", "edFieldColor"].forEach(function (fieldId) {
+      var prop = { edFieldWidth: "width", edFieldHeight: "height", edFieldFontSize: "fontSize", edFieldColor: "color" }[fieldId];
+      document.getElementById(fieldId).addEventListener("change", function (e) {
+        if (!edSelectedId) return;
+        var v = e.target.value.trim();
+        var patch = {}; patch[prop] = v || "";
+        edSetStyle(edSelectedId, patch);
+        edPushHistory();
+      });
+    });
+    window.addEventListener("resize", edSyncOverlayPositions);
+    edInit_GlobalDragListeners();
+  }
+
   /* ---- Toast ---- */
   var toast = document.getElementById("toast");
   function showToast(msg) {
@@ -1575,18 +2094,20 @@
   }
   function applyOwnerOnlySections() {
     var isOwner = isOwnerOnlySession();
-    var navBtn = document.querySelector('.admin-nav-btn[data-section="secPagina"]');
-    if (navBtn) navBtn.style.display = isOwner ? "" : "none";
-    if (!isOwner) {
-      var sec = document.getElementById("secPagina");
-      if (sec) sec.style.display = "none";
-    }
+    ["secPagina", "secEditor"].forEach(function (id) {
+      var navBtn = document.querySelector('.admin-nav-btn[data-section="' + id + '"]');
+      if (navBtn) navBtn.style.display = isOwner ? "" : "none";
+      if (!isOwner) {
+        var sec = document.getElementById(id);
+        if (sec) sec.style.display = "none";
+      }
+    });
   }
   function showApp() {
     gate.style.display = "none";
     adminApp.classList.add("show");
     applyOwnerOnlySections();
-    if (!appInited) { appInited = true; initDashboard(); initInventory(); initAdminNav(); }
+    if (!appInited) { appInited = true; initDashboard(); initInventory(); initAdminNav(); initEditor(); }
   }
   function showGate() {
     adminApp.classList.remove("show");
@@ -1654,15 +2175,23 @@
       showAdminSection(btn.getAttribute("data-section"));
     });
   }
+  var edLoadedOnce = false;
   function showAdminSection(id) {
-    if (id === "secPagina" && !isOwnerOnlySession()) return; // restricted — see OWNER_LEVEL_EMAILS/applyOwnerOnlySections
-    ["secResumen", "secAnaliticas", "secInventario", "secPagina", "secActividad", "secAgenda"].forEach(function (secId) {
+    if ((id === "secPagina" || id === "secEditor") && !isOwnerOnlySession()) return; // restricted — see OWNER_LEVEL_EMAILS/applyOwnerOnlySections
+    ["secResumen", "secAnaliticas", "secInventario", "secPagina", "secEditor", "secActividad", "secAgenda"].forEach(function (secId) {
       var el = document.getElementById(secId);
       if (el) el.style.display = secId === id ? "" : "none";
     });
     document.querySelectorAll(".admin-nav-btn").forEach(function (b) {
       b.classList.toggle("is-active", b.getAttribute("data-section") === id);
     });
+    // Lazy: the editor's iframe loads the full homepage (video, images, its
+    // own scripts) — not worth paying for on every admin login, only once
+    // this tab is actually opened.
+    if (id === "secEditor") {
+      edStartRaf();
+      if (!edLoadedOnce) { edLoadedOnce = true; edLoadPage(edPageKey); }
+    }
   }
 
   document.getElementById("tokenForm").addEventListener("submit", function (e) {

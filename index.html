@@ -46,6 +46,7 @@
   <script>document.write('<scr'+'ipt src="assets/js/category-photo.js?v='+Math.floor(Date.now()/60000)+'"><\/scr'+'ipt>');</script>
   <script>document.write('<scr'+'ipt src="assets/js/hero-slides.js?v='+Math.floor(Date.now()/60000)+'"><\/scr'+'ipt>');</script>
   <script>document.write('<scr'+'ipt src="assets/js/site-text.js?v='+Math.floor(Date.now()/60000)+'"><\/scr'+'ipt>');</script>
+  <script>document.write('<scr'+'ipt src="assets/js/page-overrides-data.js?v='+Math.floor(Date.now()/60000)+'"><\/scr'+'ipt>');</script>
 
   <!-- ============ Fonts ============ -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -438,7 +439,7 @@
 .u-link-ico svg { width: 12px; height: 12px; fill: currentColor; flex-shrink: 0; }
 </style>
 </head>
-<body>
+<body data-page="inicio">
 
 
 <!-- ============ NAV (two-tier department header) ============ -->
@@ -544,7 +545,7 @@
 <section class="hero" aria-label="Video del Team ESCENABMX">
   <h1 class="sr-only">ESCENABMX — Tienda BMX en Bogotá, Colombia</h1>
   <div class="vplayer hero-player" role="button" tabindex="0" aria-label="Reproducir video del Team ESCENA (1:20)">
-    <video preload="none" playsinline poster="assets/img/team/team-video-1.jpg"><source src="assets/video/team/team-video-1.mp4" type="video/mp4" /></video>
+    <video data-edit-id="hero-poster" preload="none" playsinline poster="assets/img/team/team-video-1.jpg"><source src="assets/video/team/team-video-1.mp4" type="video/mp4" /></video>
     <span class="vp-play" aria-hidden="true"></span>
     <span class="vp-foot">Toca para ver con sonido</span>
   </div>
@@ -573,8 +574,8 @@
   <div class="wrap">
     <div class="sec-head sec-head-row">
       <div>
-        <span class="eyebrow">Las más vendidas</span>
-        <h2>BICICLETAS</h2>
+        <span class="eyebrow" data-edit-id="masvendidas-eyebrow">Las más vendidas</span>
+        <h2 data-edit-id="masvendidas-heading">BICICLETAS</h2>
       </div>
       <div class="rail-nav"><button class="rail-btn" type="button" data-dir="-1" aria-label="Anteriores">&#8249;</button><button class="rail-btn" type="button" data-dir="1" aria-label="Siguientes">&#8250;</button></div>
     </div>
@@ -587,25 +588,25 @@
 <section id="categorias" class="panel-sec">
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow">Encontrá tu parte</span>
-      <h2><a href="tienda" class="sec-head-link">TIENDA VIRTUAL DE BMX</a></h2>
+      <span class="eyebrow" data-edit-id="categorias-eyebrow">Encontrá tu parte</span>
+      <h2 data-edit-id="categorias-heading"><a href="tienda" class="sec-head-link">TIENDA VIRTUAL DE BMX</a></h2>
     </div>
     <div class="cats cats-5" id="catsGrid">
-      <a href="categoria/marcos" class="cat" data-cat="marcos" data-top="marcos" style="background-image:url('assets/img/products/total-marco-2075-blanco-azul.jpg?v=1792523555864')">
+      <a href="categoria/marcos" class="cat" data-cat="marcos" data-top="marcos" data-edit-id="cat-marcos-img" style="background-image:url('assets/img/products/total-marco-2075-blanco-azul.jpg?v=1792523555864')">
         <video muted loop playsinline preload="none" aria-hidden="true"></video>
-        <div class="content"><h3>Marcos</h3></div>
+        <div class="content"><h3 data-edit-id="cat-marcos-title">Marcos</h3></div>
       </a>
-      <a href="categoria/bielas" class="cat" data-cat="bielas" data-top="bielas" style="background-image:url('assets/img/products/bielas-fitbikeco-blunt-cromada-mu1u8rjwm2sb.jpg?v=1792523555864')">
+      <a href="categoria/bielas" class="cat" data-cat="bielas" data-top="bielas" data-edit-id="cat-bielas-img" style="background-image:url('assets/img/products/bielas-fitbikeco-blunt-cromada-mu1u8rjwm2sb.jpg?v=1792523555864')">
         <video muted loop playsinline preload="none" aria-hidden="true"></video>
-        <div class="content"><h3>Bielas</h3></div>
+        <div class="content"><h3 data-edit-id="cat-bielas-title">Bielas</h3></div>
       </a>
-      <a href="categoria/horquillas" class="cat" data-cat="horquillas" data-top="horquillas" style="background-image:url('assets/img/products/tenedor-fiend-process-v2-cromado-mudfalrjqx33.jpg?v=1792523555864')">
+      <a href="categoria/horquillas" class="cat" data-cat="horquillas" data-top="horquillas" data-edit-id="cat-horquillas-img" style="background-image:url('assets/img/products/tenedor-fiend-process-v2-cromado-mudfalrjqx33.jpg?v=1792523555864')">
         <video muted loop playsinline preload="none" aria-hidden="true"></video>
-        <div class="content"><h3>Tenedores</h3></div>
+        <div class="content"><h3 data-edit-id="cat-horquillas-title">Tenedores</h3></div>
       </a>
-      <a href="categoria/manzana-trasera" class="cat" data-cat="manzana-trasera" data-top="manzana-trasera" data-top-match="^cassette" style="background-image:url('assets/img/products/cassette-profile-mini-azul-mubumpxnmqrn.jpg?v=1792523555864')">
+      <a href="categoria/manzana-trasera" class="cat" data-cat="manzana-trasera" data-top="manzana-trasera" data-top-match="^cassette" data-edit-id="cat-cassettes-img" style="background-image:url('assets/img/products/cassette-profile-mini-azul-mubumpxnmqrn.jpg?v=1792523555864')">
         <video muted loop playsinline preload="none" aria-hidden="true"></video>
-        <div class="content"><h3>Cassettes</h3></div>
+        <div class="content"><h3 data-edit-id="cat-cassettes-title">Cassettes</h3></div>
       </a>
       <a href="tienda" class="cat cat-all">
         <div class="content"><h3>Ver todo</h3></div>
@@ -619,8 +620,8 @@
   <div class="wrap">
     <div class="sec-head sec-head-row">
       <div>
-        <span class="eyebrow">Skate</span>
-        <h2>MADEROS</h2>
+        <span class="eyebrow" data-edit-id="maderos-eyebrow">Skate</span>
+        <h2 data-edit-id="maderos-heading">MADEROS</h2>
       </div>
       <div class="rail-nav"><button class="rail-btn" type="button" data-dir="-1" aria-label="Anteriores">&#8249;</button><button class="rail-btn" type="button" data-dir="1" aria-label="Siguientes">&#8250;</button></div>
     </div>
@@ -632,8 +633,8 @@
 <section id="skate-tienda" class="panel-sec">
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow">Skate shop</span>
-      <h2><a href="skate" class="sec-head-link">TIENDA VIRTUAL SKATE</a></h2>
+      <span class="eyebrow" data-edit-id="skatetienda-eyebrow">Skate shop</span>
+      <h2 data-edit-id="skatetienda-heading"><a href="skate" class="sec-head-link">TIENDA VIRTUAL SKATE</a></h2>
     </div>
     <div class="cats" id="skateGrid">
       <a href="categoria/skate-lijas" class="cat" data-top="skate-lijas" data-top-pick="lija-diseno-6" style="background-image:url('assets/img/products/lija-diseno-6-mtakk9jbefjn.jpg?v=1792523555864')"><div class="content"><h3>Lijas</h3></div></a>
@@ -670,9 +671,9 @@
 <section id="team" class="team" aria-labelledby="teamHeading">
   <div class="wrap">
     <div class="team-head">
-      <span class="eyebrow">Riders oficiales</span>
-      <h2 id="teamHeading">TEAM <span class="accent-outline">ESCENA</span></h2>
-      <p>Los riders que prueban cada parte antes de que llegue a la tienda. Así ruedan juntos.</p>
+      <span class="eyebrow" data-edit-id="team-eyebrow">Riders oficiales</span>
+      <h2 id="teamHeading" data-edit-id="team-heading">TEAM <span class="accent-outline">ESCENA</span></h2>
+      <p data-edit-id="team-intro">Los riders que prueban cada parte antes de que llegue a la tienda. Así ruedan juntos.</p>
     </div>
 
     <div class="riders-head"><h3>LOS <span>RIDERS</span></h3></div>
@@ -763,8 +764,8 @@
 <section id="aprende" class="panel-sec">
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow">La escena en vivo</span>
-      <h2>APRENDE CON NOSOTROS</h2>
+      <span class="eyebrow" data-edit-id="aprende-eyebrow">La escena en vivo</span>
+      <h2 data-edit-id="aprende-heading">APRENDE CON NOSOTROS</h2>
     </div>
     <div id="videoGrid" class="video-grid"></div>
     <style>
@@ -1396,5 +1397,6 @@
 <script src="assets/js/cart.js?v=15"></script>
 <script src="assets/js/cookie-consent.js?v=1"></script>
 <script src="assets/js/analytics.js?v=4"></script>
+<script src="assets/js/page-overrides.js?v=1"></script>
 </body>
 </html>
