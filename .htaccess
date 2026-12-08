@@ -43,9 +43,17 @@
   # separate CDN subdomain (p16-sign-*.tiktokcdn(-us).com, not www.tiktok.com),
   # so img-src allowlists that by wildcard — without it the cover fetch
   # succeeds but the browser silently drops the image with no visible error,
-  # just a card with no photo. No script-src or frame-src entries are needed
-  # for either platform since nothing of theirs runs or renders on the page.
-  Header always set Content-Security-Policy "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; img-src 'self' data: https://www.google-analytics.com https://www.gstatic.com https://*.tiktokcdn.com https://*.tiktokcdn-us.com; font-src 'self' https://fonts.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; script-src 'self' 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' blob: https://www.googletagmanager.com https://www.google-analytics.com https://accounts.google.com https://apis.google.com https://www.gstatic.com https://cdn.jsdelivr.net; worker-src 'self' blob:; connect-src 'self' blob: https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://api.github.com https://accounts.google.com https://analyticsdata.googleapis.com https://searchconsole.googleapis.com https://www.googleapis.com https://oauth2.googleapis.com https://cdn.jsdelivr.net https://huggingface.co https://*.huggingface.co https://*.hf.co https://*.xethub.hf.co https://www.tiktok.com; frame-src https://accounts.google.com https://www.google.com;"
+  # just a card with no photo. No script-src entries are needed for either
+  # platform since nothing of theirs runs or renders on the page.
+  #
+  # frame-src additionally allowlists 'self' for admin.html's Editor visual
+  # (assets/js/page-overrides.js's canvas): it opens another page of this
+  # same site in an iframe to overlay the drag/resize/edit UI on top of it.
+  # Without 'self' here, CSP silently blocks that iframe from loading at all
+  # — same failure mode as the Google Maps one above (a blank box, no
+  # visible error) — even though X-Frame-Options: SAMEORIGIN above already
+  # allows it; frame-src is the stricter, more specific directive and wins.
+  Header always set Content-Security-Policy "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; img-src 'self' data: https://www.google-analytics.com https://www.gstatic.com https://*.tiktokcdn.com https://*.tiktokcdn-us.com; font-src 'self' https://fonts.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; script-src 'self' 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' blob: https://www.googletagmanager.com https://www.google-analytics.com https://accounts.google.com https://apis.google.com https://www.gstatic.com https://cdn.jsdelivr.net; worker-src 'self' blob:; connect-src 'self' blob: https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://api.github.com https://accounts.google.com https://analyticsdata.googleapis.com https://searchconsole.googleapis.com https://www.googleapis.com https://oauth2.googleapis.com https://cdn.jsdelivr.net https://huggingface.co https://*.huggingface.co https://*.hf.co https://*.xethub.hf.co https://www.tiktok.com; frame-src 'self' https://accounts.google.com https://www.google.com;"
 </IfModule>
 
 # ============================================================================
