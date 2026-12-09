@@ -6742,7 +6742,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "• Tipo: Pivotal - colaboracion con vans",
   "price": 200000,
   "sku": "SIL-CLT-001",
-  "units": 1,
+  "units": 0,
   "imgs": [
    "assets/img/products/silla-pivotal-cult-old-skool.jpg?v=1792523555864",
    "assets/img/products/silla-pivotal-cult-old-skool.jpg?v=1792523555864",
