@@ -11656,5 +11656,19 @@ window.ESCENA_AUDIT = [
    "timon-gw-gorila-4pc-negro"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-09T02:38:15.093Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "5 productos editados",
+  "created": [],
+  "edited": [
+   "pedales-merritt-p1-negro",
+   "pedales-stolen-thermalite-aqua",
+   "silla-pivotal-fate-negra",
+   "silla-pivotal-federal-tie-die",
+   "poste-pivotal-trueno-negro"
+  ],
+  "deleted": []
  }
 ];
