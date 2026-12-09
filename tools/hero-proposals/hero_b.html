@@ -1,0 +1,58 @@
+<style>
+/* ---------- B · Mosaico (bento): mensaje + accesos directos ---------- */
+.hxb-wrap{max-width:1240px;margin:0 auto;padding:1rem 1.5rem 3rem;display:grid;grid-template-columns:5fr 7fr;gap:1rem}
+.hxb-main{background:linear-gradient(160deg,#17171a 0%,#0e0e10 100%);border:1px solid rgba(255,255,255,.08);border-radius:28px;padding:2.6rem 2.4rem;display:flex;flex-direction:column;justify-content:space-between;min-height:560px;position:relative;overflow:hidden}
+.hxb-main::after{content:"";position:absolute;right:-90px;bottom:-110px;width:360px;height:360px;border-radius:50%;background:radial-gradient(closest-side,rgba(199,154,58,.28),rgba(199,154,58,0));pointer-events:none}
+.hxb-main .hx-h{font-size:clamp(3.4rem,6.2vw,5.6rem)}
+.hxb-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.12);position:relative;z-index:1}
+.hxb-stats b{display:block;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:2.1rem;line-height:1;color:#E8C547}
+.hxb-stats span{display:block;margin-top:.3rem;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.6);line-height:1.35}
+.hxb-grid{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:1rem}
+.hx .hxb-tile{position:relative;border-radius:24px;overflow:hidden;background:#efece4;min-height:272px;display:block;color:#0A0A0A;transition:transform .25s}
+.hxb-tile:hover{transform:translateY(-4px)}
+.hxb-tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:12% 10% 20%;mix-blend-mode:multiply;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.hxb-tile:hover img{transform:scale(1.06) rotate(-1.5deg)}
+.hxb-lbl{position:absolute;left:1.2rem;bottom:1rem;right:1.2rem;display:flex;align-items:flex-end;justify-content:space-between;gap:.6rem}
+.hxb-lbl h3{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:1.9rem;line-height:1;letter-spacing:.02em;margin:0}
+.hxb-lbl small{display:block;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:#6b6b66;margin-top:.25rem;font-weight:600}
+.hxb-go{flex:0 0 40px;height:40px;border-radius:50%;background:#0A0A0A;color:#fff;display:grid;place-items:center;transition:background .2s,color .2s}
+.hxb-tile:hover .hxb-go{background:#E8C547;color:#0A0A0A}
+.hxb-go svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.hxb-tile.is-gold{background:#E8C547;display:flex;flex-direction:column;justify-content:space-between;padding:1.4rem 1.3rem 1.2rem}
+.hxb-tile.is-gold .hxb-big{font-family:'Bebas Neue',sans-serif;font-size:3.1rem;line-height:.92;margin:0}
+.hxb-tile.is-gold p{margin:.5rem 0 0;font-size:.86rem;line-height:1.45;color:rgba(10,10,10,.75)}
+.hxb-tile.is-gold .hxb-lbl{position:static}
+.hx .hxb-tile.is-dark{background:#17171a;color:#fff;border:1px solid rgba(255,255,255,.1)}
+.hxb-tile.is-dark small{color:rgba(255,255,255,.6)}
+.hxb-tile.is-dark .hxb-go{background:#fff;color:#0A0A0A}
+.hxb-badge{position:absolute;left:1.1rem;top:1.1rem;background:#0A0A0A;color:#fff;border-radius:999px;font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;padding:.4rem .75rem}
+@media (max-width:980px){
+ .hxb-wrap{grid-template-columns:1fr;padding-bottom:2rem}
+ .hxb-main{min-height:0;padding:2rem 1.5rem;border-radius:24px}
+ .hxb-main .hx-h{font-size:clamp(3.2rem,16vw,4.6rem)}
+ .hxb-stats{gap:.6rem}.hxb-stats b{font-size:1.7rem}
+ .hxb-tile{min-height:210px;border-radius:20px}
+ .hxb-lbl h3{font-size:1.5rem}
+ .hxb-tile.is-gold .hxb-big{font-size:2.2rem}
+}
+</style>
+<section class="hx hxb">
+  <h1 class="sr-only">ESCENABMX — Tienda BMX en Bogotá, Colombia</h1>
+  <div class="hxb-wrap">
+    <div class="hxb-main">
+      <div>
+        <span class="hx-kicker">Tienda BMX · Bogotá, Colombia</span>
+        <h2 class="hx-h">PARTES QUE<br><em>AGUANTAN</em><br>CALLE</h2>
+        <p class="hx-p">Bicicletas, partes y protecciones de las marcas que usan los riders. Pide por WhatsApp y despachamos a todo el país.</p>
+        <div class="hx-cta"><a class="hx-btn is-gold" href="tienda">Ver la tienda <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="hx-btn is-ghost" href="https://wa.me/573107630504?text=Hola%20ESCENA%2C%20necesito%20ayuda" target="_blank" rel="noopener"><svg class="hx-wa" viewBox="0 0 24 24"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.7.3 1.26.49 1.7.63.72.23 1.36.2 1.87.12.57-.08 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88M20.46 3.49A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.31-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.17-3.48-8.41"/></svg>WhatsApp</a></div>
+      </div>
+      <div class="hxb-stats"><div><b>+500</b><span>Productos en catálogo</span></div><div><b>Todo CO</b><span>Despachos a nivel nacional</span></div><div><b>Taller</b><span>Propio en Bogotá</span></div></div>
+    </div>
+    <div class="hxb-grid">
+      <a class="hxb-tile" href="categoria/bicicletas"><span class="hxb-badge">Las más vendidas</span><img src="assets/img/products/bicicleta-fitbikeco-series-one-gloss-negra-rin-20-mwbfza0xbdhd.jpg" alt="" width="700" height="700"><span class="hxb-lbl"><span><h3>BICICLETAS</h3><small>Desde $650.000</small></span><span class="hxb-go"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></span></a>
+      <a class="hxb-tile" href="tienda"><img src="assets/img/products/bielas-cult-hawk-cromada.jpg" alt="" width="700" height="700"><span class="hxb-lbl"><span><h3>PARTES</h3><small>Bielas · marcos · rines</small></span><span class="hxb-go"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></span></a>
+      <a class="hxb-tile" href="protecciones"><img src="assets/img/products/casco-gw-wasp-full-face.jpg" alt="" width="700" height="700"><span class="hxb-lbl"><span><h3>PROTECCIONES</h3><small>Cascos y rodilleras</small></span><span class="hxb-go"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></span></a>
+      <a class="hxb-tile is-gold" href="armar-bmx"><div><h3 class="hxb-big">ARMA<br>TU BMX</h3><p>Elige cada pieza y te la armamos en el taller.</p></div><span class="hxb-lbl"><small style="color:#0A0A0A">Empezar</small><span class="hxb-go"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></span></a>
+    </div>
+  </div>
+</section>

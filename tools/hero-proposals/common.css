@@ -1,0 +1,20 @@
+/* ===== HERO alternativo (sin video) — base compartida ===== */
+.hx{position:relative;background:#0A0A0A;color:#fff;overflow:hidden;padding:var(--hero-header-offset,118px) 0 0;isolation:isolate}
+.hx *{box-sizing:border-box}
+.hx a{text-decoration:none;color:inherit}
+.hx-kicker{display:inline-flex;align-items:center;gap:.6rem;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:#C79A3A}
+.hx-kicker::before{content:"";width:28px;height:2px;background:#C79A3A}
+.hx-h{font-family:'Bebas Neue',sans-serif;font-weight:400;line-height:.92;letter-spacing:.01em;margin:.6rem 0 0}
+.hx-h em{font-style:normal;color:#E8C547}
+.hx-p{color:rgba(255,255,255,.72);font-size:1.02rem;line-height:1.55;max-width:34rem;margin:1rem 0 0}
+.hx-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem}
+.hx-btn{display:inline-flex;align-items:center;gap:.55rem;padding:.95rem 1.5rem;border-radius:999px;font-weight:700;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;border:1.5px solid transparent;transition:transform .18s,background .18s,color .18s,border-color .18s}
+.hx-btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.hx-btn.is-gold{background:#E8C547;color:#0A0A0A}
+.hx-btn.is-gold:hover{background:#fff;transform:translateY(-2px)}
+.hx-btn.is-ghost{border-color:rgba(255,255,255,.35);color:#fff}
+.hx-btn.is-ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.hx-stage{background:#efece4;border-radius:28px;position:relative;overflow:hidden}
+.hx-stage img{mix-blend-mode:multiply;display:block}
+.hx-wa{fill:currentColor!important;stroke:none!important}
+@media (prefers-reduced-motion:reduce){.hx *{animation:none!important;transition:none!important}}

@@ -1,0 +1,112 @@
+<style>
+/* ---------- A · Slides (carrusel de destacados) ---------- */
+.hxa{--slide-h:clamp(520px,62vh,640px)}
+.hxa-view{position:relative;max-width:1240px;margin:0 auto;padding:0 1.5rem}
+.hxa-slide{display:none;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;min-height:var(--slide-h);padding:1.2rem 0 4.2rem}
+.hxa-slide.is-on{display:grid;animation:hxaIn .6s cubic-bezier(.2,.7,.2,1)}
+@keyframes hxaIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.hxa-copy .hx-h{font-size:clamp(3.2rem,7.2vw,6.4rem)}
+.hxa-price{display:inline-flex;align-items:baseline;gap:.5rem;margin-top:1.1rem;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.6);font-weight:600}
+.hxa-price b{font-family:'Bebas Neue',sans-serif;font-size:1.9rem;letter-spacing:.02em;color:#fff;font-weight:400}
+.hxa-art{position:relative}
+.hxa-art::before{content:"";position:absolute;inset:-8% -6%;background:radial-gradient(closest-side,rgba(199,154,58,.38),rgba(199,154,58,0) 72%);z-index:-1}
+.hxa-art .hx-stage{aspect-ratio:5/4}
+.hxa-art .hx-stage img{width:100%;height:100%;object-fit:contain;padding:6%}
+.hxa-art .hx-stage.is-cover img{object-fit:cover;padding:0;mix-blend-mode:normal}
+.hxa-duo{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.hxa-duo .hx-stage{aspect-ratio:3/4}
+.hxa-duo .hx-stage:nth-child(2){transform:translateY(2.2rem)}
+.hxa-tag{position:absolute;left:1.1rem;bottom:1.1rem;background:#0A0A0A;color:#fff;border-radius:999px;padding:.5rem .95rem;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+.hxa-ctrl{position:absolute;left:0;right:0;bottom:1.3rem;display:flex;align-items:center;gap:1rem;max-width:1240px;margin:0 auto;padding:0 1.5rem}
+.hxa-dots{display:flex;gap:.55rem;flex:1}
+.hxa-dot{position:relative;flex:0 0 54px;height:4px;border-radius:4px;background:rgba(255,255,255,.22);border:0;padding:0;cursor:pointer;overflow:hidden}
+.hxa-dot i{position:absolute;inset:0;background:#E8C547;transform:scaleX(0);transform-origin:left}
+.hxa-dot.is-on i{animation:hxaBar var(--dur,6500ms) linear forwards}
+.hxa-dot.is-done i{transform:scaleX(1)}
+@keyframes hxaBar{to{transform:scaleX(1)}}
+.hxa.is-paused .hxa-dot.is-on i{animation-play-state:paused}
+.hxa-nav{display:flex;gap:.5rem}
+.hxa-arrow{width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(255,255,255,.3);background:transparent;color:#fff;display:grid;place-items:center;cursor:pointer;transition:background .18s,color .18s,border-color .18s}
+.hxa-arrow:hover{background:#E8C547;border-color:#E8C547;color:#0A0A0A}
+.hxa-arrow svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:900px){
+ .hxa-slide{grid-template-columns:1fr;gap:1.4rem;padding:.4rem 0 4.6rem;min-height:0}
+ .hxa-slide.is-on{display:flex;flex-direction:column}
+ .hxa-art{order:-1;width:100%}
+ .hxa-art .hx-stage{aspect-ratio:16/11;border-radius:22px}
+ .hxa-duo .hx-stage{aspect-ratio:1/1}.hxa-duo .hx-stage:nth-child(2){transform:none}
+ .hxa-copy .hx-h{font-size:clamp(3rem,15vw,4.4rem)}
+ .hxa-copy .hx-p{font-size:.95rem}
+ .hxa-nav{display:none}.hxa-dot{flex:1}
+ .hx-btn{padding:.9rem 1.2rem}
+}
+</style>
+<section class="hx hxa" aria-roledescription="carrusel" aria-label="Destacados ESCENABMX">
+  <h1 class="sr-only">ESCENABMX — Tienda BMX en Bogotá, Colombia</h1>
+  <div class="hxa-view">
+    <article class="hxa-slide is-on" aria-label="1 de 4">
+      <div class="hxa-copy">
+        <span class="hx-kicker">Bicicletas BMX completas</span>
+        <h2 class="hx-h">TU PRIMERA BMX<br>DESDE <em>$650.000</em></h2>
+        <p class="hx-p">Las marcas que de verdad aguantan la calle, con envío a todo Colombia y atención directa por WhatsApp.</p>
+        <div class="hx-cta"><a class="hx-btn is-gold" href="categoria/bicicletas">Ver bicicletas <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="hx-btn is-ghost" href="https://wa.me/573107630504?text=Hola%20ESCENA%2C%20quiero%20una%20bicicleta%20BMX" target="_blank" rel="noopener"><svg class="hx-wa" viewBox="0 0 24 24"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.7.3 1.26.49 1.7.63.72.23 1.36.2 1.87.12.57-.08 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88M20.46 3.49A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.31-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.17-3.48-8.41"/></svg>Pedir por WhatsApp</a></div>
+      </div>
+      <div class="hxa-art"><div class="hx-stage"><img src="assets/img/products/bicicleta-profit-oxnard-negro-rojo.jpg" alt="Bicicleta BMX Profit Oxnard negro y rojo" width="900" height="900"><span class="hxa-tag">Profit Oxnard · RIN 20</span></div></div>
+    </article>
+    <article class="hxa-slide" aria-label="2 de 4">
+      <div class="hxa-copy">
+        <span class="hx-kicker">Arma tu BMX</span>
+        <h2 class="hx-h">PIEZA POR PIEZA,<br><em>A TU MEDIDA</em></h2>
+        <p class="hx-p">Marcos, bielas, manzanas, rines y más de 500 referencias en catálogo. Elige cada parte y te la armamos.</p>
+        <div class="hx-cta"><a class="hx-btn is-gold" href="armar-bmx">Armar mi BMX <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="hx-btn is-ghost" href="tienda">Ver todas las partes</a></div>
+      </div>
+      <div class="hxa-art"><div class="hxa-duo"><div class="hx-stage"><img src="assets/img/products/marco-colony-prisma-negro-2.jpg" alt="Marco BMX Colony Prisma" width="600" height="800" style="width:100%;height:100%;object-fit:contain;padding:8%"></div><div class="hx-stage"><img src="assets/img/products/bielas-cult-hawk-cromada.jpg" alt="Bielas Cult Hawk cromadas" width="600" height="800" style="width:100%;height:100%;object-fit:contain;padding:8%"></div></div></div>
+    </article>
+    <article class="hxa-slide" aria-label="3 de 4">
+      <div class="hxa-copy">
+        <span class="hx-kicker">Protecciones</span>
+        <h2 class="hx-h">RUEDA CON<br><em>CABEZA</em></h2>
+        <p class="hx-p">Cascos, rodilleras, canilleras y guantes de las marcas que usan los riders. Tu seguridad no se negocia.</p>
+        <div class="hx-cta"><a class="hx-btn is-gold" href="protecciones">Ver protecciones <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </div>
+      <div class="hxa-art"><div class="hx-stage"><img src="assets/img/products/casco-gw-wasp-full-face.jpg" alt="Casco full face GW Wasp" width="900" height="900"><span class="hxa-tag">GW Wasp · Full face</span></div></div>
+    </article>
+    <article class="hxa-slide" aria-label="4 de 4">
+      <div class="hxa-copy">
+        <span class="hx-kicker">Nueva marca</span>
+        <h2 class="hx-h">BIENVENIDO<br><em>ALIENATION</em></h2>
+        <p class="hx-p">Manzanas, aros y bujes de una de las marcas más duras del BMX, ya disponibles en la tienda.</p>
+        <div class="hx-cta"><a class="hx-btn is-gold" href="marca/alienation">Ver Alienation <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </div>
+      <div class="hxa-art"><div class="hx-stage is-cover" style="aspect-ratio:2.2/1;border-radius:22px"><img src="assets/img/hero/slide-hmtps56qphhbo.jpg" alt="Alienation: manzanas, aros y bujes" width="1108" height="491"></div></div>
+    </article>
+  </div>
+  <div class="hxa-ctrl">
+    <div class="hxa-dots" role="tablist" aria-label="Elegir diapositiva"><button class="hxa-dot" aria-label="Diapositiva 1"><i></i></button><button class="hxa-dot" aria-label="Diapositiva 2"><i></i></button><button class="hxa-dot" aria-label="Diapositiva 3"><i></i></button><button class="hxa-dot" aria-label="Diapositiva 4"><i></i></button></div>
+    <div class="hxa-nav"><button class="hxa-arrow" data-d="-1" aria-label="Anterior"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button><button class="hxa-arrow" data-d="1" aria-label="Siguiente"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button></div>
+  </div>
+</section>
+<script>
+(function(){
+  var root=document.querySelector('.hxa'); if(!root) return;
+  var slides=[].slice.call(root.querySelectorAll('.hxa-slide')), dots=[].slice.call(root.querySelectorAll('.hxa-dot'));
+  var DUR=6500, i=0, t=null, reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  root.style.setProperty('--dur',DUR+'ms');
+  function go(n){
+    i=(n+slides.length)%slides.length;
+    slides.forEach(function(s,k){s.classList.toggle('is-on',k===i)});
+    dots.forEach(function(d,k){d.classList.remove('is-on','is-done');void d.offsetWidth;if(k<i)d.classList.add('is-done');if(k===i)d.classList.add('is-on')});
+    clearTimeout(t); if(!reduce) t=setTimeout(function(){go(i+1)},DUR);
+  }
+  root.addEventListener('click',function(e){
+    var a=e.target.closest('.hxa-arrow'); if(a) go(i+ +a.getAttribute('data-d'));
+    var d=e.target.closest('.hxa-dot'); if(d) go(dots.indexOf(d));
+  });
+  root.addEventListener('mouseenter',function(){root.classList.add('is-paused');clearTimeout(t)});
+  root.addEventListener('mouseleave',function(){root.classList.remove('is-paused');go(i)});
+  var x0=null; root.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+  root.addEventListener('touchend',function(e){if(x0==null)return;var dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>45)go(i+(dx<0?1:-1))});
+  document.addEventListener('visibilitychange',function(){if(document.hidden)clearTimeout(t);else go(i)});
+  go(0);
+})();
+</script>
