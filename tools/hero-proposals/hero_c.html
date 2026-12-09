@@ -1,0 +1,55 @@
+<style>
+/* ---------- C · Cartel (tipográfico) + ticker ---------- */
+.hxc{padding-bottom:0}
+.hxc-stage{position:relative;max-width:1240px;margin:0 auto;padding:1rem 1.5rem 3.2rem;min-height:600px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:1rem}
+.hxc-giant{position:absolute;left:50%;top:50%;transform:translate(-50%,-48%);font-family:'Bebas Neue',sans-serif;font-size:clamp(11rem,32vw,28rem);line-height:.8;letter-spacing:.02em;color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.1);white-space:nowrap;pointer-events:none;user-select:none;z-index:0}
+.hxc-copy{position:relative;z-index:2}
+.hxc-copy .hx-h{font-size:clamp(3.4rem,7.6vw,6.8rem)}
+.hxc-art{position:relative;z-index:2;display:flex;justify-content:center}
+.hxc-bike{position:relative;width:min(560px,100%);aspect-ratio:1}
+.hxc-bike .disc{position:absolute;inset:6%;border-radius:50%;background:#efece4;box-shadow:0 0 0 14px rgba(232,197,71,.14),0 0 0 15px rgba(232,197,71,.35),0 40px 60px rgba(0,0,0,.5)}
+.hxc-bike .ph{position:absolute;inset:6%;border-radius:50%;overflow:hidden;background:#efece4;z-index:1}
+.hxc-bike .ph img{position:absolute;left:-4%;top:-2%;width:108%;height:104%;object-fit:contain;mix-blend-mode:multiply;transform:rotate(-4deg)}
+.hxc-chip{position:absolute;z-index:3;background:#0A0A0A;border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:.7rem .95rem;display:flex;align-items:center;gap:.7rem;box-shadow:0 10px 30px rgba(0,0,0,.45);color:#fff}
+.hxc-chip b{display:block;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:1.55rem;line-height:1;color:#E8C547}
+.hxc-chip span{display:block;font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.65);font-weight:600;margin-top:.15rem}
+.hxc-chip.c1{left:-2%;bottom:10%}
+.hxc-chip.c2{right:0;top:6%}
+.hxc-chip svg{width:26px;height:26px;fill:none;stroke:#E8C547;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:0 0 26px}
+.hxc-tick{position:relative;z-index:2;background:#E8C547;color:#0A0A0A;overflow:hidden;border-top:1px solid #0A0A0A;white-space:nowrap}
+.hxc-tick .row{display:inline-flex;gap:0;animation:hxcMarq 38s linear infinite;will-change:transform}
+.hxc-tick span{font-family:'Bebas Neue',sans-serif;font-size:1.35rem;letter-spacing:.06em;padding:.7rem 1.4rem;display:inline-flex;align-items:center;gap:1.4rem}
+.hxc-tick span::after{content:"✦";font-size:.8rem}
+@keyframes hxcMarq{to{transform:translateX(-50%)}}
+@media (max-width:900px){
+ .hxc-stage{grid-template-columns:1fr;min-height:0;padding-bottom:2rem}
+ .hxc-art{order:-1}
+ .hxc-bike{width:min(360px,86%)}
+ .hxc-copy .hx-h{font-size:clamp(3.2rem,16vw,4.8rem)}
+ .hxc-chip{padding:.5rem .7rem;border-radius:12px}.hxc-chip b{font-size:1.2rem}
+ .hxc-chip.c1{left:0;bottom:2%}.hxc-chip.c2{right:0;top:2%}
+ .hxc-giant{top:18%}
+}
+</style>
+<section class="hx hxc">
+  <h1 class="sr-only">ESCENABMX — Tienda BMX en Bogotá, Colombia</h1>
+  <div class="hxc-stage">
+    <div class="hxc-giant" aria-hidden="true">BMX</div>
+    <div class="hxc-copy">
+      <span class="hx-kicker">Tienda BMX · Bogotá, Colombia</span>
+      <h2 class="hx-h">RODAMOS<br>EN <em>LA ESCENA</em></h2>
+      <p class="hx-p">Bicicletas, partes y protecciones que probamos en la calle antes de que lleguen a la tienda. Pide por WhatsApp, despachamos a todo Colombia.</p>
+      <div class="hx-cta"><a class="hx-btn is-gold" href="categoria/bicicletas">Ver bicicletas <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="hx-btn is-ghost" href="armar-bmx">Arma tu BMX</a></div>
+    </div>
+    <div class="hxc-art">
+      <div class="hxc-bike"><div class="disc"></div><div class="ph"><img src="assets/img/products/bicicleta-profit-oxnard-negro-rojo.jpg" alt="Bicicleta BMX Profit Oxnard" width="900" height="900"></div>
+        <div class="hxc-chip c2"><div><b>$650.000</b><span>Oxnard · RIN 20</span></div></div>
+        <div class="hxc-chip c1"><svg viewBox="0 0 24 24"><path d="M3 3h13v13H3z"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="6.5" cy="18.5" r="1.5"/><circle cx="18.5" cy="18.5" r="1.5"/></svg><div><b>ENVÍO A TODO CO</b><span>Pide por WhatsApp</span></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="hxc-tick" aria-hidden="true"><div class="row">
+    <span>Partes que aguantan calle</span><span>Taller propio en Bogotá</span><span>+500 productos</span><span>Arma tu BMX</span><span>Envíos a todo Colombia</span><span>Pide por WhatsApp</span>
+    <span>Partes que aguantan calle</span><span>Taller propio en Bogotá</span><span>+500 productos</span><span>Arma tu BMX</span><span>Envíos a todo Colombia</span><span>Pide por WhatsApp</span>
+  </div></div>
+</section>
