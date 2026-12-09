@@ -11670,5 +11670,15 @@ window.ESCENA_AUDIT = [
    "poste-pivotal-trueno-negro"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-09T02:50:18.354Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto editado",
+  "created": [],
+  "edited": [
+   "silla-pivotal-cult-old-skool"
+  ],
+  "deleted": []
  }
 ];
