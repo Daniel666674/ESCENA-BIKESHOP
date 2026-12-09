@@ -11680,5 +11680,15 @@ window.ESCENA_AUDIT = [
    "silla-pivotal-cult-old-skool"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-09T02:53:10.444Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto editado",
+  "created": [],
+  "edited": [
+   "canilleras-r2-classic"
+  ],
+  "deleted": []
  }
 ];
