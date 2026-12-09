@@ -11644,5 +11644,17 @@ window.ESCENA_AUDIT = [
    "rin-stl-j40c-morado"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-09T02:34:12.112Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "3 productos editados",
+  "created": [],
+  "edited": [
+   "llave-y-roja",
+   "extractor-de-cadena-superb",
+   "timon-gw-gorila-4pc-negro"
+  ],
+  "deleted": []
  }
 ];
