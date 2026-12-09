@@ -11633,5 +11633,72 @@ window.ESCENA_AUDIT = [
   ],
   "edited": [],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-09T02:32:18.370Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "2 productos editados",
+  "created": [],
+  "edited": [
+   "rin-stolen-rampage-azul",
+   "rin-stl-j40c-morado"
+  ],
+  "deleted": []
+ },
+ {
+  "ts": "2026-12-09T02:34:12.112Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "3 productos editados",
+  "created": [],
+  "edited": [
+   "llave-y-roja",
+   "extractor-de-cadena-superb",
+   "timon-gw-gorila-4pc-negro"
+  ],
+  "deleted": []
+ },
+ {
+  "ts": "2026-12-09T02:38:15.093Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "5 productos editados",
+  "created": [],
+  "edited": [
+   "pedales-merritt-p1-negro",
+   "pedales-stolen-thermalite-aqua",
+   "silla-pivotal-fate-negra",
+   "silla-pivotal-federal-tie-die",
+   "poste-pivotal-trueno-negro"
+  ],
+  "deleted": []
+ },
+ {
+  "ts": "2026-12-09T02:50:18.354Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto editado",
+  "created": [],
+  "edited": [
+   "silla-pivotal-cult-old-skool"
+  ],
+  "deleted": []
+ },
+ {
+  "ts": "2026-12-09T02:53:10.444Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto editado",
+  "created": [],
+  "edited": [
+   "canilleras-r2-classic"
+  ],
+  "deleted": []
+ },
+ {
+  "ts": "2026-12-09T02:54:55.064Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto editado",
+  "created": [],
+  "edited": [
+   "bicicleta-cult-juvenile-rin-18"
+  ],
+  "deleted": []
  }
 ];
