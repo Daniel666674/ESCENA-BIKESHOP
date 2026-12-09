@@ -11690,5 +11690,15 @@ window.ESCENA_AUDIT = [
    "canilleras-r2-classic"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-09T02:54:55.064Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto editado",
+  "created": [],
+  "edited": [
+   "bicicleta-cult-juvenile-rin-18"
+  ],
+  "deleted": []
  }
 ];
