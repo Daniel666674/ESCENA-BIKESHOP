@@ -11633,5 +11633,16 @@ window.ESCENA_AUDIT = [
   ],
   "edited": [],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-09T02:32:18.370Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "2 productos editados",
+  "created": [],
+  "edited": [
+   "rin-stolen-rampage-azul",
+   "rin-stl-j40c-morado"
+  ],
+  "deleted": []
  }
 ];
