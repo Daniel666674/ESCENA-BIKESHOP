@@ -2378,7 +2378,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "",
   "price": 13000,
   "sku": "HER-GWB-001",
-  "units": 5,
+  "units": 0,
   "imgFit": "cover",
   "slug": "extractor-de-cadena-superb",
   "order": 40,
@@ -7773,41 +7773,38 @@ window.ESCENA_PRODUCTS = [
   "spec": "Material: Acero Largo: 740MM",
   "price": 50000,
   "sku": "TMN-GWB-004",
-  "units": 0,
+  "units": 4,
   "sizes": [
    {
     "label": "740mm",
-    "units": 0,
-    "price": 50000
+    "units": 4
    }
   ],
   "slug": "timon-gw-gorila-4pc-negro",
   "imgs": [
-   "assets/img/products/timon-gw-gorila-4pc-negro-2.jpg?v=1792523555864",
-   "assets/img/products/timon-gw-gorila-4pc-negro.jpg?v=1792523555864"
+   "assets/img/products/timon-gw-gorila-4pc-negro.jpg?v=1792523555864",
+   "assets/img/products/timon-gw-gorila-4pc-negro-2.jpg?v=1792523555864"
   ],
   "colors": [
    {
     "label": "Morado",
-    "units": 0,
-    "price": 50000
+    "units": 0
    },
    {
     "label": "Negro",
-    "units": 0,
-    "price": 50000
+    "units": 4
    }
   ],
   "imgColorMap": {
-   "Morado": [
+   "Negro": [
     0
    ],
-   "Negro": [
+   "Morado": [
     1
    ]
   },
   "order": 240,
-  "img": "assets/img/products/timon-gw-gorila-4pc-negro-2.jpg?v=1792523555864"
+  "img": "assets/img/products/timon-gw-gorila-4pc-negro.jpg?v=1792523555864"
  },
  {
   "n": "Timon Gw Destructor",
@@ -10751,7 +10748,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Llave allen - 3 puntos - Bristol 4 5 6",
   "price": 9000,
   "sku": "LLAVE-Y-ROJA",
-  "units": 3,
+  "units": 10,
   "order": 70,
   "imgFit": "cover",
   "img": "assets/img/products/llave-y-roja-mun4razlokrm.jpg?v=1792523555864"
