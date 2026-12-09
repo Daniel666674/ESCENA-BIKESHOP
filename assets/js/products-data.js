@@ -2200,7 +2200,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Diseño cómodo para proteger la espinilla - Protección de 4 láminas",
   "price": 70000,
   "sku": "CNL-R2-001",
-  "units": 1,
+  "units": 6,
   "imgFit": "cover",
   "sizes": [
    {
@@ -2209,11 +2209,11 @@ window.ESCENA_PRODUCTS = [
    },
    {
     "label": "M",
-    "units": 1
+    "units": 3
    },
    {
     "label": "L",
-    "units": 0
+    "units": 3
    },
    {
     "label": "XL",
