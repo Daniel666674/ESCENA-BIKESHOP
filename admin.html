@@ -1386,13 +1386,14 @@
   // Which department page (breadcrumb + "Volver a la tienda" link) a category's
   // product page belongs to. Falls back to tienda.html for every BMX-parts
   // category so this only needs an entry when a category lives on its own
-  // department page (protecciones.html today; ropa.html/tenis.html once those
-  // go from coming-soon to live product pages).
+  // department page (protecciones.html, ropa.html and tenis.html).
   var SHOP_PAGE_BY_CAT = {
     cascos: "protecciones", rodilleras: "protecciones", canilleras: "protecciones",
-    tobilleras: "protecciones", "rodi-cani-tobilleras": "protecciones", guantes: "protecciones"
+    tobilleras: "protecciones", "rodi-cani-tobilleras": "protecciones", guantes: "protecciones",
+    camisetas: "ropa", hoodies: "ropa", gorras: "ropa", gorros: "ropa", chaquetas: "ropa", pantalones: "ropa", medias: "ropa",
+    tenis: "tenis"
   };
-  var SHOP_LABEL_BY_PAGE = { "tienda": "Tienda", "protecciones": "Protecciones" };
+  var SHOP_LABEL_BY_PAGE = { "tienda": "Tienda", "protecciones": "Protecciones", "ropa": "Ropa", "tenis": "Tenis" };
   function shopPageFor(cat) { return SHOP_PAGE_BY_CAT[cat] || "tienda"; }
   function sizesTotal(sizes) { return (sizes || []).reduce(function (s, x) { return s + (x.units || 0); }, 0); }
   // Colors work the same way as sizes (p.colors = [{label, units}]) but are

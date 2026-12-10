@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <!-- ============ SEO ============ -->
-  <title>Tenis BMX — Próximamente | ESCENABMX</title>
-  <meta name="description" content="Tenis para BMX. Muy pronto en ESCENABMX." />
-  <meta name="keywords" content="Tenis BMX, ESCENABMX, BMX Colombia" />
+  <title>Tenis BMX — Calzado para Rodar | ESCENABMX</title>
+  <meta name="description" content="Tenis para BMX en ESCENABMX. Mira las tallas disponibles y pide por WhatsApp." />
+  <meta name="keywords" content="tenis BMX, zapatillas BMX, calzado BMX, EscenaBMX" />
   <meta name="author" content="ESCENABMX" />
-  <meta name="robots" content="noindex, follow" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="theme-color" content="#0A0A0A" />
   <meta name="geo.region" content="CO-DC" />
   <meta name="geo.placename" content="Bogotá, Colombia" />
@@ -21,13 +21,13 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="ESCENABMX" />
   <meta property="og:locale" content="es_CO" />
-  <meta property="og:title" content="Tenis BMX — Próximamente | ESCENABMX" />
-  <meta property="og:description" content="Tenis para BMX. Muy pronto en ESCENABMX." />
+  <meta property="og:title" content="Tenis BMX — Calzado para Rodar | ESCENABMX" />
+  <meta property="og:description" content="Tenis para BMX. Tallas disponibles y pedidos por WhatsApp." />
   <meta property="og:url" content="https://escenabmx.com/tenis" />
   <meta property="og:image" content="https://escenabmx.com/assets/img/og-escena.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Tenis BMX — Próximamente | ESCENABMX" />
-  <meta name="twitter:description" content="Tenis para BMX. Muy pronto en ESCENABMX." />
+  <meta name="twitter:title" content="Tenis BMX — Calzado para Rodar | ESCENABMX" />
+  <meta name="twitter:description" content="Tenis para BMX en ESCENABMX." />
   <meta name="twitter:image" content="https://escenabmx.com/assets/img/og-escena.jpg" />
 
   <!-- ============ Icons / Manifest ============ -->
@@ -37,7 +37,8 @@
   <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon-16.png?v=2" />
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=2" />
   <link rel="stylesheet" href="assets/css/cart.css?v=6" />
-  <script>var ESCENA_ROOT = "";</script>
+  <link rel="stylesheet" href="assets/css/cookie-consent.css?v=1" />
+  <script src="assets/js/wholesale.js?v=4"></script>
 
   <!-- ============ Fonts ============ -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -51,35 +52,46 @@
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://escenabmx.com/inicio" },
-      { "@type": "ListItem", "position": 2, "name": "Mayoristas", "item": "https://escenabmx.com/tenis" }
+      { "@type": "ListItem", "position": 2, "name": "Tenis", "item": "https://escenabmx.com/tenis" }
     ]
   }
   </script>
 
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    :root { --bg: #ffffff; --panel: #f6f6f4; --ink: #0A0A0A; --muted: #666; --line: #ececeb; }
+    :root {
+      --bg: #ffffff;
+      --panel: #f6f6f4;
+      --ink: #0A0A0A;
+      --muted: #666;
+      --line: #ececeb;
+    }
     html { scroll-behavior: smooth; }
     body { background: var(--bg); color: var(--ink); font-family: 'Inter', system-ui, sans-serif; line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
     a { color: inherit; }
     img { max-width: 100%; display: block; }
-    .wrap { max-width: 1180px; margin: 0 auto; padding: 0 1.5rem; }
-    .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; font-weight: 700; text-decoration: none; border-radius: 4px; padding: .95rem 1.8rem; font-size: .82rem; letter-spacing: .1em; text-transform: uppercase; transition: transform .15s, opacity .2s; border: none; cursor: pointer; font-family: inherit; }
+    .display { font-family: 'Bebas Neue', sans-serif; letter-spacing: .04em; }
+    .btn { display: inline-flex; align-items: center; gap: .5rem; font-weight: 700; text-decoration: none; border-radius: 4px; padding: .95rem 1.8rem; font-size: .82rem; letter-spacing: .1em; text-transform: uppercase; transition: transform .15s, opacity .2s; }
     .btn:hover { transform: translateY(-2px); }
+    .btn-primary { background: #fff; color: var(--ink); border: 1px solid #fff; }
+    .btn-ghost { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,.35); }
     .btn-ink { background: var(--ink); color: #fff; }
-    .btn-ink:hover { opacity: .88; }
-    .btn-ghost { background: transparent; color: #fff; border: 1.5px solid rgba(255,255,255,.4); }
-    .btn-ghost:hover { border-color: #fff; }
 
-    /* ---- utility / nav ---- */
+    /* ============ UTILITY STRIP ============ */
     .utility { background: var(--ink); color: rgba(255,255,255,.65); font-size: .72rem; letter-spacing: .04em; }
-    .utility .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; height: 34px; }
+    .utility .wrap { max-width: 1180px; margin: 0 auto; padding: 0 1.5rem; height: 34px; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
     .utility a { color: rgba(255,255,255,.75); text-decoration: none; transition: color .2s; }
     .utility a:hover { color: #fff; }
     .utility .u-links { display: flex; gap: 1.2rem; }
     @media (max-width: 640px) { .utility .u-info { display: none; } }
 
-    header.top-bar { position: sticky; top: 0; z-index: 100; background: #fff; height: 68px; padding: 0 1.8rem; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
+    /* ============ TOP BAR / NAV ============ */
+    header.top-bar {
+      position: sticky; top: 0; z-index: 100;
+      background: #fff; height: 68px; padding: 0 1.8rem;
+      display: flex; align-items: center; justify-content: space-between;
+      border-bottom: 1px solid var(--line);
+    }
     .brand { display: flex; align-items: center; gap: .8rem; text-decoration: none; }
     .brand .name { color: var(--ink); font-family: 'Bebas Neue', sans-serif; font-size: 1.85rem; letter-spacing: .09em; }
     .nav-right { display: flex; align-items: center; gap: 1.3rem; }
@@ -104,43 +116,131 @@
       .nav-links { inset: 58px 0 0 0; }
     }
 
-    .breadcrumb { padding: 1.2rem 1.5rem 0; font-size: .78rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: .3rem; max-width: 1180px; margin: 0 auto; }
-    .breadcrumb a { text-decoration: none; color: var(--muted); }
-    .breadcrumb a:hover { color: var(--ink); }
-    .breadcrumb .sep { opacity: .5; }
-    .breadcrumb .current { color: var(--ink); }
+    /* ============ PAGE HEADER ============ */
+    .page-head { background: var(--ink); padding: 1.1rem 1.5rem; }
+    .page-head .wrap { max-width: 1180px; margin: 0 auto; }
+    .page-head .crumb { font-size: .74rem; color: rgba(255,255,255,.5); margin-bottom: .6rem; }
+    .page-head .crumb a { color: rgba(255,255,255,.5); text-decoration: none; }
+    .page-head .crumb a:hover { color: #fff; }
+    .page-head h1 { font-family: 'Bebas Neue', sans-serif; color: #fff; font-size: clamp(1.5rem, 3.4vw, 2.1rem); letter-spacing: .03em; line-height: 1; }
+    .page-head p { color: rgba(255,255,255,.6); margin-top: .3rem; font-size: .82rem; }
 
-    /* ---- hero ---- */
-    .ws-hero { background: var(--ink); padding: 3rem 1.5rem 3.5rem; }
-    .ws-hero .wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: 3rem; align-items: center; }
-    @media (max-width: 900px) { .ws-hero .wrap { grid-template-columns: 1fr; text-align: center; } }
-    .ws-hero .eyebrow { color: rgba(255,255,255,.65); font-size: .76rem; letter-spacing: .2em; text-transform: uppercase; margin-bottom: .9rem; display: block; }
-    .ws-hero h1 { font-family: 'Bebas Neue', sans-serif; color: #fff; font-size: clamp(2.4rem, 5.5vw, 4rem); line-height: .98; letter-spacing: .02em; }
-    .ws-hero h1 .accent-outline { color: transparent; -webkit-text-stroke: 2px #fff; }
-    .ws-hero p.lead { color: rgba(255,255,255,.72); font-size: .98rem; max-width: 480px; margin: 1.1rem 0 1.7rem; font-weight: 300; }
-    @media (max-width: 900px) { .ws-hero p.lead { margin-left: auto; margin-right: auto; } }
-    .ws-hero .btns { display: flex; gap: .8rem; flex-wrap: wrap; }
-    @media (max-width: 900px) { .ws-hero .btns { justify-content: center; } }
+    /* ============ SECTIONS / SHOP ============ */
+    section { padding: 3rem 1.5rem 4.5rem; }
+    .wrap { max-width: 1180px; margin: 0 auto; }
+    .brand-banner { display: flex; align-items: center; gap: .9rem; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: .8rem 1.1rem; margin-bottom: 1.2rem; font-size: .85rem; }
+    .brand-banner[hidden] { display: none; }
+    .brand-banner b { font-family: 'Bebas Neue', sans-serif; letter-spacing: .06em; font-size: 1.05rem; }
+    .brand-banner button { margin-left: auto; background: none; border: 1px solid var(--line); border-radius: 999px; padding: .35rem .9rem; font-size: .72rem; letter-spacing: .04em; text-transform: uppercase; font-weight: 600; color: var(--muted); cursor: pointer; font-family: inherit; transition: all .15s; }
+    .brand-banner button:hover { background: var(--ink); color: #fff; border-color: var(--ink); }
+    /* ============ CATEGORY SIDEBAR ============ */
+    .tienda-layout { display: grid; grid-template-columns: 232px 1fr; gap: 2.2rem; align-items: start; }
+    .cat-sidebar { position: sticky; top: 88px; align-self: start; }
+    .cat-sidebar-label { font-size: .68rem; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); font-weight: 700; margin-bottom: .85rem; padding-left: .2rem; }
+    .filters { display: flex; flex-direction: column; gap: .15rem; margin-bottom: 0; }
+    .filters button {
+      position: relative;
+      background: transparent; border: none; text-align: left;
+      padding: .62rem .2rem .62rem 1rem;
+      font-size: .82rem; letter-spacing: .01em; text-transform: none;
+      cursor: pointer; font-weight: 600; color: var(--muted);
+      font-family: inherit; border-radius: 7px;
+      transition: color .2s ease, background .25s ease, padding-left .2s ease;
+      overflow: hidden;
+    }
+    .filters button::before {
+      content: ""; position: absolute; left: 0; top: 50%; transform: translateY(-50%);
+      width: 3px; height: 0; background: var(--ink); border-radius: 0 3px 3px 0;
+      transition: height .22s ease;
+    }
+    .filters button:hover { color: var(--ink); background: var(--panel); padding-left: 1.3rem; }
+    .filters button:hover::before { height: 55%; }
+    .filters button.active { color: var(--ink); background: var(--panel); font-weight: 800; padding-left: 1.3rem; }
+    .filters button.active::before { height: 70%; background: var(--ink); }
+    @keyframes catPop { from { transform: scale(.97); opacity: .6; } to { transform: scale(1); opacity: 1; } }
+    .filters button.active { animation: catPop .22s ease; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+    @media (max-width: 720px) { .grid { grid-template-columns: repeat(2, 1fr); gap: 1rem; } }
+    @media (max-width: 480px) {
+      .grid { gap: .9rem; }
+      .card h3 { font-size: .88rem; }
+      .card .price { font-size: .88rem; }
+    }
 
-    .ws-perks { display: flex; flex-direction: column; gap: 1rem; }
-    .ws-perk { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.14); border-radius: 12px; padding: 1.1rem 1.3rem; display: flex; gap: .9rem; align-items: flex-start; }
-    .ws-perk .n { font-family: 'Bebas Neue', sans-serif; font-size: 1.6rem; color: #fff; opacity: .5; line-height: 1; }
-    .ws-perk h3 { color: #fff; font-size: .92rem; margin-bottom: .25rem; }
-    .ws-perk p { color: rgba(255,255,255,.6); font-size: .8rem; }
+    @media (max-width: 900px) {
+      .tienda-layout { display: block; }
+      .cat-sidebar {
+        position: sticky; top: 68px; z-index: 40; background: var(--bg);
+        margin: 0 -1.5rem 1.6rem; padding: .9rem 1.5rem .1rem;
+        border-bottom: 1px solid var(--line);
+      }
+      .cat-sidebar-label { margin: 0 0 .55rem .2rem; }
+      .cat-sidebar::after {
+        content: ""; position: absolute; right: 0; top: 2.5rem; bottom: .5rem; width: 34px;
+        background: linear-gradient(to right, rgba(255,255,255,0), var(--bg) 75%);
+        pointer-events: none;
+      }
+      .filters {
+        display: flex; flex-direction: row; flex-wrap: nowrap; gap: .55rem;
+        overflow-x: auto; -webkit-overflow-scrolling: touch; scroll-snap-type: x proximity;
+        margin: 0 -1.5rem; padding: .1rem 1.5rem .5rem;
+        scrollbar-width: none;
+      }
+      .filters::-webkit-scrollbar { display: none; }
+      .filters button {
+        flex: 0 0 auto; scroll-snap-align: start;
+        background: #fff; border: 1px solid var(--line); border-radius: 999px;
+        padding: .6rem 1.15rem; font-size: .8rem; white-space: nowrap;
+      }
+      .filters button::before { display: none; }
+      .filters button:hover, .filters button.active { background: var(--ink); color: #fff; border-color: var(--ink); padding-left: 1.15rem; }
+    }
+    @media (max-width: 480px) {
+      .cat-sidebar { top: 58px; }
+    }
+    /* Flat, frameless card: no border/background box around the photo (every
+       product photo is already shot on white, same as the page background,
+       so a box just adds a visible edge nothing needs) and no add-to-cart
+       button -- this is a browse/lookbook grid, not a cart flow; interested
+       shoppers go to the product page (or WhatsApp) to actually order. */
+    .card { background: transparent; display: flex; flex-direction: column; text-align: center; }
+    .card .ph-link { display: block; }
+    .card .ph { position: relative; aspect-ratio: 1 / 1; background: transparent; overflow: hidden; }
+    .card .ph img { position: relative; z-index: 1; width: 100%; height: 100%; object-fit: contain; transition: transform .25s; transform: scale(var(--img-zoom, 1)); }
+    .card:hover .ph img { transform: scale(calc(var(--img-zoom, 1) * 1.03)); }
+    .card.is-agotado .ph img { opacity: .45; }
+    .card .tag { position: absolute; z-index: 2; top: 0; left: 0; background: #c0392b; color: #fff; font-size: .68rem; font-weight: 700; padding: .3rem .6rem; border-radius: 4px; }
+    .card .body { padding: .8rem 0 0; display: flex; flex-direction: column; align-items: center; }
+    .card h3 { font-size: .92rem; font-weight: 700; margin: 0; line-height: 1.3; }
+    .card .title-link { color: var(--ink); text-decoration: none; }
+    .card .title-link:hover { text-decoration: underline; }
+    .card .price { font-family: 'Inter', sans-serif; font-size: .92rem; font-weight: 700; margin: .3rem 0 0; }
+    .card .price-from { font-family: 'Inter', sans-serif; font-size: .68rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+    .card .agotado-lbl { font-size: .74rem; font-weight: 700; color: var(--muted); margin-top: .5rem; }
+    .card .swatches { display: flex; flex-wrap: wrap; justify-content: center; gap: .3rem; margin-top: .55rem; }
+    .card .swatch-size { border: 1px solid var(--line); border-radius: 4px; padding: .18rem .4rem; font-size: .64rem; font-weight: 700; color: var(--ink); background: #fff; }
+    .card .swatch-color { width: 18px; height: 18px; border-radius: 4px; border: 1px solid rgba(0,0,0,.15); }
+    /* Same "tachado" language the product page already uses for a disabled
+       variant button (see producto/_template.html's .pdp-variant-options
+       button:disabled) — a talla/color with units:0 reads as unavailable
+       right here on the grid card, not just after clicking in. */
+    .card .swatch-size.is-out { opacity: .4; text-decoration: line-through; }
+    .card .swatch-color.is-out { opacity: .35; position: relative; }
+    .card .swatch-color.is-out::after { content: ""; position: absolute; inset: -1px; background: linear-gradient(to top right, transparent calc(50% - 1px), rgba(0,0,0,.65), transparent calc(50% + 1px)); }
+    .empty-state { text-align: center; padding: 3rem 1rem; color: var(--muted); font-size: .9rem; }
 
-    /* ---- login section ---- */
-    .ws-login { padding: 4rem 1.5rem; }
-    .ws-login .wrap { max-width: 480px; }
-    .ws-login-card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 2.4rem 2rem; text-align: center; }
-    .ws-login-card h2 { font-family: 'Bebas Neue', sans-serif; font-size: 1.8rem; letter-spacing: .03em; margin-bottom: .5rem; }
-    .ws-login-card p { font-size: .86rem; color: var(--muted); margin-bottom: 1.5rem; }
-    .ws-login-card .btn { width: 100%; }
-    .ws-divider { display: flex; align-items: center; gap: .8rem; margin: 1.6rem 0 1.3rem; color: var(--muted); font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; }
-    .ws-divider::before, .ws-divider::after { content: ""; flex: 1; height: 1px; background: var(--line); }
-    .ws-request { font-size: .82rem; color: var(--muted); }
-    .ws-request a { color: var(--ink); font-weight: 700; text-decoration: underline; }
+    /* ============ PAGINATION (real navigation, no infinite scroll) ============ */
+    .pagination { display: flex; align-items: center; justify-content: center; gap: .5rem; margin-top: 2.8rem; flex-wrap: wrap; }
+    .page-btn { background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: .6rem 1rem; font-size: .78rem; font-weight: 700; cursor: pointer; color: var(--ink); font-family: inherit; transition: all .15s; }
+    .page-btn:hover:not(:disabled) { background: var(--ink); color: #fff; border-color: var(--ink); }
+    .page-btn:disabled { opacity: .3; cursor: not-allowed; }
+    .page-numbers { display: flex; gap: .35rem; flex-wrap: wrap; justify-content: center; }
+    .page-numbers button { background: #fff; border: 1px solid var(--line); border-radius: 6px; width: 38px; height: 38px; font-size: .8rem; font-weight: 700; cursor: pointer; color: var(--ink); font-family: inherit; transition: all .15s; }
+    .page-numbers button:hover { border-color: var(--ink); }
+    .page-numbers button.active { background: var(--ink); color: #fff; border-color: var(--ink); }
+    .page-info { text-align: center; font-size: .78rem; color: var(--muted); margin-top: 1rem; }
 
-    /* ---- footer ---- */
+    /* ============ FOOTER ============ */
     footer { background: var(--ink); color: rgba(255,255,255,.4); padding: 3.5rem 1.5rem 2rem; }
     footer .wrap { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 2.5rem; }
     @media (max-width: 720px) { footer .wrap { grid-template-columns: 1fr; gap: 2rem; } }
@@ -161,12 +261,13 @@
     .pay-row span { font-size: .68rem; letter-spacing: .04em; color: rgba(255,255,255,.5); border: 1px solid rgba(255,255,255,.15); border-radius: 5px; padding: .25rem .5rem; }
     .foot-bottom { max-width: 1180px; margin: 2.5rem auto 0; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,.1); display: flex; justify-content: space-between; flex-wrap: wrap; gap: .8rem; font-size: .76rem; }
 
+    /* ============ FLOAT WHATSAPP ============ */
     .wa-float { position: fixed; bottom: 1.4rem; right: 1.4rem; z-index: 200; background: #25D366; color: #fff; width: 58px; height: 58px; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 24px rgba(0,0,0,.25); text-decoration: none; transition: transform .15s; }
     .wa-float:hover { transform: scale(1.08); }
     .wa-float svg { width: 30px; height: 30px; fill: #fff; }
 
-    .toast { position: fixed; bottom: 6.5rem; right: 1.4rem; z-index: 250; background: var(--ink); color: #fff; padding: .7rem 1.1rem; border-radius: 8px; font-size: .8rem; opacity: 0; transform: translateY(8px); transition: opacity .2s, transform .2s; pointer-events: none; }
-    .toast.show { opacity: 1; transform: translateY(0); }
+
+    .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); border:0; }
   
 /* ============ IMPACT NAV (bold bar) ============ */
 header.top-bar { background: var(--ink); border-bottom: none; }
@@ -216,7 +317,6 @@ header.top-bar .brand .name { color: #fff; }
 .u-link-ico svg { width: 12px; height: 12px; fill: currentColor; flex-shrink: 0; }
 </style>
   <link rel="stylesheet" href="assets/css/site-header.css?v=15" />
-  <link rel="stylesheet" href="assets/css/cookie-consent.css?v=1" />
 </head>
 <body>
 
@@ -324,25 +424,68 @@ header.top-bar .brand .name { color: #fff; }
   </nav>
 </header>
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="inicio">Inicio</a><span class="sep">/</span>
-  <span class="current">Tenis BMX</span>
-</nav>
+<!-- ============ PAGE HEADER ============ -->
+<div class="page-head">
+  <div class="wrap">
+    <div class="crumb"><a href="inicio">Inicio</a> / Tenis</div>
+    <h1 id="pageTitle">TENIS BMX</h1>
+    <p id="pageSubtitle">Calzado para rodar. Elige tu talla y pídelo por WhatsApp.</p>
+  </div>
+</div>
 
-<!-- ============ HERO ============ -->
-<section class="ws-hero" style="min-height: 60vh; display: flex; align-items: center;">
-  <div class="wrap" style="grid-template-columns: 1fr; text-align: center;">
-    <div>
-      <span class="eyebrow">Nueva sección</span>
-      <h1>TENIS<br /><span class="accent-outline">PRÓXIMAMENTE</span></h1>
-      <p class="lead" style="margin-left: auto; margin-right: auto;">Estamos preparando nuestra línea de tenis BMX. Escríbenos por WhatsApp y te avisamos apenas esté disponible.</p>
-      <div class="btns" style="justify-content: center;">
-        <a href="https://wa.me/573107630504?text=Hola%20ESCENA%2C%20quiero%20que%20me%20avisen%20cuando%20esten%20disponibles%20los%20tenis%20BMX" target="_blank" rel="noopener" class="btn btn-ink">Avísenme por WhatsApp</a>
-        <a href="tienda" class="btn btn-ghost">Ver Tienda BMX</a>
+<!-- ============ SHOP ============ -->
+<section>
+  <div class="wrap" id="tiendaTop">
+    <div class="brand-banner" id="brandBanner" hidden>
+      <span>Marca: <b id="brandBannerName"></b></span>
+      <button type="button" id="brandBannerClear">Quitar filtro ✕</button>
+    </div>
+    <div class="tienda-layout">
+      <aside class="cat-sidebar" id="catSidebar">
+        <p class="cat-sidebar-label">Categorías</p>
+        <div class="filters" id="filters">
+          <button data-filter="all">Todos los tenis</button>
+        </div>
+      </aside>
+
+      <div class="tienda-main">
+        <div class="grid" id="grid"><!-- products injected by JS --></div>
+        <p class="page-info" id="pageInfo"></p>
+
+        <div class="pagination" id="pagination">
+          <button class="page-btn" id="prevBtn">‹ Anterior</button>
+          <div class="page-numbers" id="pageNumbers"></div>
+          <button class="page-btn" id="nextBtn">Siguiente ›</button>
+        </div>
       </div>
     </div>
   </div>
 </section>
+
+<!-- SEO-LINKS:START -->
+<style>
+  .seo-links { padding: 2.2rem 1.5rem 2.6rem; background: #f6f6f4; border-top: 1px solid #ececeb; }
+  .seo-links .wrap { max-width: 1180px; margin: 0 auto; }
+  .seo-links h2 { font-family: 'Bebas Neue', sans-serif; font-weight: 400; font-size: 1.5rem; letter-spacing: .04em; margin: 1.1rem 0 .6rem; }
+  .seo-links h2:first-child { margin-top: 0; }
+  .seo-links h3 { font-size: .68rem; letter-spacing: .16em; text-transform: uppercase; color: #666; margin: .9rem 0 .4rem; }
+  .seo-links .chips { display: flex; flex-wrap: wrap; gap: .45rem; }
+  .seo-links .chips a { display: inline-block; padding: .35rem .8rem; border: 1px solid #dcdcd8; border-radius: 999px; background: #fff; color: #0A0A0A; text-decoration: none; font-size: .78rem; }
+  .seo-links .chips a:hover { background: #0A0A0A; color: #fff; border-color: #0A0A0A; }
+  .seo-intro { padding: 1.3rem 1.5rem 0; }
+  .seo-intro .wrap { max-width: 1180px; margin: 0 auto; }
+  .seo-intro p { max-width: 820px; color: #555; font-size: .92rem; line-height: 1.7; }
+  .seo-intro a { color: #0A0A0A; text-decoration: underline; }
+</style>
+<nav class="seo-links" aria-label="Categorías y marcas"><div class="wrap">
+<h2>Explora por categoría</h2>
+<h3>BMX</h3><div class="chips"><a href="categoria/bicicletas">Bicicletas</a><a href="categoria/marcos">Marcos</a><a href="categoria/stems">Cañas (Stems)</a><a href="categoria/manubrios">Timones (Manubrios)</a><a href="categoria/horquillas">Tenedores (Horquillas)</a><a href="categoria/bielas">Bielas (Cranks)</a><a href="categoria/manzana-delantera">Manzanas delanteras</a><a href="categoria/manzana-trasera">Manzanas traseras y Cassettes</a><a href="categoria/rines">Rines (Aros)</a><a href="categoria/llantas">Llantas</a><a href="categoria/pinones">Platos (Piñones)</a><a href="categoria/cadenas">Cadenas</a><a href="categoria/pedales">Pedales</a><a href="categoria/sillines">Sillas (Sillines)</a><a href="categoria/tijas">Postes (Tijas)</a><a href="categoria/punos">Grips (Puños)</a><a href="categoria/caja-frente">Cajas de dirección</a><a href="categoria/caja-centro">Cajas de centro</a><a href="categoria/clavijas">Pegs (Clavijas)</a><a href="categoria/tornilleria">Tornillería</a><a href="categoria/herramientas">Herramientas</a></div>
+<h3>Skate</h3><div class="chips"><a href="categoria/skate-tablas">Tablas (Maderos)</a><a href="categoria/skate-lijas">Lijas (Grip tape)</a><a href="categoria/skate-trucks">Trucks</a><a href="categoria/skate-rodamientos">Rodamientos</a><a href="categoria/skate-accesorios">Accesorios de skate</a></div>
+<h3>Protecciones</h3><div class="chips"><a href="categoria/cascos">Cascos</a><a href="categoria/guantes">Guantes</a><a href="categoria/canilleras">Canilleras</a><a href="categoria/rodilleras">Rodilleras</a></div>
+<h2>Explora por marca</h2>
+<div class="chips"><a href="marca/alienation">Alienation</a><a href="marca/brainstorm">Brainstorm</a><a href="marca/bsd">BSD</a><a href="marca/colony">Colony</a><a href="marca/cult">Cult</a><a href="marca/demolition">Demolition</a><a href="marca/eighties">Eighties</a><a href="marca/fate">Fate</a><a href="marca/federal">Federal</a><a href="marca/fiend">Fiend</a><a href="marca/fitbikeco">Fitbikeco</a><a href="marca/gw">GW</a><a href="marca/innova">Innova</a><a href="marca/kmc">KMC</a><a href="marca/koston">Koston</a><a href="marca/merritt">Merritt</a><a href="marca/monk">Monk</a><a href="marca/mutanty">Mutanty</a><a href="marca/odyssey">Odyssey</a><a href="marca/primo">Primo</a><a href="marca/protec">Protec</a><a href="marca/s-m">S&amp;M</a><a href="marca/skate-terror">Skate Terror</a><a href="marca/stolen">Stolen</a><a href="marca/tallorder">Tallorder</a><a href="marca/trueno">Trueno</a><a href="marca/tsg">Tsg</a><a href="marca/volume">Volume</a></div>
+</div></nav>
+<!-- SEO-LINKS:END -->
 
 <!-- ============ FOOTER ============ -->
 <div class="trust-strip">
@@ -432,19 +575,253 @@ header.top-bar .brand .name { color: #fff; }
   </div>
 </footer>
 
-<a class="wa-float" href="https://wa.me/573107630504?text=Hola%20ESCENA%2C%20tengo%20una%20tienda%20y%20quiero%20info%20sobre%20precios%20mayoristas" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+<a class="wa-float" href="https://wa.me/573107630504?text=Hola%20ESCENA,%20quiero%20info%20de%20tenis%20BMX" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413"/></svg>
 </a>
 
-<div class="toast" id="toast"></div>
-
+<script>document.write('<scr'+'ipt src="assets/js/products-data.js?v='+Math.floor(Date.now()/60000)+'"><\/scr'+'ipt>');</script>
+<script src="assets/js/stock.js?v=1"></script>
+<script>document.write('<scr'+'ipt src="assets/js/site-text.js?v='+Math.floor(Date.now()/60000)+'"><\/scr'+'ipt>');</script>
 <script>
-var WA = "573107630504";
+  // Admin-managed page-head title/subtitle (admin.html's "Página principal" ->
+  // "Textos de categorías" tab), same {field: string} manifest and by-key-
+  // presence rule as index.html's siteText() -- a missing key keeps the HTML
+  // default, a present (even blank) key overwrites it.
+  (function pageHeadText(){
+    var t = window.ESCENA_SITE_TEXT || {};
+    if ("tenisTitle" in t && !window.ESCENA_LANDING) { var h = document.getElementById("pageTitle"); if (h) h.textContent = t.tenisTitle; }
+    if ("tenisSub" in t && !window.ESCENA_LANDING) { var s = document.getElementById("pageSubtitle"); if (s) s.textContent = t.tenisSub; }
+  })();
+</script>
+<script>
+var PROT_CATS = ["tenis"];
+  // Agotado = oculto. La regla vive en assets/js/stock.js (única fuente de
+  // verdad, compartida con las páginas de producto). Si ese archivo no
+  // cargara, degradamos al filtro anterior en vez de romper la grilla.
+  var VISIBLE = (window.ESCENA_STOCK && window.ESCENA_STOCK.isVisible) || function(p){ return p.published !== false; };
+  var PRODUCTS = (window.ESCENA_PRODUCTS || []).filter(function(p){ return VISIBLE(p) && PROT_CATS.indexOf(p.cat) !== -1; });
+  var WA = "573107630504";
+  var PAGE_SIZE = 12;
+  var currentFilter = "all";
+  var currentPage = 1;
+  var activeBrand = null;
 
-/* ---- Mobile nav ---- */
-var burger = document.getElementById("burger"), nav = document.getElementById("nav");
-burger.addEventListener("click", function(){ nav.classList.toggle("open"); });
-nav.addEventListener("click", function(e){ if (e.target.tagName === "A") nav.classList.remove("open"); });
+  function cop(n){
+    if (window.EscenaWholesale && window.EscenaWholesale.isActive()) n = window.EscenaWholesale.applyDiscount(n);
+    return "$ " + Math.round(n).toLocaleString("es-CO");
+  }
+  function cardPriceHTML(p){
+    if (p.colors && p.colors.length > 1) {
+      var prices = p.colors.map(function(c){ return c.price > 0 ? c.price : p.price; });
+      var min = Math.min.apply(null, prices), max = Math.max.apply(null, prices);
+      if (min !== max) return '<span class="price-from">Desde</span> ' + cop(min);
+    }
+    return cop(p.price);
+  }
+
+  function getFiltered(filter){
+    return PRODUCTS.filter(function(p){
+      var catOk = filter === "all" || p.cat === filter;
+      var brandOk = !activeBrand || (p.brand && p.brand.toLowerCase() === activeBrand.toLowerCase());
+      return catOk && brandOk;
+    }).sort(function(a, b){
+      var ao = (typeof a.order === "number") ? a.order : null;
+      var bo = (typeof b.order === "number") ? b.order : null;
+      if (ao !== null && bo !== null) return ao - bo;
+      if (ao !== null) return -1;
+      if (bo !== null) return 1;
+      return (b.price || 0) - (a.price || 0);
+    });
+  }
+
+    function esc(s) {
+    return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+  function slugOf(p){
+    if (p.slug) return p.slug;
+    var file = p.img.split("/").pop();
+    return file.replace(/\.[a-zA-Z0-9]+$/, "");
+  }
+  // Accent-insensitive lowercase, so "café"/"cafe" and "Café" all match a
+  // COLOR_SWATCH_MAP key.
+  function normText(s){
+    return String(s == null ? "" : s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+  }
+
+  // Cover-photo crop, admin-set via the frame editor in the product modal
+  // (imgPos/imgZoom) -- lets a photo that isn't naturally square (or isn't
+  // centered on the interesting part) still land right inside this grid's
+  // hard 1:1 crop instead of getting an arbitrary center-crop.
+  function coverFrameStyle(p){
+    var s = "object-position:" + (p.imgPos || "50% 50%") + ";";
+    if (p.imgZoom && p.imgZoom > 100) s += "--img-zoom:" + (p.imgZoom / 100) + ";";
+    return s;
+  }
+  // Best-effort color-name -> swatch background, covering the Spanish (and a
+  // few English) color words that actually show up in this catalog's color
+  // labels. Solid colors map to a flat hex; a handful of common
+  // multi-tone finishes (arcoiris, zebra, rasta, camuflado, tornasol/oil
+  // slick, cromado) get a gradient standing in for the real pattern. Anything
+  // unrecognized falls back to a light neutral square rather than guessing.
+  var COLOR_SWATCH_MAP = {
+    negro: "#1a1a1a", black: "#1a1a1a",
+    blanco: "#fff", white: "#fff",
+    gris: "#9a9a9a", gray: "#9a9a9a", grey: "#9a9a9a",
+    plata: "#c7c9cc", plateado: "#c7c9cc", silver: "#c7c9cc",
+    azul: "#2563eb", blue: "#2563eb",
+    rojo: "#dc2626", red: "#dc2626",
+    verde: "#16a34a", green: "#16a34a",
+    amarillo: "#eab308", yellow: "#eab308",
+    morado: "#7c3aed", violeta: "#7c3aed", purple: "#7c3aed",
+    rosa: "#ec4899", pink: "#ec4899",
+    naranja: "#f97316", orange: "#f97316",
+    dorado: "#c9a227", gold: "#c9a227",
+    cafe: "#5c3a21", marron: "#5c3a21", brown: "#5c3a21",
+    turquesa: "#06b6d4", cyan: "#06b6d4",
+    cromado: "linear-gradient(135deg,#e2e4e6,#8a8f94,#e2e4e6)", chrome: "linear-gradient(135deg,#e2e4e6,#8a8f94,#e2e4e6)",
+    tornasol: "linear-gradient(135deg,#7c3aed,#2563eb,#ec4899)", oilslick: "linear-gradient(135deg,#7c3aed,#2563eb,#ec4899)",
+    arcoiris: "linear-gradient(90deg,#dc2626,#f97316,#eab308,#16a34a,#2563eb,#7c3aed)", rainbow: "linear-gradient(90deg,#dc2626,#f97316,#eab308,#16a34a,#2563eb,#7c3aed)",
+    zebra: "repeating-linear-gradient(45deg,#1a1a1a,#1a1a1a 3px,#fff 3px,#fff 6px)",
+    rasta: "linear-gradient(90deg,#16a34a,#eab308,#dc2626)",
+    camuflado: "linear-gradient(135deg,#4b5320,#6b7a3a,#3a4118)", camo: "linear-gradient(135deg,#4b5320,#6b7a3a,#3a4118)",
+    floral: "linear-gradient(135deg,#ec4899,#16a34a,#eab308)"
+  };
+  function colorSwatchBg(label){
+    var key = normText(label).replace(/[^a-z]/g, "");
+    return COLOR_SWATCH_MAP[key] || "#e5e5e5";
+  }
+  function variantIsOut(v){ return typeof v.units === "number" && v.units <= 0; }
+  function swatchesHTML(p){
+    var out = "";
+    if (p.colors && p.colors.length > 1) {
+      out += '<div class="swatches">' + p.colors.map(function(c){
+        return '<span class="swatch-color'+(variantIsOut(c) ? ' is-out' : '')+'" style="background:'+colorSwatchBg(c.label)+'" title="'+esc(c.label)+(variantIsOut(c) ? ' (agotado)' : '')+'"></span>';
+      }).join("") + '</div>';
+    }
+    if (p.sizes && p.sizes.length) {
+      out += '<div class="swatches">' + p.sizes.map(function(s){
+        return '<span class="swatch-size'+(variantIsOut(s) ? ' is-out' : '')+'" title="'+esc(s.label)+(variantIsOut(s) ? ' (agotado)' : '')+'">'+esc(s.label)+'</span>';
+      }).join("") + '</div>';
+    }
+    return out;
+  }
+  function cardHTML(p){
+    var hasDetailPage = p.img.indexOf("frame-placeholder") === -1;
+    var href = "producto/" + slugOf(p);
+    // Red de seguridad: con el filtro VISIBLE de arriba ningún agotado llega
+    // hasta aquí. Se mantiene por si el catálogo cambia entre el filtrado y el
+    // pintado, y usa la MISMA regla (isOut) para no marcar "Agotado" un producto
+    // cuyo units está en 0 pero que todavía tiene una talla o un color con stock.
+    var agotado = window.ESCENA_STOCK ? window.ESCENA_STOCK.isOut(p) : (typeof p.units === "number" && p.units <= 0);
+    var promoHTML = p.promo ? '<span class="tag">¡Oferta!</span>' : "";
+    var tagHTML = promoHTML || (p.tag ? '<span class="tag">'+esc(p.tag)+'</span>' : "");
+    // Grid cards always show the whole photo, never crop -- see tienda.html
+    // for why this stopped honoring p.imgFit ("cover") here.
+    return '<article class="card' + (agotado ? ' is-agotado' : '') + '">' +
+        (hasDetailPage ? '<a class="ph-link" href="'+href+'">' : '<div class="ph-link">') +
+          '<div class="ph">' + tagHTML +
+            '<img src="'+p.img+'" alt="'+esc(p.n)+(p.brand ? ' - '+esc(p.brand) : '')+' BMX" loading="lazy" width="400" height="400" style="'+coverFrameStyle(p)+'"></div>' +
+        (hasDetailPage ? '</a>' : '</div>') +
+        '<div class="body">' +
+          '<h3>' + (hasDetailPage ? '<a class="title-link" href="'+href+'">'+esc(p.n)+'</a>' : esc(p.n)) + '</h3>' +
+          '<div class="price">'+cardPriceHTML(p)+'</div>' +
+          (agotado ? '<span class="agotado-lbl">Agotado</span>' : '') +
+          swatchesHTML(p) +
+        '</div>' +
+      '</article>';
+  }
+
+  function render(filter, page){
+    currentFilter = filter;
+    var filtered = getFiltered(filter);
+    var totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+    currentPage = Math.min(Math.max(1, page), totalPages);
+    var start = (currentPage - 1) * PAGE_SIZE;
+    var pageItems = filtered.slice(start, start + PAGE_SIZE);
+
+    var g = document.getElementById("grid");
+    if (pageItems.length === 0) {
+      g.innerHTML = activeBrand
+        ? '<p class="empty-state">Todavía no tenemos tenis de ' + activeBrand + ' en esta categoría — pregúntanos por WhatsApp, puede que la consigamos.</p>'
+        : '<p class="empty-state">No hay productos en esta categoría todavía.</p>';
+    } else {
+      g.innerHTML = pageItems.map(cardHTML).join("");
+    }
+
+    var info = document.getElementById("pageInfo");
+    info.textContent = filtered.length === 0
+      ? ""
+      : "Mostrando " + (start + 1) + "–" + (start + pageItems.length) + " de " + filtered.length + " productos";
+
+    renderPagination(totalPages);
+  }
+
+  function renderPagination(totalPages){
+    var nums = document.getElementById("pageNumbers");
+    nums.innerHTML = "";
+    for (var i = 1; i <= totalPages; i++){
+      var b = document.createElement("button");
+      b.textContent = String(i);
+      if (i === currentPage) b.className = "active";
+      (function(n){
+        b.addEventListener("click", function(){ render(currentFilter, n); scrollToGridTop(); });
+      })(i);
+      nums.appendChild(b);
+    }
+    document.getElementById("prevBtn").disabled = currentPage <= 1;
+    document.getElementById("nextBtn").disabled = currentPage >= totalPages;
+  }
+
+  function scrollToGridTop(){
+    document.getElementById("tiendaTop").scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  document.getElementById("prevBtn").addEventListener("click", function(){ render(currentFilter, currentPage - 1); scrollToGridTop(); });
+  document.getElementById("nextBtn").addEventListener("click", function(){ render(currentFilter, currentPage + 1); scrollToGridTop(); });
+
+  document.getElementById("filters").addEventListener("click", function(e){
+    if (e.target.tagName !== "BUTTON") return;
+    document.querySelectorAll("#filters button").forEach(function(b){ b.classList.remove("active"); });
+    e.target.classList.add("active");
+    render(e.target.dataset.filter, 1);
+    var params = new URLSearchParams(window.location.search);
+    params.set("cat", e.target.dataset.filter);
+    history.replaceState(null, "", "tenis?" + params.toString());
+  });
+
+  /* ---- Brand banner (?brand= query param) ---- */
+  function showBrandBanner(brand){
+    activeBrand = brand;
+    document.getElementById("brandBannerName").textContent = brand;
+    document.getElementById("brandBanner").hidden = false;
+  }
+  function clearBrandBanner(){
+    activeBrand = null;
+    document.getElementById("brandBanner").hidden = true;
+    var params = new URLSearchParams(window.location.search);
+    params.delete("brand");
+    history.replaceState(null, "", params.toString() ? ("tenis?" + params.toString()) : "tenis");
+    render(currentFilter, 1);
+  }
+  document.getElementById("brandBannerClear").addEventListener("click", clearBrandBanner);
+
+  /* ---- Init from ?cat= / ?brand= query params ---- */
+  var urlParams = new URLSearchParams(window.location.search);
+  // Landing pages (categoria/*, marca/*, built by tools/generate-seo-pages.py) open
+  // already filtered through window.ESCENA_LANDING; ?cat= / ?brand= still win.
+  var LANDING = window.ESCENA_LANDING || {};
+  var initialCat = urlParams.get("cat") || LANDING.cat || "all";
+  var initialBrand = urlParams.get("brand") || LANDING.brand || null;
+  if (initialBrand) showBrandBanner(initialBrand);
+  var initBtn = document.querySelector('#filters button[data-filter="' + initialCat + '"]') || document.querySelector('#filters button[data-filter="all"]');
+  document.querySelectorAll("#filters button").forEach(function(b){ b.classList.remove("active"); });
+  initBtn.classList.add("active");
+  render(initialCat, 1);
+
+  /* ---- Mobile nav ---- */
+  var burger = document.getElementById("burger"), nav = document.getElementById("nav");
+  burger.addEventListener("click", function(){ nav.classList.toggle("open"); });
+  nav.addEventListener("click", function(e){ if (e.target.tagName === "A") nav.classList.remove("open"); });
 
   /* ---- Category submenu accordion (mobile) ---- */
   document.querySelectorAll(".nav-drop-toggle").forEach(function(btn){
@@ -456,8 +833,8 @@ nav.addEventListener("click", function(e){ if (e.target.tagName === "A") nav.cla
     });
   });
 
-
 </script>
+<script>var ESCENA_ROOT = "";</script>
 <script src="assets/js/cart.js?v=15"></script>
 <script src="assets/js/cookie-consent.js?v=1"></script>
 <script src="assets/js/analytics.js?v=4"></script>
