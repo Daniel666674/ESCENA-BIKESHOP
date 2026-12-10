@@ -151,7 +151,7 @@
 .se-qtb button:hover { background: rgba(255,255,255,.14); }
 .se-qtb button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .se-qtb .se-qtb-lbl { color: #c9c9d3; font-size: 11px; font-weight: 600; padding: 0 .45rem 0 .5rem; display: flex; align-items: center; max-width: 140px; overflow: hidden; text-overflow: ellipsis; }
-.se-rte { position: absolute; z-index: 5; display: flex; gap: 2px; background: #15151a; border-radius: 9px; padding: 3px; box-shadow: 0 6px 18px rgba(0,0,0,.25); }
+.se-rte { position: absolute; z-index: 5; pointer-events: auto; transform-origin: 0 0; display: flex; gap: 2px; background: #15151a; border-radius: 9px; padding: 3px; box-shadow: 0 6px 18px rgba(0,0,0,.25); }
 .se-rte button { min-width: 30px; height: 30px; border: 0; background: transparent; color: #fff; border-radius: 7px; font-weight: 700; padding: 0 .4rem; }
 .se-rte button:hover { background: rgba(255,255,255,.14); }
 .se-rte button.is-done { background: var(--se-acc); padding: 0 .7rem; }

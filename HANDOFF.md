@@ -80,8 +80,8 @@ Secciones: Resumen, Analíticas, Inventario (catálogo y fotos), Página
 principal, **Editor visual**, Actividad (quién publicó qué) y Agenda.
 
 - **Quién entra:** correos de la lista `OAUTH_ALLOWED_EMAILS` en `admin.html`.
-  Además, "Página principal" y "Editor visual" solo se muestran a
-  `OWNER_LEVEL_EMAILS`. Para agregar o quitar personas hay que editar esas dos
+  Además, "Página principal" solo se muestra a `OWNER_LEVEL_EMAILS`;
+  el "Editor visual" lo usan todos los administradores. Para agregar o quitar personas hay que editar esas dos
   listas en `admin.html` **y** la lista de "Test users" en Google Cloud.
 - **Esto es una restricción de interfaz, no de seguridad real:** quien tenga un
   token de GitHub con escritura puede cambiar el repo directamente. La

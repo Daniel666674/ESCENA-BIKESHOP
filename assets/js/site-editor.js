@@ -980,7 +980,12 @@
           '"><div class="se-mini">' + { top: "Arriba", right: "Der.", bottom: "Abajo", left: "Izq." }[s] + "</div></div>";
       }).join("") + "</div></div>";
   }
-  function group(title, inner, open) { return '<details class="se-group"' + (open ? " open" : "") + "><summary>" + title + "</summary><div>" + inner + "</div></details>"; }
+  // Groups remember whether the person opened/closed them, so changing a value
+  // (which re-renders the panel) never snaps the section they're working in shut.
+  function group(title, inner, open) {
+    if (S.groupOpen && Object.prototype.hasOwnProperty.call(S.groupOpen, title)) open = S.groupOpen[title];
+    return '<details class="se-group" data-group="' + esc(title) + '"' + (open ? " open" : "") + "><summary>" + title + "</summary><div>" + inner + "</div></details>";
+  }
 
   function scopeBadge(id) {
     if (S.R.isGlobalId(id)) return '<span class="se-badge is-global" title="Cabecera / pie de página: se cambia en todas las páginas">Global</span>';
@@ -1080,6 +1085,11 @@
       body += '<div class="se-h">Identificador técnico</div><div class="se-tech">' + esc(id) + "</div>" +
         '<button class="se-btn is-sm" data-act="reset" style="margin-top:.7rem">' + ic("reset") + "Quitar todos los cambios de este elemento</button>";
     }
+    // The DOM's open/closed state is the truth (it updates synchronously on a
+    // click, unlike the async "toggle" event): carry it into the new render.
+    Array.prototype.forEach.call(box.querySelectorAll("details[data-group]"), function (d) {
+      S.groupOpen = S.groupOpen || {}; S.groupOpen[d.getAttribute("data-group")] = d.open;
+    });
     var prevScroll = box.querySelector(".se-scroll") ? box.querySelector(".se-scroll").scrollTop : 0;
     box.innerHTML = head + tabs + '<div class="se-scroll">' + body + "</div>";
     if (S.lastInspId === id + S.insTab) box.querySelector(".se-scroll").scrollTop = prevScroll;
@@ -1700,8 +1710,14 @@
   function bindChrome() {
     var root = S.root;
     root.addEventListener("click", function (e) {
+      // The inspector, left panel and modals handle their own buttons. Their
+      // handlers often re-render, which detaches the clicked button before the
+      // event reaches here, so a .closest() check would miss and run the action
+      // a second time. composedPath() is fixed at dispatch, so it can't miss.
+      var path = e.composedPath ? e.composedPath() : [];
+      if (path.indexOf(S.$.seInsp) > -1 || path.indexOf(S.$.seLeft) > -1 || path.some(function (n) { return n.classList && n.classList.contains("se-modal"); })) return;
       var b = e.target.closest("[data-act]");
-      if (b && !b.closest("#seInsp") && !b.closest("#seLeft") && !b.closest(".se-modal")) { e.preventDefault(); act(b.getAttribute("data-act"), b.getAttribute("data-arg")); return; }
+      if (b) { e.preventDefault(); act(b.getAttribute("data-act"), b.getAttribute("data-arg")); return; }
       var d = e.target.closest("[data-dev]");
       if (d) { setDevice(d.getAttribute("data-dev")); return; }
       var lt = e.target.closest("[data-ltab]");
@@ -1712,6 +1728,10 @@
     S.$.seInsp.addEventListener("input", onInspInput);
     S.$.seInsp.addEventListener("change", onInspChange);
     S.$.seInsp.addEventListener("click", onInspClick);
+    S.$.seInsp.addEventListener("toggle", function (e) {
+      var g = e.target && e.target.getAttribute && e.target.getAttribute("data-group");
+      if (g) { S.groupOpen = S.groupOpen || {}; S.groupOpen[g] = e.target.open; }
+    }, true);
     S.$.seLeft.addEventListener("click", onLeftClick);
     S.$.seLeft.addEventListener("input", onLeftInput);
     // Color pickers fire "input" continuously while dragging; only rebuild the
