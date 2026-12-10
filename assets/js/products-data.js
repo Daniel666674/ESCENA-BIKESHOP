@@ -73,16 +73,16 @@ window.ESCENA_PRODUCTS = [
   "brand": "Maxxis",
   "cat": "llantas",
   "spec": "Diseño Drop The Hammer (DTH): optimizado para velocidad y control Banda de rodadura semi-slick ranurada (M147): menor resistencia al rodamiento Carcasa 120 TPI: mayor flexibilidad, menor peso y mejor rendimiento EXO Protection: refuerzo lateral contra cortes y abrasión Silkworm Protection: capa adicional antipinchazos Construcción plegable (bead de aramida): más ligera que versiones con alambre",
-  "price": 128000,
+  "price": 130000,
   "sku": "LLA-MAX-001",
-  "units": 4,
+  "units": 3,
   "tag": "Nuevo",
   "imgFit": "cover",
   "sizes": [
    {
     "label": "20X2.20\"",
-    "units": 4,
-    "price": 128000
+    "units": 3,
+    "price": 130000
    }
   ],
   "slug": "llanta-maxxis-dth-2-20",
