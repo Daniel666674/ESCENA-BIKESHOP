@@ -25,6 +25,7 @@
   };
   var HIDDEN_PAGES = { admin: 1, "propuesta-escena": 1 };
   var TPL_DIRS = { producto: "Producto", categoria: "Categoría", marca: "Marca", blog: "Blog" };
+  var TPL_GROUP = { producto: "Productos", categoria: "Categorías", marca: "Marcas" };
   var TEXT_TAGS = { H1: 1, H2: 1, H3: 1, H4: 1, H5: 1, H6: 1, P: 1, LI: 1, A: 1, SPAN: 1, BUTTON: 1, LABEL: 1, BLOCKQUOTE: 1, FIGCAPTION: 1, SMALL: 1, STRONG: 1, EM: 1, B: 1, DT: 1, DD: 1, TD: 1, TH: 1 };
 
   var ICON = {
@@ -97,7 +98,7 @@
     page: null, pages: null, scope: "page", device: "d", scale: 1,
     win: null, doc: null, R: null, sel: null, selId: null, hoverEl: null, editing: null, editOrig: "",
     drag: null, lastTap: 0, uploads: {}, tree: null, treeP: null, orphans: [], leftTab: "structure", insTab: "content",
-    publishing: false
+    publishing: false, prod: {}, prodOrig: {}
   };
 
   /* ------------------------------------------------------------------ data */
@@ -123,7 +124,8 @@
       return s && c && (s.title !== c.title || s.desc !== c.desc);
     });
   }
-  function isDirty() { return changedKeys().length > 0 || seoChangedKeys().length > 0; }
+  function prodKeys() { return Object.keys(S.prod || {}); }
+  function isDirty() { return changedKeys().length > 0 || seoChangedKeys().length > 0 || prodKeys().length > 0; }
 
   function scopeKey(id) {
     if (S.R && S.R.isGlobalId(id)) return "_global";
@@ -207,7 +209,7 @@
   }
 
   /* ------------------------------------------------------------------ history / autosave */
-  function snap() { return JSON.stringify({ d: S.draft, s: S.seo }); }
+  function snap() { return JSON.stringify({ d: S.draft, s: S.seo, p: S.prod }); }
   function resetHistory() { S.hist = [snap()]; S.hi = 0; S.lastKey = null; updateTop(); }
   function commit(label, ckey) {
     var s = snap(), now = Date.now();
@@ -224,7 +226,7 @@
   }
   function restoreSnap(s) {
     var o = JSON.parse(s);
-    S.draft = o.d || {}; S.seo = o.s || {}; S.lastKey = null;
+    S.draft = o.d || {}; S.seo = o.s || {}; S.prod = o.p || {}; S.lastKey = null;
     autosave(); render(); refreshPanels(true); updateTop();
   }
   function undo() { if (S.hi > 0) { finishEdit(); S.hi--; restoreSnap(S.hist[S.hi]); } }
@@ -233,7 +235,7 @@
   function saveDraftNow() {
     try {
       if (!isDirty()) { localStorage.removeItem(AUTOSAVE_KEY); return; }
-      localStorage.setItem(AUTOSAVE_KEY, JSON.stringify({ savedAt: Date.now(), data: S.draft, seo: S.seo, seoCache: S.seoCache }));
+      localStorage.setItem(AUTOSAVE_KEY, JSON.stringify({ savedAt: Date.now(), data: S.draft, seo: S.seo, seoCache: S.seoCache, prod: S.prod }));
     } catch (e) {}
   }
   function readAutosave() { try { return JSON.parse(localStorage.getItem(AUTOSAVE_KEY) || "null"); } catch (e) { return null; } }
@@ -316,14 +318,14 @@
     var q = function (a) { return S.root.querySelectorAll('[data-act="' + a + '"]'); };
     Array.prototype.forEach.call(q("undo"), function (b) { b.disabled = S.hi <= 0; });
     Array.prototype.forEach.call(q("redo"), function (b) { b.disabled = S.hi >= S.hist.length - 1; });
-    var keys = changedKeys(), seoK = seoChangedKeys(), dirty = keys.length + seoK.length > 0;
+    var keys = changedKeys(), seoK = seoChangedKeys(), dirty = keys.length + seoK.length + prodKeys().length > 0;
     var st = S.$.seStatus;
     if (S.publishing) { st.textContent = "Publicando…"; st.className = "se-status"; }
     else if (dirty) {
       var pages = keys.filter(function (k) { return k.charAt(0) !== "_"; }).concat(seoK);
       var extra = keys.filter(function (k) { return k.charAt(0) === "_"; }).length;
       var uniq = pages.filter(function (p, i) { return pages.indexOf(p) === i; });
-      var n = uniq.length + extra;
+      var n = uniq.length + extra + prodKeys().length;
       st.textContent = "● " + n + (n === 1 ? " cambio" : " cambios") + " sin publicar";
       st.className = "se-status is-dirty";
     } else { st.textContent = "Todo publicado"; st.className = "se-status"; }
@@ -365,15 +367,19 @@
         var parts = p.split("/");
         if (parts.length !== 2 || parts[1].charAt(0) === "_") return;
         if (parts[0] === "blog") pages.push({ key: p, group: "Blog" });
-        else if (TPL_DIRS[parts[0]] && !tplSeen[parts[0]]) {
-          tplSeen[parts[0]] = 1;
-          pages.push({ key: p, group: "Plantillas", label: "Plantilla · " + TPL_DIRS[parts[0]] });
+        else if (TPL_DIRS[parts[0]]) {
+          if (!tplSeen[parts[0]]) {
+            tplSeen[parts[0]] = 1;
+            // "tpl:" = open this page in template mode (changes apply to every page of the type)
+            pages.push({ key: "tpl:" + p, group: "Plantillas", label: "Plantilla · " + TPL_DIRS[parts[0]] + " (todas)" });
+          }
+          pages.push({ key: p, group: TPL_GROUP[parts[0]] });
         }
       }
     });
     var order = Object.keys(PAGE_LABELS);
     pages.sort(function (a, b) {
-      var g = ["Páginas", "Team", "Blog", "Plantillas"];
+      var g = ["Páginas", "Team", "Blog", "Plantillas", "Categorías", "Marcas", "Productos"];
       if (a.group !== b.group) return g.indexOf(a.group) - g.indexOf(b.group);
       var ia = order.indexOf(a.key), ib = order.indexOf(b.key);
       if (ia > -1 || ib > -1) return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
@@ -389,10 +395,11 @@
         return '<option value="' + esc(p.key) + '">' + esc(p.label || labelForKey(p.key)) + "</option>";
       }).join("") + "</optgroup>";
     }).join("");
-    if (S.page && !sel.querySelector('option[value="' + CSS.escape(S.page.key) + '"]')) {
-      sel.insertAdjacentHTML("afterbegin", '<option value="' + esc(S.page.key) + '">' + esc(S.page.label) + "</option>");
+    var cur = S.page ? (S.pageVal || S.page.key) : null;
+    if (cur && !sel.querySelector('option[value="' + CSS.escape(cur) + '"]')) {
+      sel.insertAdjacentHTML("afterbegin", '<option value="' + esc(cur) + '">' + esc(S.page.label) + "</option>");
     }
-    if (S.page) sel.value = S.page.key;
+    if (cur) sel.value = cur;
   }
   function renderScopeSelect() {
     var sc = S.$.seScope;
@@ -415,8 +422,13 @@
     finishEdit();
     deselect();
     S.hoverEl = null;
+    // "tpl:<page>" opens a representative page in template mode; picking a
+    // specific category/brand/product page edits just that page by default.
+    var asTpl = /^tpl:/.test(key);
+    if (asTpl) key = key.slice(4);
+    S.pageVal = asTpl ? "tpl:" + key : key;
     S.page = pageInfo(key);
-    S.scope = S.page.tpl && S.page.dir !== "blog" ? "tpl" : "page";
+    S.scope = S.page.tpl && S.page.dir !== "blog" && asTpl ? "tpl" : "page";
     S.R = null; S.win = null; S.doc = null;
     renderPageSelect(); renderScopeSelect();
     showLoading("Cargando " + S.page.label + "…");
@@ -440,7 +452,7 @@
   }
   function attach(w) {
     S.win = w; S.doc = w.document; S.R = w.EscenaOverrides;
-    if (S.R.pageKey && S.R.pageKey !== S.page.key) { S.page = pageInfo(S.R.pageKey); renderPageSelect(); renderScopeSelect(); }
+    if (S.R.pageKey && S.R.pageKey !== S.page.key) { S.page = pageInfo(S.R.pageKey); S.pageVal = (S.scope === "tpl" ? "tpl:" : "") + S.page.key; renderPageSelect(); renderScopeSelect(); }
     S.R.setUrlResolver(resolveUpload);
     bindFrame();
     hideLoading();
@@ -454,7 +466,10 @@
   function render() {
     if (!S.R) return;
     try { S.orphans = S.R.render(S.draft).orphans || []; } catch (e) { if (window.console) console.error("[editor] render", e); }
-    if (S.selId) {
+    try { applyProducts(); } catch (e) { if (window.console) console.error("[editor] products", e); }
+    if (isProd()) {
+      if (!S.sel || !S.sel.isConnected) { var im = productImgs(S.selId.slice(8))[0]; if (im) S.sel = im; else deselect(); }
+    } else if (S.selId) {
       var el = S.R.elById(S.selId);
       if (el) S.sel = el; else { S.sel = null; S.selId = null; S.root.classList.remove("has-sel"); renderInspector(); }
     }
@@ -525,6 +540,75 @@
     }
     return null;
   }
+  /* ---- product photos ---- */
+  function isProd() { return typeof S.selId === "string" && S.selId.indexOf("product:") === 0; }
+  function catalog() { return (S.win && S.win.ESCENA_PRODUCTS) || []; }
+  function bySlug(slug) { var c = catalog(); for (var i = 0; i < c.length; i++) if (c[i] && c[i].slug === slug) return c[i]; return null; }
+  function slugFromHref(h) { var m = /(?:^|\/)producto\/([^?#\/]+)/.exec(h || ""); return m ? decodeURIComponent(m[1]) : null; }
+  function firstImg(v) { return String(v || "").split(",")[0]; }
+  function baseOf(u) { return String(u || "").split("?")[0].replace(/^(https?:\/\/[^\/]+)?\/?(\.\.\/)*/, ""); }
+  // A click on a photo that belongs to a product card (shop grids, home rails,
+  // hero slides...) targets that PRODUCT's photo, not a page element.
+  function productAt(t) {
+    if (!t || t.tagName !== "IMG" || !S.win) return null;
+    var a = t.closest('a[href*="producto/"]'), n = t, depth = 0;
+    while (!a && n && depth < 5 && n !== S.doc.body) {
+      n = n.parentElement; depth++;
+      if (!n) break;
+      var links = n.querySelectorAll('a[href*="producto/"]'), slugs = {};
+      Array.prototype.forEach.call(links, function (l) { var sl = slugFromHref(l.getAttribute("href")); if (sl) slugs[sl] = l; });
+      var keys = Object.keys(slugs);
+      if (keys.length === 1) a = slugs[keys[0]]; else if (keys.length > 1) break;
+    }
+    var slug = a && slugFromHref(a.getAttribute("href"));
+    var p = slug && bySlug(slug);
+    return p ? { slug: slug, img: t, p: p } : null;
+  }
+  function selectProduct(pr) {
+    finishEdit();
+    S.sel = pr.img; S.selId = "product:" + pr.slug;
+    S.root.classList.add("has-sel", "sheet-min");
+    renderQtb(); renderInspector(); markStructureSel();
+  }
+  function productImgs(slug) {
+    var out = [], orig = baseOf(firstImg(S.prodOrig[slug])), cur = S.prod[slug] ? baseOf(S.prod[slug]) : null;
+    Array.prototype.forEach.call(S.doc.querySelectorAll("img"), function (im) {
+      if (im.getAttribute("data-se-prod") === slug) { out.push(im); return; }
+      var b = baseOf(im.getAttribute("src"));
+      if (b && (b === orig || (cur && b === cur))) out.push(im);
+    });
+    return out;
+  }
+  // Mirror S.prod into the live page: the catalog the page scripts read, and
+  // every product photo already painted. Undo restores the originals.
+  function applyProducts() {
+    if (!S.win) return;
+    var slugs = {};
+    Object.keys(S.prod).concat(Object.keys(S.prodOrig)).forEach(function (k) { slugs[k] = 1; });
+    Object.keys(slugs).forEach(function (slug) {
+      var p = bySlug(slug); if (!p) return;
+      if (!(slug in S.prodOrig)) S.prodOrig[slug] = p.img;
+      var orig = S.prodOrig[slug], nu = S.prod[slug];
+      var rest = String(orig || "").split(",").slice(1);
+      p.img = nu ? [nu.replace(/^\//, "")].concat(rest).join(",") : orig;
+      var shown = nu ? (resolveUpload(nu) || "/" + baseOf(nu)) : "/" + baseOf(firstImg(orig));
+      productImgs(slug).forEach(function (im) {
+        if (nu) im.setAttribute("data-se-prod", slug); else im.removeAttribute("data-se-prod");
+        if (baseOf(im.getAttribute("src")) !== baseOf(shown) || /^data:/.test(shown)) im.setAttribute("src", shown);
+        im.removeAttribute("srcset");
+      });
+    });
+  }
+  function pickProductPhoto() {
+    if (!isProd()) return;
+    var slug = S.selId.slice(8);
+    openLibrary(function (path) {
+      S.prod[slug] = path;
+      commit("Foto de producto");
+      renderInspector();
+      toast("Foto cambiada. Al publicar se actualiza en toda la tienda y en la página del producto.", 4200);
+    });
+  }
   function select(el) {
     if (!el) return deselect();
     if (S.editing && S.editing !== el) finishEdit();
@@ -569,6 +653,10 @@
   }
   function renderQtb() {
     if (!S.sel) return;
+    if (isProd()) {
+      S.$.seQtb.innerHTML = '<span class="se-qtb-lbl">Foto de producto</span><button data-act="pick-image" title="Cambiar la foto del producto">' + ic("image") + "</button>";
+      return;
+    }
     var leaf = S.R.isLeafText(S.sel);
     var e = entry(S.selId);
     var hidden = e && e.hide && e.hide.d && e.hide.t && e.hide.m;
@@ -590,6 +678,8 @@
       e.preventDefault(); e.stopPropagation(); if (e.stopImmediatePropagation) e.stopImmediatePropagation();
       if (S.editing) finishEdit();
       closeLeftDrawer();
+      var pr = productAt(e.target);
+      if (pr) { selectProduct(pr); return; }
       var el = pick(e.target);
       if (el) select(el); else deselect();
     }, true);
@@ -615,13 +705,13 @@
     var h = e.target.closest(".se-handle");
     var el = S.sel, cs = S.win.getComputedStyle(el), r = el.getBoundingClientRect();
     var tr = parseTranslate(cs.translate);
-    S.drag = { mode: h ? h.getAttribute("data-h") : "move", x: e.clientX, y: e.clientY, tx: tr[0], ty: tr[1], w: r.width, h: r.height,
+    S.drag = { mode: isProd() ? "none" : h ? h.getAttribute("data-h") : "move", x: e.clientX, y: e.clientY, tx: tr[0], ty: tr[1], w: r.width, h: r.height,
       moved: false, id: S.selId, img: el.tagName === "IMG" };
     try { S.$.seSel.setPointerCapture(e.pointerId); } catch (err) {}
   }
   function onSelMove(e) {
     var d = S.drag;
-    if (!d) return;
+    if (!d || d.mode === "none") return;
     if (!d.moved && Math.abs(e.clientX - d.x) + Math.abs(e.clientY - d.y) < 5) return;
     d.moved = true;
     var el = S.R.elById(d.id);
@@ -659,7 +749,10 @@
     S.$.seSel.style.pointerEvents = "none";
     var t = S.doc.elementFromPoint(x, y);
     S.$.seSel.style.pointerEvents = "";
-    var el = pick(t), now = Date.now();
+    var now = Date.now();
+    var pr = productAt(t);
+    if (pr) { S.lastTap = now; if (S.selId !== "product:" + pr.slug) selectProduct(pr); return; }
+    var el = pick(t);
     // A tap inside the selected box belongs to the selection, even if something
     // painted over it (sticky header, overlay) is what elementFromPoint found.
     if (el && S.sel && !S.sel.contains(el)) {
@@ -680,6 +773,7 @@
     el = el || S.sel;
     if (!el) return;
     if (!S.R.isLeafText(el)) { toast("Este elemento contiene otros elementos: selecciona el texto que está adentro."); return; }
+    if (contentLocked(S.R.idOf(el))) { lockedToast(); return; }
     if (S.sel !== el) select(el);
     keepVisible(el);
     S.editing = el;
@@ -784,6 +878,7 @@
       case "lib": return openLibrary(null);
     }
     if (!el) return;
+    if (isProd()) { if (a === "pick-image") pickProductPhoto(); else if (a === "prod-reset") { delete S.prod[S.selId.slice(8)]; commit("Foto original"); renderInspector(); } return; }
     switch (a) {
       case "edit-text": return startEdit(el);
       case "parent":
@@ -836,7 +931,17 @@
     var n = S.R.elById(id);
     if (n) select(n);
   }
+  // In template mode a text/photo/link change would be stamped on EVERY page of
+  // the type (every product would show the same name or photo). Only layout and
+  // style make sense there; content belongs to a single page. Blocks added in
+  // template mode are new content shared on purpose, so they stay editable.
+  function contentLocked(id) {
+    return !!(S.page && S.page.tpl && S.scope === "tpl" && S.page.dir !== "blog" && id && !S.R.isGlobalId(id) &&
+      !findInsertOp(String(id).split(">")[0]));
+  }
+  function lockedToast() { toast("En modo plantilla solo se cambia el diseño. Para cambiar textos, fotos o enlaces de esta página elige «Aplicar solo a esta página» arriba.", 5200); }
   function setContent(id, field, value, label) {
+    if (contentLocked(id)) { lockedToast(); renderInspector(); return; }
     var e = entry(id, true);
     if (value === undefined || value === null) delete e[field]; else e[field] = value;
     prune(id);
@@ -884,6 +989,7 @@
     if (mod && (k === "y" || k === "Y")) { e.preventDefault(); redo(); return; }
     if (isTyping(e.target)) return;
     if (k === "Escape") { if (document.querySelector(".se-modal")) closeModal(); else deselect(); return; }
+    if (isProd()) return;
     if (!S.sel) return;
     if (k === "Delete" || k === "Backspace") { e.preventDefault(); act("delete"); }
     else if (mod && (k === "d" || k === "D")) { e.preventDefault(); act("duplicate"); }
@@ -1002,6 +1108,18 @@
         '<div class="se-note is-info"><b>Atajos:</b> Ctrl+Z deshacer · Ctrl+Shift+Z rehacer · Supr ocultar · Ctrl+D duplicar · flechas mover · Esc soltar</div></div>';
       return;
     }
+    if (isProd()) {
+      var slug = S.selId.slice(8), pp = bySlug(slug) || {}, cur = S.prod[slug] || firstImg(S.prodOrig[slug] || pp.img);
+      box.innerHTML = '<div class="se-insp-head"><div class="se-insp-title"><span>' + esc(pp.n || slug) + '</span><span class="se-badge is-global" title="Se cambia en toda la tienda">Producto</span>' +
+        '<span class="se-spacer"></span><button class="se-btn is-sm is-icon is-ghost" data-act="deselect" title="Soltar selección (Esc)">' + ic("x") + "</button></div></div>" +
+        '<div class="se-scroll"><div class="se-h">Foto principal</div><div class="se-thumb" style="background-image:url(&quot;' + esc(resolveUpload(cur) || "/" + baseOf(cur)) + '&quot;)"></div>' +
+        '<button class="se-btn is-primary" data-act="pick-image" style="width:100%">' + ic("image") + "Cambiar foto</button>" +
+        (S.prod[slug] ? '<button class="se-btn" data-act="prod-reset" style="width:100%;margin-top:.5rem">' + ic("reset") + "Volver a la foto original</button>" : "") +
+        '<div class="se-note is-info" style="margin-top:.8rem">Cambia la foto principal de este producto <b>en toda la tienda</b>: rejillas de categoría, carruseles de la página principal y su propia página. Se publica con el botón Publicar.</div>' +
+        '<div class="se-note">Precio, nombre, tallas y stock se editan en <b>Inventario</b>.</div>' +
+        '<a class="se-btn is-sm" href="/producto/' + esc(slug) + '" target="_blank" rel="noopener" style="margin-top:.4rem">' + ic("ext") + "Ver página del producto</a></div>";
+      return;
+    }
     var el = S.sel, id = S.selId, e = entry(id) || {};
     var leaf = S.R.isLeafText(el), info = S.R.getImageInfo(el), isImg = el.tagName === "IMG";
     var imgEl = imageTarget(el), imgInfo = imgEl ? S.R.getImageInfo(imgEl) : null, imgE = imgEl ? (entry(S.R.idOf(imgEl)) || {}) : {};
@@ -1027,6 +1145,7 @@
     }).join("") + "</div>";
     var body = "";
     if (S.insTab === "content") {
+      if (contentLocked(id)) body += '<div class="se-note is-warn"><b>Modo plantilla:</b> aquí solo se cambia el diseño (estilo, tamaño, visibilidad), igual en todas las páginas de este tipo. Para cambiar textos, fotos o enlaces de esta página, elige «Aplicar solo a esta página» arriba.</div>';
       if (S.R.isDynamic(el)) body += '<div class="se-note is-info">El contenido de este bloque se genera automáticamente (productos, videos o marcas) y se administra desde <b>Inventario</b> o <b>Página principal</b>. Aquí puedes cambiar su estilo, ocultarlo o moverlo.</div>';
       if (S.page.dir === "producto") body += '<div class="se-note">El nombre, precio, fotos y stock del producto se editan en <b>Inventario</b>.</div>';
       if (leaf) {
@@ -1098,6 +1217,7 @@
   function onInspInput(e) {
     var t = e.target, id = S.selId;
     if (!id) return;
+    if (t.hasAttribute("data-text") && contentLocked(id)) { lockedToast(); renderInspector(); return; }
     if (t.hasAttribute("data-text")) {
       var html = esc(t.value).replace(/\n/g, "<br>");
       var en = entry(id, true); en.html = html; prune(id); commit("Texto", "text:" + id); return;
@@ -1662,8 +1782,8 @@
   }
   function publish() {
     finishEdit();
-    var keys = changedKeys(), seoK = seoChangedKeys();
-    if (!keys.length && !seoK.length) { toast("No hay cambios para publicar"); return; }
+    var keys = changedKeys(), seoK = seoChangedKeys(), prodK = prodKeys();
+    if (!keys.length && !seoK.length && !prodK.length) { toast("No hay cambios para publicar"); return; }
     S.publishing = true; updateTop();
     var merged = null, chain = Promise.resolve();
     if (keys.length) {
@@ -1691,6 +1811,44 @@
         }, false).then(function () { S.seoCache[k] = { title: v.title, desc: v.desc }; delete S.seo[k]; });
       });
     });
+    if (prodK.length) {
+      var olds = {};
+      chain = chain.then(function () {
+        return S.api.gh.putRetry("assets/js/products-data.js", "Editor visual: fotos de " + prodK.length + " producto(s)", function (text) {
+          var m = /window\.ESCENA_PRODUCTS\s*=\s*(\[[\s\S]*\])\s*;?\s*$/.exec(text || "");
+          if (!m) throw new Error("no se pudo leer el catálogo");
+          var arr = JSON.parse(m[1]);
+          prodK.forEach(function (slug) {
+            arr.forEach(function (p) {
+              if (!p || p.slug !== slug) return;
+              var parts = String(p.img || "").split(",");
+              olds[slug] = parts[0];
+              parts[0] = S.prod[slug].replace(/^\//, "");
+              p.img = parts.join(",");
+            });
+          });
+          return "window.ESCENA_PRODUCTS = " + JSON.stringify(arr, null, 1) + ";\n";
+        }, false);
+      });
+      // Product pages are static HTML generated from the catalog: swap the old
+      // photo path there too, so the product's own page matches.
+      prodK.forEach(function (slug) {
+        chain = chain.then(function () {
+          var oldB = baseOf(olds[slug]), nu = S.prod[slug].replace(/^\//, "");
+          if (!oldB) return null;
+          return S.api.gh.putRetry("producto/" + slug + ".html", "Editor visual: foto de " + slug, function (text) {
+            if (!text) return null;
+            var re = new RegExp(oldB.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "(\\?v=\\d+)?", "g");
+            var out = text.replace(re, nu);
+            return out === text ? null : out;
+          }, false).catch(function () { return null; });
+        });
+      });
+      chain = chain.then(function () {
+        prodK.forEach(function (slug) { var rest = String(S.prodOrig[slug] || "").split(",").slice(1); S.prodOrig[slug] = [S.prod[slug].replace(/^\//, "")].concat(rest).join(","); });
+        S.prod = {};
+      });
+    }
     chain.then(function () {
       S.publishing = false;
       resetHistory(); saveDraftNow(); render(); refreshPanels(true);
@@ -1724,7 +1882,7 @@
       if (lt) { S.leftTab = lt.getAttribute("data-ltab"); renderLeftTabs(); renderLeft(); }
     });
     S.$.sePage.addEventListener("change", function () { loadPage(S.$.sePage.value); });
-    S.$.seScope.addEventListener("change", function () { S.scope = S.$.seScope.value; renderInspector(); toast(S.scope === "tpl" ? "Los cambios se aplicarán a todas las páginas de este tipo" : "Los cambios se aplicarán solo a esta página"); });
+    S.$.seScope.addEventListener("change", function () { S.scope = S.$.seScope.value; S.pageVal = (S.scope === "tpl" ? "tpl:" : "") + S.page.key; renderPageSelect(); renderInspector(); toast(S.scope === "tpl" ? "Los cambios se aplicarán a todas las páginas de este tipo" : "Los cambios se aplicarán solo a esta página"); });
     S.$.seInsp.addEventListener("input", onInspInput);
     S.$.seInsp.addEventListener("change", onInspChange);
     S.$.seInsp.addEventListener("click", onInspClick);
@@ -1770,7 +1928,7 @@
       var x = e.target.closest("[data-b]");
       if (!x) return;
       if (x.getAttribute("data-b") === "restore") {
-        S.draft = saved.data || {}; S.seo = saved.seo || {};
+        S.draft = saved.data || {}; S.seo = saved.seo || {}; S.prod = saved.prod || {};
         if (saved.seoCache) Object.keys(saved.seoCache).forEach(function (k) { if (!S.seoCache[k]) S.seoCache[k] = saved.seoCache[k]; });
         resetHistory(); render(); refreshPanels(true);
         toast("Cambios recuperados");
@@ -1788,7 +1946,7 @@
       S.draft = clone(S.base);
       resetHistory();
       var saved = readAutosave();
-      if (saved && saved.data && (JSON.stringify(saved.data) !== JSON.stringify(S.base) || (saved.seo && Object.keys(saved.seo).length))) showRestoreBanner(saved);
+      if (saved && saved.data && (JSON.stringify(saved.data) !== JSON.stringify(S.base) || (saved.seo && Object.keys(saved.seo).length) || (saved.prod && Object.keys(saved.prod).length))) showRestoreBanner(saved);
       loadPage("inicio");
       loadTree().then(function (tree) { S.pages = buildPagesFromTree(tree); renderPageSelect(); }).catch(function () {});
     }).catch(function (e) {
