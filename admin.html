@@ -1616,7 +1616,6 @@
     if (tag) tag.style.display = d ? "" : "none";
   }
   function openSiteEditor() {
-    if (!isOwnerOnlySession()) return;
     var msg = document.getElementById("editorLauncherMsg");
     var btn = document.getElementById("openSiteEditorBtn");
     btn.disabled = true;
@@ -1655,7 +1654,7 @@
   }
   function applyOwnerOnlySections() {
     var isOwner = isOwnerOnlySession();
-    ["secPagina", "secEditor"].forEach(function (id) {
+    ["secPagina"].forEach(function (id) {
       var navBtn = document.querySelector('.admin-nav-btn[data-section="' + id + '"]');
       if (navBtn) navBtn.style.display = isOwner ? "" : "none";
       if (!isOwner) {
@@ -1738,7 +1737,7 @@
   }
   var editorAutoOpened = false;
   function showAdminSection(id) {
-    if ((id === "secPagina" || id === "secEditor") && !isOwnerOnlySession()) return; // restricted — see OWNER_LEVEL_EMAILS/applyOwnerOnlySections
+    if (id === "secPagina" && !isOwnerOnlySession()) return; // restricted — see OWNER_LEVEL_EMAILS/applyOwnerOnlySections
     ["secResumen", "secAnaliticas", "secInventario", "secPagina", "secEditor", "secActividad", "secAgenda"].forEach(function (secId) {
       var el = document.getElementById(secId);
       if (el) el.style.display = secId === id ? "" : "none";
