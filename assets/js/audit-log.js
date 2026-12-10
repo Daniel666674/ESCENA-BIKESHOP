@@ -11700,5 +11700,15 @@ window.ESCENA_AUDIT = [
    "bicicleta-cult-juvenile-rin-18"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-10T21:02:17.701Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto editado",
+  "created": [],
+  "edited": [
+   "llanta-maxxis-dth-2-20"
+  ],
+  "deleted": []
  }
 ];
