@@ -11710,5 +11710,23 @@ window.ESCENA_AUDIT = [
    "llanta-maxxis-dth-2-20"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-11T21:32:50.884Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "9 productos editados",
+  "created": [],
+  "edited": [
+   "silla-pivotal-bsd-safari",
+   "bicicleta-cult-juvenile-rin-18",
+   "bicicleta-fitbikeco-misfit-bmx-rin-16",
+   "bicicleta-fitbikeco-misfit-rin-16",
+   "bicicleta-fitbikeco-misfit-gloss-negro-rin-16",
+   "bicicleta-profir-culver-bmx-gris-oscuro",
+   "bicicleta-profit-culver-bmx-gris-oscuro",
+   "bicicleta-profit-oxnard-negro-rojo",
+   "bicicleta-profit-culver-roja-rin-20"
+  ],
+  "deleted": []
  }
 ];
