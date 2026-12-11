@@ -11728,5 +11728,24 @@ window.ESCENA_AUDIT = [
    "bicicleta-profit-culver-roja-rin-20"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-11T22:29:32.241Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "10 productos editados",
+  "created": [],
+  "edited": [
+   "fiend-bielas-negro",
+   "cult-bielas-negro",
+   "kit-hardware-bielas-negro",
+   "bielas-cult-hawk-cromada",
+   "kit-hardware-bielas-plata",
+   "colony-bielas-negro",
+   "bielas-fitbikeco-blunt-cromada",
+   "bielas-fitbikeco-blunt-negra",
+   "bielas-optimus-medusa-derecha-8t",
+   "mutany-savage-bielas-negro"
+  ],
+  "deleted": []
  }
 ];
