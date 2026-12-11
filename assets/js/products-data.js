@@ -1466,7 +1466,7 @@ window.ESCENA_PRODUCTS = [
    "assets/img/products/bicicleta-profit-culver-roja-rin-20-mwbh5ze0as7n.jpg?v=1794362607855"
   ],
   "slug": "bicicleta-profit-culver-roja-rin-20",
-  "order": 80,
+  "order": 90,
   "img": "assets/img/products/bicicleta-profit-culver-roja-rin-20-mwbh5x3kdxgo.jpg?v=1794362605416"
  },
  {
@@ -1498,7 +1498,7 @@ window.ESCENA_PRODUCTS = [
    "assets/img/products/bicicleta-fitbikeco-misfit-gloss-negro-rin-16-mwbge2731kh7.jpg?v=1794361305144"
   ],
   "slug": "bicicleta-fitbikeco-misfit-gloss-negro-rin-16",
-  "order": 50,
+  "order": 40,
   "img": "assets/img/products/bicicleta-fitbikeco-misfit-gloss-negro-rin-16-mwbge0f4ro4d.jpg?v=1794361302687"
  },
  {
@@ -2142,7 +2142,7 @@ window.ESCENA_PRODUCTS = [
   "units": 1,
   "imgFit": "cover",
   "slug": "bicicleta-fitbikeco-misfit-bmx-rin-16",
-  "order": 30,
+  "order": 20,
   "tag": "Nuevo 🔥",
   "img": "assets/img/products/bicicleta-fitbikeco-misfit-bmx-rin-16-munbn1m63i4w.jpg?v=1792523555864"
  },
@@ -2156,7 +2156,7 @@ window.ESCENA_PRODUCTS = [
   "units": 1,
   "imgFit": "cover",
   "slug": "bicicleta-fitbikeco-misfit-rin-16",
-  "order": 40,
+  "order": 30,
   "tag": "Nuevo 🔥",
   "img": "assets/img/products/bicicleta-fitbikeco-misfit-rin-16-munay1edaud6.jpg?v=1792523555864"
  },
@@ -2186,10 +2186,10 @@ window.ESCENA_PRODUCTS = [
   "spec": "Cuadro ligero de aluminio 6061 - Nuevo tubo inferior reforzado - Geometría mejorada (tubo superior de 18”) - Parte trasera corta  Auriculares integrados - Mini puños CULT Dehart - Vástago de carga superior - Bielas en cromolio de 3 piezas y 140 mm - Pedales de nylon CULT - Eje de pedalier central sellado - Cadena CULT 410 - Cubo de cassette 9T - Llantas CULT Match - Piñón estilo Member de 25 dientes - 1 asiento acolchado con logo CULT - Neumático Innova de 2,40\" - 990 Freno en U - Peso: 21 LB",
   "price": 2000000,
   "sku": "BIC-CLT-001",
-  "units": 1,
+  "units": 0,
   "imgFit": "cover",
   "slug": "bicicleta-cult-juvenile-rin-18",
-  "order": 20,
+  "order": 80,
   "tag": "Nuevo 🔥",
   "img": "assets/img/products/bicicleta-cult-juvenile-rin-18-mun8jr0lp4y2.jpg?v=1792523555864"
  },
@@ -4141,7 +4141,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "",
   "price": 190000,
   "sku": "SIL-BSD-001",
-  "units": 1,
+  "units": 0,
   "imgFit": "cover",
   "imgs": [
    "assets/img/products/silla-pivotal-bsd-safari-mu37jwo36iv6.jpg?v=1792523555864",
@@ -7527,7 +7527,7 @@ window.ESCENA_PRODUCTS = [
    "assets/img/products/bicicleta-profit-oxnard-negro-rojo-4.jpg?v=1792523555864"
   ],
   "slug": "bicicleta-profit-oxnard-negro-rojo",
-  "order": 90,
+  "order": 60,
   "img": "assets/img/products/bicicleta-profit-oxnard-negro-rojo.jpg?v=1792523555864"
  },
  {
@@ -7546,7 +7546,7 @@ window.ESCENA_PRODUCTS = [
    "assets/img/products/bicicleta-profit-culver-bmx-gris-oscuro-muoibjryp0dz.jpg?v=1792523555864"
   ],
   "slug": "bicicleta-profit-culver-bmx-gris-oscuro",
-  "order": 70,
+  "order": 50,
   "img": "assets/img/products/bicicleta-profit-culver-bmx-gris-oscuro-4.jpg?v=1792523555864"
  },
  {
@@ -7565,7 +7565,7 @@ window.ESCENA_PRODUCTS = [
    "assets/img/products/bicicleta-profir-culver-bmx-gris-oscuro-muohdzhmwn5t.jpg?v=1792523555864"
   ],
   "slug": "bicicleta-profir-culver-bmx-gris-oscuro",
-  "order": 60,
+  "order": 70,
   "img": "assets/img/products/bicicleta-profir-culver-bmx-gris-oscuro-2.jpg?v=1792523555864"
  },
  {
