@@ -364,7 +364,7 @@ window.ESCENA_COSTS = {
  "tornillos-titanio-morado": 50000,
  "mutany-tornillos-negro": 20000,
  "federal-tornillos-negro": 20000,
- "tija-negra-01": 40000,
+ "tija-negra-01": 44000,
  "tija-negra-02": 128000,
  "tija-negra-curva": 120000,
  "cult-multiherramienta-01": 72000,
