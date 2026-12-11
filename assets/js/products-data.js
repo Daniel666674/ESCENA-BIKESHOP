@@ -866,7 +866,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Material en titanio tornillo para abrazadera que aporta estilo y durabilidad",
   "price": 25000,
   "sku": "TOR-TWI-009",
-  "units": 5,
+  "units": 2,
   "imgFit": "cover",
   "slug": "tornillo-de-marco-twin-en-titanio-negro",
   "img": "assets/img/products/tornillo-de-marco-twin-en-titanio-negro-mwqt2nwteg5o.jpg?v=1795289600495"
@@ -2631,7 +2631,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "",
   "price": 190000,
   "sku": "SIL-FED-004",
-  "units": 0,
+  "units": 1,
   "imgFit": "cover",
   "imgs": [
    "assets/img/products/silla-pivotal-federal-tie-die-muhh6ywrn4wl.jpg?v=1792523555864",
@@ -4388,7 +4388,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "",
   "price": 90000,
   "sku": "PED-BSD-001",
-  "units": 2,
+  "units": 1,
   "imgFit": "cover",
   "imgs": [
    "assets/img/products/pedales-bsd-safari-negro-mtxjyorwbvbi.jpg?v=1792523555864",
@@ -10299,7 +10299,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Plataforma aluminio · 8 pines · Negro",
   "price": 85000,
   "sku": "PEDALES-METAL-NEGRO-01",
-  "units": 5,
+  "units": 4,
   "order": 60,
   "imgFit": "cover",
   "img": "assets/img/products/pedales-metal-negro-01-mtxiv4hz9yb6.jpg?v=1792523555864"
@@ -10668,7 +10668,7 @@ window.ESCENA_PRODUCTS = [
   "brand": "GW",
   "cat": "tijas",
   "spec": "Aluminio · 25.4mm · 350mm · Negro",
-  "price": 50000,
+  "price": 55000,
   "sku": "TIJA-NEGRA-01",
   "units": 12,
   "order": 30,
