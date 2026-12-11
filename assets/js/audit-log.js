@@ -11747,5 +11747,22 @@ window.ESCENA_AUDIT = [
    "mutany-savage-bielas-negro"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-11T22:39:00.759Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "8 productos editados",
+  "created": [],
+  "edited": [
+   "rin-federal-stance-xl-negro",
+   "rin-cult-match-v2-negro",
+   "rin-stolen-chamber-negro",
+   "rin-fitbikeco-arc-negro",
+   "par-de-rin-tall-order-air-negro",
+   "llanta-odyssey-broc-negra-2-25-2-40",
+   "llanta-tioga-factory-fs100-negra-2-10",
+   "llanta-optimus-black-burn-negra-2-35"
+  ],
+  "deleted": []
  }
 ];
