@@ -11764,5 +11764,21 @@ window.ESCENA_AUDIT = [
    "llanta-optimus-black-burn-negra-2-35"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-11T22:45:51.920Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "7 productos editados",
+  "created": [],
+  "edited": [
+   "pedales-odyssey-twist-pro",
+   "pedales-metal-negro-01",
+   "pedales-bsd-safari-negro",
+   "silla-pivotal-federal-tie-die",
+   "tija-negra-01",
+   "tornillo-de-marco-twin-en-titanio-negro",
+   "canilleras-r2-classic"
+  ],
+  "deleted": []
  }
 ];
