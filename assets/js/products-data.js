@@ -532,13 +532,18 @@ window.ESCENA_PRODUCTS = [
   "n": "Timon Snafu Noa Cromado",
   "brand": "Snafu",
   "cat": "manubrios",
-  "spec": "",
+  "spec": "Firma: Martin Logan Material: Acero al cromo-molibdeno 4130 tratado térmicamente El manillar se eleva: 9.4\" Ancho de Handlebars:29\" Retroceso: 11° Barrido ascendente: 1° Peso:\t808 g  Color: Cromado",
   "price": 440000,
   "sku": "TMN-SNA-002",
   "units": 1,
   "imgFit": "cover",
   "imgPos": "100% 50%",
   "sizes": [
+   {
+    "label": "9.25\"",
+    "units": 0,
+    "price": 440000
+   },
    {
     "label": "9.4\"",
     "units": 1,
@@ -561,9 +566,14 @@ window.ESCENA_PRODUCTS = [
   "imgFit": "cover",
   "sizes": [
    {
+    "label": "9.25\"",
+    "units": 0,
+    "price": 440000
+   },
+   {
     "label": "9.4\"",
     "units": 1,
-    "price": 430000
+    "price": 440000
    }
   ],
   "slug": "timon-snafu-noa-negro",
