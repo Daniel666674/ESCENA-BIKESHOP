@@ -526,5 +526,6 @@ window.ESCENA_COSTS = {
  "llantas-maxxis-hookworm-2-50": 144000,
  "tenis-nucleo-the-hybrid": 128000,
  "llanta-trueno-tractor-negro-2-40": 62400,
- "llanta-federal-neptune-cafe-2-40": 128000
+ "llanta-federal-neptune-cafe-2-40": 128000,
+ "tenedor-mutanty-warrior-negro": 440000
 };
