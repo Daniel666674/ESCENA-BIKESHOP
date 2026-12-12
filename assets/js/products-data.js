@@ -1,5 +1,25 @@
 window.ESCENA_PRODUCTS = [
  {
+  "n": "Llantas Gorila Ponely Silverback Negra/Morada 2.30\"",
+  "brand": "GW",
+  "cat": "llantas",
+  "spec": "Material resistente-   Rodada: 20 -  Ancho: 2.30\" Color: Negro/Morado",
+  "price": 40000,
+  "sku": "LLA-GWB-001",
+  "units": 2,
+  "imgFit": "cover",
+  "sizes": [
+   {
+    "label": "20X2.30\"",
+    "units": 2,
+    "price": 40000
+   }
+  ],
+  "slug": "llantas-gorila-ponely-silverback-negra-morada-2-30",
+  "order": 430,
+  "img": "assets/img/products/llantas-gorila-ponely-silverback-negra-morada-2-30-mxkwps6ximf7.jpg?v=1797109703568"
+ },
+ {
   "n": "Rin Primo VSXL Pro + Negro",
   "brand": "Primo",
   "cat": "rines",
@@ -351,7 +371,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llantas-maxxis-hookworm-2-50",
-  "order": 480,
+  "order": 490,
   "img": "assets/img/products/llantas-maxxis-hookworm-2-50-mx9ljhv3qsk7.jpg?v=1796425806428"
  },
  {
@@ -372,7 +392,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llantas-maxxis-dth-2-30",
-  "order": 470,
+  "order": 480,
   "img": "assets/img/products/llantas-maxxis-dth-2-30-mx9k4tn4ijii.jpg?v=1796423442527"
  },
  {
@@ -5879,7 +5899,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llanta-cinema-nathan-williams-negro-2-50",
-  "order": 460,
+  "order": 470,
   "imgFit": "cover",
   "img": "assets/img/products/llanta-cinema-nathan-williams-negro-2-50-mt9bxnx3uium.jpg?v=1792523555864"
  },
@@ -5956,7 +5976,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llanta-cst-orbit-knobby-negra-rin-16-2-125",
-  "order": 440,
+  "order": 450,
   "imgFit": "cover",
   "img": "assets/img/products/llanta-cst-orbit-knobby-negra-rin-16-2-125-mt9a85n17q91.jpg?v=1792523555864"
  },
@@ -5981,7 +6001,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llanta-chaoyang-freestyle-bmx-rin-16-2-125",
-  "order": 450,
+  "order": 460,
   "imgFit": "cover",
   "img": "assets/img/products/llanta-chaoyang-freestyle-bmx-rin-16-2-125-mt9a872hdwt4.jpg?v=1792523555864"
  },
@@ -6025,7 +6045,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llanta-optimus-black-burn-negra-2-35",
-  "order": 430,
+  "order": 440,
   "imgs": [
    "assets/img/products/llanta-optimus-black-burn-negra-2-35-mu33pk785z09.jpg?v=1792523555864",
    "assets/img/products/llanta-optimus-black-burn-negra-2-35-mu33pmho29sz.jpg?v=1792523555864",
