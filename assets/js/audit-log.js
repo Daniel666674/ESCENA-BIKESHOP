@@ -12145,5 +12145,15 @@ window.ESCENA_AUDIT = [
   ],
   "edited": [],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-12T19:09:36.572Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto nuevo, 1 foto subida",
+  "created": [
+   "bicicleta-gw-push-bike-azul"
+  ],
+  "edited": [],
+  "deleted": []
  }
 ];
