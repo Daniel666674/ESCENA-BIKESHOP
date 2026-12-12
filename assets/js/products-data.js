@@ -23,7 +23,7 @@ window.ESCENA_PRODUCTS = [
   ],
   "slug": "timon-stranger-piston-4pc-negro",
   "order": 110,
-  "img": "assets/img/products/timon-stranger-piston-4pc-negro-mxk9x5dgnnyx.jpg?v=1797071415881"
+  "img": "assets/img/products/timon-stranger-piston-4pc-negro-mxkaglrlxo3q.jpg?v=1797072323682"
  },
  {
   "n": "Timon Stranger ISM Cromado",
