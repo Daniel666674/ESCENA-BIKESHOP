@@ -546,5 +546,6 @@ window.ESCENA_COSTS = {
  "palancas-extractoras-de-llanta-superb": 3600,
  "cajas-de-frente-primo-churchill-tornasol": 112000,
  "cajas-de-frente-primo-churchill-negra": 104000,
- "cajas-de-frente-colony-tall-cromada": 96000
+ "cajas-de-frente-colony-tall-cromada": 96000,
+ "cajas-de-frente-colony-tall-negra": 96000
 };
