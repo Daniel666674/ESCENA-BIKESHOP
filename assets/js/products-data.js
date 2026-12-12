@@ -1,5 +1,18 @@
 window.ESCENA_PRODUCTS = [
  {
+  "n": "Bicicleta Push Bike Roja",
+  "brand": "GW",
+  "cat": "bicicletas",
+  "spec": "",
+  "price": 240000,
+  "sku": "BIC-GWB-003",
+  "units": 1,
+  "imgFit": "cover",
+  "slug": "bicicleta-push-bike-roja",
+  "order": 130,
+  "img": "assets/img/products/bicicleta-push-bike-roja-mxksnb7axmrs.jpg?v=1797102870911"
+ },
+ {
   "n": "Bicicleta GW Push Bike Azul",
   "brand": "GW",
   "cat": "bicicletas",
@@ -9,7 +22,8 @@ window.ESCENA_PRODUCTS = [
   "units": 1,
   "imgFit": "cover",
   "slug": "bicicleta-gw-push-bike-azul",
-  "img": "assets/img/products/bicicleta-gw-push-bike-azul-mxksgq67t20b.jpg?v=1797102564283"
+  "order": 120,
+  "img": "assets/img/products/bicicleta-gw-push-bike-azul-mxksndrz3x23.jpg?v=1797102872766"
  },
  {
   "n": "Bicicleta Push Bike",
@@ -21,6 +35,7 @@ window.ESCENA_PRODUCTS = [
   "units": 1,
   "imgFit": "cover",
   "slug": "bicicleta-push-bike",
+  "order": 110,
   "img": "assets/img/products/bicicleta-push-bike-mxks59kmn659.jpg?v=1797102028320"
  },
  {
