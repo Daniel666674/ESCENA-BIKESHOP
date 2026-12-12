@@ -3,23 +3,26 @@ window.ESCENA_PRODUCTS = [
   "n": "Timon Mutanty Warrior Cromado",
   "brand": "Mutanty",
   "cat": "manubrios",
-  "spec": "",
+  "spec": "Material Full Cr-mo Tratado al calor Medidas: Ancho 29″ Inclinación hacia atrás 11° Inclinación hacia arriba 1.5° Peso: 919 Gramos",
   "price": 340000,
   "sku": "TMN-MUT-001",
-  "units": 2,
+  "units": 4,
   "imgFit": "cover",
   "sizes": [
    {
     "label": "9.25”",
-    "units": 1
+    "units": 2,
+    "price": 340000
    },
    {
     "label": "9.5”",
-    "units": 1
+    "units": 2,
+    "price": 340000
    }
   ],
   "slug": "timon-mutanty-warrior-cromado",
   "order": 140,
+  "tag": "Nuevo 🔥",
   "img": "assets/img/products/timon-mutanty-warrior-cromado-mxkcbtj7ilbg.jpg?v=1797075459827"
  },
  {
