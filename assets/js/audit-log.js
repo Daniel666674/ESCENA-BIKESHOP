@@ -12135,5 +12135,15 @@ window.ESCENA_AUDIT = [
    "timon-fiend-reynolds-cromado"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-12T19:00:38.709Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto nuevo, 1 foto subida",
+  "created": [
+   "bicicleta-push-bike"
+  ],
+  "edited": [],
+  "deleted": []
  }
 ];
