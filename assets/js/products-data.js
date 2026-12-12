@@ -1,5 +1,17 @@
 window.ESCENA_PRODUCTS = [
  {
+  "n": "Palancas Extractoras de llanta SuperB",
+  "brand": "GW",
+  "cat": "herramientas",
+  "spec": "Fabricadas en plástico industrial y con un diseño único que refuerza la estructura de las palancas para neumáticos - Anchas y planas, compactas y ligeras",
+  "price": 4500,
+  "sku": "HER-GWB-006",
+  "units": 12,
+  "imgFit": "cover",
+  "slug": "palancas-extractoras-de-llanta-superb",
+  "img": "assets/img/products/palancas-extractoras-de-llanta-superb-mxl1bacocy6d.jpg?v=1797117425369"
+ },
+ {
   "n": "Kit Cult Rasta Marco - Timon - Stem",
   "brand": "Cult",
   "cat": "piezas",
