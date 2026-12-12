@@ -545,5 +545,6 @@ window.ESCENA_COSTS = {
  "kit-cult-rasta-marco-timon-stem": 64000,
  "palancas-extractoras-de-llanta-superb": 3600,
  "cajas-de-frente-primo-churchill-tornasol": 112000,
- "cajas-de-frente-primo-churchill-negra": 104000
+ "cajas-de-frente-primo-churchill-negra": 104000,
+ "cajas-de-frente-colony-tall-cromada": 96000
 };
