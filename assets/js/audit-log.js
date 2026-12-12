@@ -12366,5 +12366,22 @@ window.ESCENA_AUDIT = [
    "cajas-de-frente-rant-ur"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-12T23:44:51.237Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto nuevo, 6 productos editados, 1 foto subida",
+  "created": [
+   "cajas-de-frente-rant-ur-cromada"
+  ],
+  "edited": [
+   "cajas-de-frente-gw",
+   "cajas-de-centro-trueno-cromado",
+   "cajas-de-frente-trueno-v2",
+   "cajas-de-frente-trueno-tornasol",
+   "cajas-de-frente-fate-negra",
+   "cajas-de-frente-rant-ur"
+  ],
+  "deleted": []
  }
 ];
