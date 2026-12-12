@@ -540,5 +540,6 @@ window.ESCENA_COSTS = {
  "bicicleta-push-bike-roja": 192000,
  "primo-vsxl-pineado-negro": 192000,
  "rin-primo-vsxl-pro-negro": 280000,
- "llantas-gorila-ponely-silverback-negra-morada-2-30": 32000
+ "llantas-gorila-ponely-silverback-negra-morada-2-30": 32000,
+ "kit-gt-protector-marco-timon": 64000
 };
