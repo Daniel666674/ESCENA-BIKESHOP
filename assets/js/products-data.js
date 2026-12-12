@@ -1,5 +1,27 @@
 window.ESCENA_PRODUCTS = [
  {
+  "n": "Timon Mutanty Warrior Cromado",
+  "brand": "Mutanty",
+  "cat": "manubrios",
+  "spec": "",
+  "price": 340000,
+  "sku": "TMN-MUT-001",
+  "units": 2,
+  "imgFit": "cover",
+  "sizes": [
+   {
+    "label": "9.25”",
+    "units": 1
+   },
+   {
+    "label": "9.5”",
+    "units": 1
+   }
+  ],
+  "slug": "timon-mutanty-warrior-cromado",
+  "img": "assets/img/products/timon-mutanty-warrior-cromado-mxkcbtj7ilbg.jpg?v=1797075459827"
+ },
+ {
   "n": "Timon Primo Rebar Negro",
   "brand": "Primo",
   "cat": "manubrios",
