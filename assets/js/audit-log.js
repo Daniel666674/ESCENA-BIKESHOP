@@ -12294,5 +12294,15 @@ window.ESCENA_AUDIT = [
    "kit-gt-protector-marco-timon"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-12T23:17:15.616Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto nuevo, 1 foto subida",
+  "created": [
+   "palancas-extractoras-de-llanta-superb"
+  ],
+  "edited": [],
+  "deleted": []
  }
 ];
