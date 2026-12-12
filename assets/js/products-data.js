@@ -1,5 +1,17 @@
 window.ESCENA_PRODUCTS = [
  {
+  "n": "Bicicleta Push Bike",
+  "brand": "GW",
+  "cat": "bicicletas",
+  "spec": "Bicicleta de equilibrio con marco de magnesio para mayor durabilidad. Peso ligero de solo 3 kg para fácil manejo. Ruedas de aluminio que ofrecen resistencia. Asiento ajustable para adaptarse al crecimiento del niño. Recomendada para niños de 2 a 4 años para un inicio seguro. Soporta un peso máximo de 40 kg para mayor seguridad.",
+  "price": 370000,
+  "sku": "BIC-GWB-001",
+  "units": 1,
+  "imgFit": "cover",
+  "slug": "bicicleta-push-bike",
+  "img": "assets/img/products/bicicleta-push-bike-mxks59kmn659.jpg?v=1797102028320"
+ },
+ {
   "n": "Timon Mutanty Warrior Negro",
   "brand": "Mutanty",
   "cat": "manubrios",
