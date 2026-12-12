@@ -1,5 +1,25 @@
 window.ESCENA_PRODUCTS = [
  {
+  "n": "Par Tacos Trueno Rookie Negro",
+  "brand": "Trueno",
+  "cat": "clavijas",
+  "spec": "Material Acero Hi-Ten (Alta Tension) Medida 4″ – Incluye buje 3/8″ Se vende por par Peso Unidad: 220 Gramos",
+  "price": 80000,
+  "sku": "PEG-TRU-001",
+  "units": 5,
+  "tag": "Nuevo 🔥",
+  "imgFit": "cover",
+  "sizes": [
+   {
+    "label": "4\"",
+    "units": 5,
+    "price": 80000
+   }
+  ],
+  "slug": "par-tacos-trueno-rookie-negro",
+  "img": "assets/img/products/par-tacos-trueno-rookie-negro-mxk8neywktfv.jpg?v=1797069282097"
+ },
+ {
   "n": "Tenedor Mutanty Warrior Negro",
   "brand": "Mutanty",
   "cat": "horquillas",
