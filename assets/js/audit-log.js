@@ -12348,5 +12348,23 @@ window.ESCENA_AUDIT = [
    "cajas-de-frente-rant-ur"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-12T23:40:25.655Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto nuevo, 7 productos editados, 1 foto subida",
+  "created": [
+   "cajas-de-frente-colony-tall-negra"
+  ],
+  "edited": [
+   "cajas-de-frente-colony-tall-cromada",
+   "cajas-de-frente-gw",
+   "cajas-de-centro-trueno-cromado",
+   "cajas-de-frente-trueno-v2",
+   "cajas-de-frente-trueno-tornasol",
+   "cajas-de-frente-fate-negra",
+   "cajas-de-frente-rant-ur"
+  ],
+  "deleted": []
  }
 ];
