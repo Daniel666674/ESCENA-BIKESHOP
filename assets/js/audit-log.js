@@ -11880,5 +11880,15 @@ window.ESCENA_AUDIT = [
    "tenedor-fiction-shank"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-12T09:54:49.861Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto nuevo, 1 foto subida",
+  "created": [
+   "par-tacos-trueno-rookie-negro"
+  ],
+  "edited": [],
+  "deleted": []
  }
 ];
