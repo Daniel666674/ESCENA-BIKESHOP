@@ -6,7 +6,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Rin Soldado - Versión asequible con costuras reforzadas de la resistente llanta Primo VSXL+.   Doble pared  38 mm de ancho  Patrón de radios entrecruzados  36 agujeros",
   "price": 350000,
   "sku": "RIN-PRM-002",
-  "units": 0,
+  "units": 2,
   "imgFit": "cover",
   "slug": "rin-primo-vsxl-pro-negro",
   "order": 30,
