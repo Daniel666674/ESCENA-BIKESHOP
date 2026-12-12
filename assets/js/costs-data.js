@@ -532,5 +532,6 @@ window.ESCENA_COSTS = {
  "timon-stranger-ism-negro": 304000,
  "timon-stranger-ism-cromado": 320000,
  "timon-stranger-piston-4pc-negro": 312000,
- "timon-primo-rebar-negro": 304000
+ "timon-primo-rebar-negro": 304000,
+ "timon-mutanty-warrior-cromado": 272000
 };
