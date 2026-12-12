@@ -1,5 +1,18 @@
 window.ESCENA_PRODUCTS = [
  {
+  "n": "Cajas de frente Colony Tall Cromada",
+  "brand": "Colony",
+  "cat": "caja-frente",
+  "spec": "Estilo de altura de pila más alta Modelo 45/45 con grabado del logotipo de Colony. Peso: 55 gramos o 1,94 onzas.",
+  "price": 120000,
+  "sku": "CJF-CLN-002",
+  "units": 1,
+  "imgFit": "cover",
+  "slug": "cajas-de-frente-colony-tall-cromada",
+  "order": 100,
+  "img": "assets/img/products/cajas-de-frente-colony-tall-cromada-mxl212kyuhiw.jpg?v=1797118628783"
+ },
+ {
   "n": "Cajas de Frente Primo Churchill Negra",
   "brand": "Primo",
   "cat": "caja-frente",
@@ -2915,7 +2928,7 @@ window.ESCENA_PRODUCTS = [
   "units": 2,
   "imgFit": "cover",
   "slug": "cajas-de-centro-trueno-cromado",
-  "order": 140,
+  "order": 150,
   "img": "assets/img/products/cajas-de-centro-trueno-cromado-mun1e4rrrg50.jpg?v=1792523555864"
  },
  {
@@ -2928,7 +2941,7 @@ window.ESCENA_PRODUCTS = [
   "units": 4,
   "imgFit": "cover",
   "slug": "cajas-de-frente-trueno-tornasol",
-  "order": 120,
+  "order": 130,
   "img": "assets/img/products/cajas-de-frente-trueno-tornasol-mun1e6qtr989.jpg?v=1792523555864"
  },
  {
@@ -6562,7 +6575,7 @@ window.ESCENA_PRODUCTS = [
   "sku": "CJF-FAT-001",
   "units": 0,
   "slug": "cajas-de-frente-fate-negra",
-  "order": 110,
+  "order": 120,
   "img": "assets/img/products/cajas-de-frente-fate-negra-mt8xma1jbsqb.jpg?v=1792523555864"
  },
  {
@@ -7038,7 +7051,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "cajas-de-frente-gw",
-  "order": 150,
+  "order": 160,
   "img": "assets/img/products/cajas-de-frente-gw.jpg?v=1792523555864"
  },
  {
@@ -7106,7 +7119,7 @@ window.ESCENA_PRODUCTS = [
     1
    ]
   },
-  "order": 100,
+  "order": 110,
   "img": "assets/img/products/cajas-de-frente-rant-ur.jpg?v=1792523555864"
  },
  {
@@ -7214,7 +7227,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "cajas-de-frente-trueno-v2",
-  "order": 130,
+  "order": 140,
   "img": "assets/img/products/cajas-de-frente-trueno-v2.jpg?v=1792523555864"
  },
  {
@@ -7259,46 +7272,16 @@ window.ESCENA_PRODUCTS = [
   "img": "assets/img/products/cajas-de-frente-cult-match-v2.jpg?v=1792523555864"
  },
  {
-  "n": "Cajas de frente Tall seat Colony",
+  "n": "Cajas de frente Tall seat Colony Rosa",
   "brand": "Colony",
   "cat": "caja-frente",
   "spec": "Estilo de altura de pila más alta Modelo 45/45 con grabado del logotipo de Colony. Peso: 55 gramos o 1,94 onzas.",
   "price": 120000,
   "sku": "CJF-CLN-001",
   "units": 2,
-  "imgs": [
-   "assets/img/products/cajas-integradas-tall-seat-colony.jpg?v=1792523555864",
-   "assets/img/products/cajas-integradas-tall-seat-colony-2.jpg?v=1792523555864",
-   "assets/img/products/cajas-integradas-tall-seat-colony-3.jpg?v=1792523555864"
-  ],
-  "colors": [
-   {
-    "label": "Negro",
-    "units": 1
-   },
-   {
-    "label": "Rosado",
-    "units": 1
-   },
-   {
-    "label": "Cromado",
-    "units": 0
-   }
-  ],
-  "imgColorMap": {
-   "Rosado": [
-    0
-   ],
-   "Negro": [
-    1
-   ],
-   "Cromado": [
-    2
-   ]
-  },
   "slug": "cajas-integradas-tall-seat-colony",
   "order": 90,
-  "img": "assets/img/products/cajas-integradas-tall-seat-colony.jpg?v=1792523555864"
+  "img": "assets/img/products/cajas-integradas-tall-seat-colony-mxl214mnl2np.jpg?v=1797118630450"
  },
  {
   "n": "Cajas de Frente Odyssey Pro",
