@@ -12216,5 +12216,22 @@ window.ESCENA_AUDIT = [
    "rin-primo-vsxl-pro-negro"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-12T21:08:32.220Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto nuevo, 6 productos editados, 1 foto subida",
+  "created": [
+   "llantas-gorila-ponely-silverback-negra-morada-2-30"
+  ],
+  "edited": [
+   "llantas-maxxis-hookworm-2-50",
+   "llantas-maxxis-dth-2-30",
+   "llanta-cinema-nathan-williams-negro-2-50",
+   "llanta-chaoyang-freestyle-bmx-rin-16-2-125",
+   "llanta-cst-orbit-knobby-negra-rin-16-2-125",
+   "llanta-optimus-black-burn-negra-2-35"
+  ],
+  "deleted": []
  }
 ];
