@@ -11865,5 +11865,20 @@ window.ESCENA_AUDIT = [
    "llanta-federal-neptune"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-12T09:52:19.414Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto nuevo, 4 productos editados, 1 foto subida",
+  "created": [
+   "tenedor-mutanty-warrior-negro"
+  ],
+  "edited": [
+   "tenedor-fiend-process-v2-cromado",
+   "tenedor-gw-destructor-tornasol",
+   "tenedor-fiction-shank-cromado",
+   "tenedor-fiction-shank"
+  ],
+  "deleted": []
  }
 ];
