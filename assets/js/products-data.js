@@ -9740,31 +9740,33 @@ window.ESCENA_PRODUCTS = [
   "spec": "Goma · 160mm · 31.5mm · Super suave",
   "price": 50000,
   "sku": "GRP-SNM-001",
-  "units": 3,
+  "units": 1,
   "imgs": [
-   "assets/img/products/grips-s-m-mike-hoder.jpg?v=1792523555864",
-   "assets/img/products/grips-s-m-mike-hoder-2.jpg?v=1792523555864"
+   "assets/img/products/grips-s-m-mike-hoder-2.jpg?v=1792523555864",
+   "assets/img/products/grips-s-m-mike-hoder.jpg?v=1792523555864"
   ],
   "colors": [
    {
     "label": "Negro",
-    "units": 1
+    "units": 0,
+    "price": 50000
    },
    {
     "label": "Morado",
-    "units": 2
+    "units": 1,
+    "price": 50000
    }
   ],
   "imgColorMap": {
-   "Negro": [
+   "Morado": [
     0
    ],
-   "Morado": [
+   "Negro": [
     1
    ]
   },
   "order": 110,
-  "img": "assets/img/products/grips-s-m-mike-hoder.jpg?v=1792523555864"
+  "img": "assets/img/products/grips-s-m-mike-hoder-2.jpg?v=1792523555864"
  },
  {
   "slug": "silla-pivotal-fitbikeco-negra",
