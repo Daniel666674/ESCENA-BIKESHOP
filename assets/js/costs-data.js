@@ -543,5 +543,7 @@ window.ESCENA_COSTS = {
  "llantas-gorila-ponely-silverback-negra-morada-2-30": 32000,
  "kit-gt-protector-marco-timon": 64000,
  "kit-cult-rasta-marco-timon-stem": 64000,
- "palancas-extractoras-de-llanta-superb": 3600
+ "palancas-extractoras-de-llanta-superb": 3600,
+ "cajas-de-frente-primo-churchill-tornasol": 112000,
+ "cajas-de-frente-primo-churchill-negra": 104000
 };
