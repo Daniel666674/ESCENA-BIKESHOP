@@ -1,5 +1,31 @@
 window.ESCENA_PRODUCTS = [
  {
+  "n": "Cajas de Frente Primo Churchill Negra",
+  "brand": "Primo",
+  "cat": "caja-frente",
+  "spec": "Incorpora la tapa superior de 21 mm de altura preferida por Churchill y rodamientos sellados de precisión.  • Elegido dos veces como el mejor auricular con la firma de Stevie Churchill del mundo.",
+  "price": 130000,
+  "sku": "CJF-PRM-002",
+  "units": 1,
+  "imgFit": "cover",
+  "slug": "cajas-de-frente-primo-churchill-negra",
+  "order": 10,
+  "img": "assets/img/products/cajas-de-frente-primo-churchill-negra-mxl1wf9g8p8a.jpg?v=1797118411601"
+ },
+ {
+  "n": "Cajas de Frente Primo Churchill Tornasol",
+  "brand": "Primo",
+  "cat": "caja-frente",
+  "spec": "ncorpora la tapa superior de 21 mm de altura preferida por Churchill y rodamientos sellados de precisión.  • Elegido dos veces como el mejor auricular con la firma de Stevie Churchill del mundo.",
+  "price": 140000,
+  "sku": "CJF-PRM-001",
+  "units": 1,
+  "imgFit": "cover",
+  "slug": "cajas-de-frente-primo-churchill-tornasol",
+  "order": 0,
+  "img": "assets/img/products/cajas-de-frente-primo-churchill-tornasol-mxl1wh1t51nr.jpg?v=1797118413304"
+ },
+ {
   "n": "Palancas Extractoras de llanta SuperB",
   "brand": "GW",
   "cat": "herramientas",
@@ -2889,7 +2915,7 @@ window.ESCENA_PRODUCTS = [
   "units": 2,
   "imgFit": "cover",
   "slug": "cajas-de-centro-trueno-cromado",
-  "order": 130,
+  "order": 140,
   "img": "assets/img/products/cajas-de-centro-trueno-cromado-mun1e4rrrg50.jpg?v=1792523555864"
  },
  {
@@ -2902,7 +2928,7 @@ window.ESCENA_PRODUCTS = [
   "units": 4,
   "imgFit": "cover",
   "slug": "cajas-de-frente-trueno-tornasol",
-  "order": 110,
+  "order": 120,
   "img": "assets/img/products/cajas-de-frente-trueno-tornasol-mun1e6qtr989.jpg?v=1792523555864"
  },
  {
@@ -6524,7 +6550,7 @@ window.ESCENA_PRODUCTS = [
    ]
   },
   "slug": "cajas-de-frente-alienation-illuminati-oos",
-  "order": 10,
+  "order": 30,
   "img": "assets/img/products/cajas-de-frente-alienation-illuminati-oos-mt8y9jzc1in0.jpg?v=1792523555864"
  },
  {
@@ -6536,7 +6562,7 @@ window.ESCENA_PRODUCTS = [
   "sku": "CJF-FAT-001",
   "units": 0,
   "slug": "cajas-de-frente-fate-negra",
-  "order": 100,
+  "order": 110,
   "img": "assets/img/products/cajas-de-frente-fate-negra-mt8xma1jbsqb.jpg?v=1792523555864"
  },
  {
@@ -6548,7 +6574,7 @@ window.ESCENA_PRODUCTS = [
   "sku": "CJF-TOT-001",
   "units": 1,
   "slug": "cajas-de-frente-totalbmx-negra",
-  "order": 70,
+  "order": 80,
   "img": "assets/img/products/cajas-de-frente-totalbmx-negra-mt8xji9htrq1.jpg?v=1792523555864"
  },
  {
@@ -7012,7 +7038,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "cajas-de-frente-gw",
-  "order": 140,
+  "order": 150,
   "img": "assets/img/products/cajas-de-frente-gw.jpg?v=1792523555864"
  },
  {
@@ -7046,7 +7072,7 @@ window.ESCENA_PRODUCTS = [
     1
    ]
   },
-  "order": 0,
+  "order": 20,
   "img": "assets/img/products/cajas-de-frente-fiend-stack.jpg?v=1792523555864"
  },
  {
@@ -7080,7 +7106,7 @@ window.ESCENA_PRODUCTS = [
     1
    ]
   },
-  "order": 90,
+  "order": 100,
   "img": "assets/img/products/cajas-de-frente-rant-ur.jpg?v=1792523555864"
  },
  {
@@ -7169,7 +7195,7 @@ window.ESCENA_PRODUCTS = [
     1
    ]
   },
-  "order": 40,
+  "order": 60,
   "img": "assets/img/products/cajas-de-frente-bsd-highriser.jpg?v=1792523555864"
  },
  {
@@ -7188,7 +7214,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "cajas-de-frente-trueno-v2",
-  "order": 120,
+  "order": 130,
   "img": "assets/img/products/cajas-de-frente-trueno-v2.jpg?v=1792523555864"
  },
  {
@@ -7206,7 +7232,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "cajas-de-frente-demolition-v2",
-  "order": 50,
+  "order": 70,
   "img": "assets/img/products/cajas-de-frente-demolition-v2.jpg?v=1792523555864"
  },
  {
@@ -7229,7 +7255,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "cajas-de-frente-cult-match-v2",
-  "order": 20,
+  "order": 40,
   "img": "assets/img/products/cajas-de-frente-cult-match-v2.jpg?v=1792523555864"
  },
  {
@@ -7271,7 +7297,7 @@ window.ESCENA_PRODUCTS = [
    ]
   },
   "slug": "cajas-integradas-tall-seat-colony",
-  "order": 80,
+  "order": 90,
   "img": "assets/img/products/cajas-integradas-tall-seat-colony.jpg?v=1792523555864"
  },
  {
@@ -7321,7 +7347,7 @@ window.ESCENA_PRODUCTS = [
    ]
   },
   "slug": "cajas-integrado-odyssey",
-  "order": 30,
+  "order": 50,
   "img": "assets/img/products/cajas-integrado-odyssey.jpg?v=1792523555864"
  },
  {
