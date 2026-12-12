@@ -536,5 +536,6 @@ window.ESCENA_COSTS = {
  "timon-mutanty-warrior-cromado": 272000,
  "timon-mutanty-warrior-negro": 260000,
  "bicicleta-push-bike": 296000,
- "bicicleta-gw-push-bike-azul": 192000
+ "bicicleta-gw-push-bike-azul": 192000,
+ "bicicleta-push-bike-roja": 192000
 };
