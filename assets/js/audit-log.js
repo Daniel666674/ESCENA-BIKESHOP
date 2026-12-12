@@ -12383,5 +12383,15 @@ window.ESCENA_AUDIT = [
    "cajas-de-frente-rant-ur"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-12T23:45:28.795Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto editado",
+  "created": [],
+  "edited": [
+   "cajas-integradas-tall-seat-colony"
+  ],
+  "deleted": []
  }
 ];
