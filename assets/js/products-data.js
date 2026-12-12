@@ -7282,7 +7282,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Estilo de altura de pila más alta Modelo 45/45 con grabado del logotipo de Colony. Peso: 55 gramos o 1,94 onzas.",
   "price": 120000,
   "sku": "CJF-CLN-001",
-  "units": 2,
+  "units": 1,
   "slug": "cajas-integradas-tall-seat-colony",
   "order": 90,
   "img": "assets/img/products/cajas-integradas-tall-seat-colony-mxl214mnl2np.jpg?v=1797118630450"
