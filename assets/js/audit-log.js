@@ -12180,5 +12180,31 @@ window.ESCENA_AUDIT = [
    "bicicleta-push-bike-roja"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-12T19:31:20.084Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "2 productos nuevos, 14 productos editados, 2 fotos subidas",
+  "created": [
+   "rin-primo-vsxl-pro-negro",
+   "primo-vsxl-pineado-negro"
+  ],
+  "edited": [
+   "rin-stl-j40c-morado",
+   "rin-stl-j40c-rojo",
+   "rin-stl-j40c-dorado",
+   "rin-stl-j40c-azul",
+   "rin-stolen-rampage-cromado",
+   "rin-stolen-rampage-negro",
+   "rin-demolition-zero-plus-negro",
+   "rin-federal-aero-xl",
+   "rin-cult-match-v2-cromado",
+   "rin-stolen-rampage-azul",
+   "rin-federal-stance-xl-negro",
+   "par-de-rin-tall-order-air-negro",
+   "rin-fitbikeco-arc-negro",
+   "rin-stolen-chamber-negro"
+  ],
+  "deleted": []
  }
 ];
