@@ -12393,5 +12393,15 @@ window.ESCENA_AUDIT = [
    "cajas-integradas-tall-seat-colony"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-12T23:50:31.046Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto nuevo, 1 foto subida",
+  "created": [
+   "cajas-de-centro-optimus"
+  ],
+  "edited": [],
+  "deleted": []
  }
 ];
