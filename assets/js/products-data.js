@@ -1,5 +1,17 @@
 window.ESCENA_PRODUCTS = [
  {
+  "n": "Bicicleta GW Push Bike Azul",
+  "brand": "GW",
+  "cat": "bicicletas",
+  "spec": "Tamaño del cuadro: 12 \" - Marco de magnesio ofrece ciclismo liviano - Llanta de 12 pulgadas facilita el dominio del balance - ajusta el asiento para adaptarse a niños de 2 a 5 años - Peso de 3,7 kg permite transporte y manipulación sencilla",
+  "price": 240000,
+  "sku": "BIC-GWB-002",
+  "units": 1,
+  "imgFit": "cover",
+  "slug": "bicicleta-gw-push-bike-azul",
+  "img": "assets/img/products/bicicleta-gw-push-bike-azul-mxksgq67t20b.jpg?v=1797102564283"
+ },
+ {
   "n": "Bicicleta Push Bike",
   "brand": "GW",
   "cat": "bicicletas",
