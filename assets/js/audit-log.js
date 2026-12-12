@@ -12233,5 +12233,35 @@ window.ESCENA_AUDIT = [
    "llanta-optimus-black-burn-negra-2-35"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-12T23:04:03.767Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto nuevo, 19 productos editados, 1 foto subida",
+  "created": [
+   "kit-gt-protector-marco-timon"
+  ],
+  "edited": [
+   "kit-de-trinquetes-y-resortes-v2",
+   "kit-de-trinquetes-optimus-v1",
+   "conix-federal-h24-cromada",
+   "conix-mutanty-negro-m25",
+   "conix-mutanty-negro-m24",
+   "conix-odyssey-negro",
+   "pegante-solucion-thumps-up",
+   "kit-de-despinche-portatil",
+   "kit-de-despinche-thumbs-up-48-unidades",
+   "kit-de-parches-thumps-up-x-24-unidades",
+   "kit-de-radios-azul-x-36-rin-20",
+   "kit-de-radios-para-bicicleta-rojo-x-36",
+   "kit-de-radios-negro-x-36",
+   "kit-de-radios-negro-x-36-2",
+   "kit-x-36-de-radios-tornasol-rin-20",
+   "neumatico-optimus-20-x-2-50",
+   "neumatico-kenda-20-x-2-40",
+   "neumatico-cult-rubber-20-x-2-40",
+   "neumatico-odyssey-lite-jacket-20-x-2-40"
+  ],
+  "deleted": []
  }
 ];
