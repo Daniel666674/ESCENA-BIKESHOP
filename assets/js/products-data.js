@@ -1,15 +1,28 @@
 window.ESCENA_PRODUCTS = [
  {
+  "n": "Cajas de frente Colony Tall Negra",
+  "brand": "Colony",
+  "cat": "caja-frente",
+  "spec": "Estilo de altura de pila más alta Modelo 45/45 con grabado del logotipo de Colony. Peso: 55 gramos o 1,94 onzas.",
+  "price": 120000,
+  "sku": "CJF-CLN-003",
+  "units": 1,
+  "imgFit": "cover",
+  "slug": "cajas-de-frente-colony-tall-negra",
+  "order": 100,
+  "img": "assets/img/products/cajas-de-frente-colony-tall-negra-mxl24q9u9c8s.jpg?v=1797118808879"
+ },
+ {
   "n": "Cajas de frente Colony Tall Cromada",
   "brand": "Colony",
   "cat": "caja-frente",
   "spec": "Estilo de altura de pila más alta Modelo 45/45 con grabado del logotipo de Colony. Peso: 55 gramos o 1,94 onzas.",
   "price": 120000,
   "sku": "CJF-CLN-002",
-  "units": 1,
+  "units": 0,
   "imgFit": "cover",
   "slug": "cajas-de-frente-colony-tall-cromada",
-  "order": 100,
+  "order": 110,
   "img": "assets/img/products/cajas-de-frente-colony-tall-cromada-mxl212kyuhiw.jpg?v=1797118628783"
  },
  {
@@ -2928,7 +2941,7 @@ window.ESCENA_PRODUCTS = [
   "units": 2,
   "imgFit": "cover",
   "slug": "cajas-de-centro-trueno-cromado",
-  "order": 150,
+  "order": 160,
   "img": "assets/img/products/cajas-de-centro-trueno-cromado-mun1e4rrrg50.jpg?v=1792523555864"
  },
  {
@@ -2941,7 +2954,7 @@ window.ESCENA_PRODUCTS = [
   "units": 4,
   "imgFit": "cover",
   "slug": "cajas-de-frente-trueno-tornasol",
-  "order": 130,
+  "order": 140,
   "img": "assets/img/products/cajas-de-frente-trueno-tornasol-mun1e6qtr989.jpg?v=1792523555864"
  },
  {
@@ -6575,7 +6588,7 @@ window.ESCENA_PRODUCTS = [
   "sku": "CJF-FAT-001",
   "units": 0,
   "slug": "cajas-de-frente-fate-negra",
-  "order": 120,
+  "order": 130,
   "img": "assets/img/products/cajas-de-frente-fate-negra-mt8xma1jbsqb.jpg?v=1792523555864"
  },
  {
@@ -7051,7 +7064,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "cajas-de-frente-gw",
-  "order": 160,
+  "order": 170,
   "img": "assets/img/products/cajas-de-frente-gw.jpg?v=1792523555864"
  },
  {
@@ -7119,7 +7132,7 @@ window.ESCENA_PRODUCTS = [
     1
    ]
   },
-  "order": 110,
+  "order": 120,
   "img": "assets/img/products/cajas-de-frente-rant-ur.jpg?v=1792523555864"
  },
  {
@@ -7227,7 +7240,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "cajas-de-frente-trueno-v2",
-  "order": 140,
+  "order": 150,
   "img": "assets/img/products/cajas-de-frente-trueno-v2.jpg?v=1792523555864"
  },
  {
