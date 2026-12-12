@@ -11791,5 +11791,28 @@ window.ESCENA_AUDIT = [
    "federal-horquilla-cromada"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-12T09:42:39.943Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto nuevo, 12 productos editados, 1 foto subida",
+  "created": [
+   "llanta-trueno-tractor-negro-2-40"
+  ],
+  "edited": [
+   "llantas-maxxis-hookworm-2-50",
+   "llantas-maxxis-dth-2-30",
+   "llanta-cinema-nathan-williams-negro-2-50",
+   "llanta-chaoyang-freestyle-bmx-rin-16-2-125",
+   "llanta-cst-orbit-knobby-negra-rin-16-2-125",
+   "llanta-optimus-black-burn-negra-2-35",
+   "llanta-chaoyang-cutting-edge-negra-2-25",
+   "llantas-trueno-block-negra-2-40",
+   "llantas-primo-churchill-negra-2-45",
+   "llanta-primo-v-monster-negra-2-40",
+   "coraza_primo_555_2.45",
+   "llantas-primo-555-negra-2-45"
+  ],
+  "deleted": []
  }
 ];
