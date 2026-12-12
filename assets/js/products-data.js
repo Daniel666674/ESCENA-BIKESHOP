@@ -1,5 +1,24 @@
 window.ESCENA_PRODUCTS = [
  {
+  "n": "Cajas de Centro Optimus",
+  "brand": "Optimus",
+  "cat": "caja-centro",
+  "spec": "Centro Mid - Rodamiento sellado - 19mm",
+  "price": 60000,
+  "sku": "CJC-OPT-001",
+  "units": 2,
+  "imgFit": "cover",
+  "sizes": [
+   {
+    "label": "19mm",
+    "units": 2,
+    "price": 60000
+   }
+  ],
+  "slug": "cajas-de-centro-optimus",
+  "img": "assets/img/products/cajas-de-centro-optimus-mxl2i3cj3mqr.jpg?v=1797119422209"
+ },
+ {
   "n": "Cajas de Frente Rant UR Cromada",
   "brand": "Rant",
   "cat": "caja-frente",
