@@ -12168,5 +12168,17 @@ window.ESCENA_AUDIT = [
    "bicicleta-push-bike"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-12T19:19:03.488Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "3 productos editados",
+  "created": [],
+  "edited": [
+   "bicicleta-push-bike",
+   "bicicleta-gw-push-bike-azul",
+   "bicicleta-push-bike-roja"
+  ],
+  "deleted": []
  }
 ];
