@@ -1,5 +1,31 @@
 window.ESCENA_PRODUCTS = [
  {
+  "n": "Rin Primo VSXL Pro + Negro",
+  "brand": "Primo",
+  "cat": "rines",
+  "spec": "Rin Soldado - Versión asequible con costuras reforzadas de la resistente llanta Primo VSXL+.   Doble pared  38 mm de ancho  Patrón de radios entrecruzados  36 agujeros",
+  "price": 350000,
+  "sku": "RIN-PRM-002",
+  "units": 0,
+  "imgFit": "cover",
+  "slug": "rin-primo-vsxl-pro-negro",
+  "order": 30,
+  "img": "assets/img/products/rin-primo-vsxl-pro-negro-mxkt8nkblvhi.jpg?v=1797103865853"
+ },
+ {
+  "n": "Primo VSXL Pineado Negro",
+  "brand": "Primo",
+  "cat": "rines",
+  "spec": "Aluminio extruido 6061-T6 / Acabado anodizado Construcción de doble pared / 4 cámaras / vigas en I 36 agujeros con diseño de cordones cruzados Costura: Soldada Ancho:  39 mm Altura:  21,5 mm ERD:  387 mm (diámetro efectivo de la llanta)",
+  "price": 240000,
+  "sku": "RIN-PRM-001",
+  "units": 0,
+  "imgFit": "cover",
+  "slug": "primo-vsxl-pineado-negro",
+  "order": 80,
+  "img": "assets/img/products/primo-vsxl-pineado-negro-mxkt8ph9nbpb.jpg?v=1797103868310"
+ },
+ {
   "n": "Bicicleta GW Push Bike Roja RN 12",
   "brand": "GW",
   "cat": "bicicletas",
@@ -1495,7 +1521,7 @@ window.ESCENA_PRODUCTS = [
   "units": 2,
   "imgFit": "cover",
   "slug": "par-de-rin-tall-order-air-negro",
-  "order": 50,
+  "order": 60,
   "img": "assets/img/products/par-de-rin-tall-order-air-negro-mwgywx1ita5s.jpg?v=1794694748805"
  },
  {
@@ -1508,7 +1534,7 @@ window.ESCENA_PRODUCTS = [
   "units": 0,
   "imgFit": "cover",
   "slug": "rin-federal-stance-xl-negro",
-  "order": 60,
+  "order": 70,
   "img": "assets/img/products/rin-federal-stance-xl-negro-mwgyos03qdlz.jpg?v=1794694369316"
  },
  {
@@ -1521,7 +1547,7 @@ window.ESCENA_PRODUCTS = [
   "units": 1,
   "imgFit": "cover",
   "slug": "rin-fitbikeco-arc-negro",
-  "order": 40,
+  "order": 50,
   "img": "assets/img/products/rin-fitbikeco-arc-negro-mwgy7iskz7mf.jpg?v=1794693563693"
  },
  {
@@ -2831,7 +2857,7 @@ window.ESCENA_PRODUCTS = [
   "units": 2,
   "imgFit": "cover",
   "slug": "rin-stl-j40c-azul",
-  "order": 130,
+  "order": 150,
   "img": "assets/img/products/rin-stl-j40c-azul-muhkb9xz89jx.jpg?v=1792523555864"
  },
  {
@@ -2845,7 +2871,7 @@ window.ESCENA_PRODUCTS = [
   "imgFit": "cover",
   "imgPos": "50% 100%",
   "slug": "rin-stl-j40c-morado",
-  "order": 160,
+  "order": 180,
   "img": "assets/img/products/rin-stl-j40c-morado-muhk1nip3yen.jpg?v=1792523555864"
  },
  {
@@ -2858,7 +2884,7 @@ window.ESCENA_PRODUCTS = [
   "units": 1,
   "imgFit": "cover",
   "slug": "rin-stl-j40c-rojo",
-  "order": 150,
+  "order": 170,
   "img": "assets/img/products/rin-stl-j40c-rojo-muhjhjwkfpds.jpg?v=1792523555864"
  },
  {
@@ -2871,7 +2897,7 @@ window.ESCENA_PRODUCTS = [
   "units": 3,
   "imgFit": "cover",
   "slug": "rin-stl-j40c-dorado",
-  "order": 140,
+  "order": 160,
   "img": "assets/img/products/rin-stl-j40c-dorado-muhjhlfzjwj8.jpg?v=1792523555864"
  },
  {
@@ -2888,7 +2914,7 @@ window.ESCENA_PRODUCTS = [
    "assets/img/products/rin-stolen-chamber-negro-muhir608079g.jpg?v=1792523555864"
   ],
   "slug": "rin-stolen-chamber-negro",
-  "order": 30,
+  "order": 40,
   "img": "assets/img/products/rin-stolen-chamber-negro-muhir4iju4cu.jpg?v=1792523555864"
  },
  {
@@ -2901,7 +2927,7 @@ window.ESCENA_PRODUCTS = [
   "units": 0,
   "imgFit": "cover",
   "slug": "rin-stolen-rampage-azul",
-  "order": 70,
+  "order": 90,
   "img": "assets/img/products/rin-stolen-rampage-azul-muhir7awerjf.jpg?v=1792523555864"
  },
  {
@@ -2914,7 +2940,7 @@ window.ESCENA_PRODUCTS = [
   "units": 0,
   "imgFit": "cover",
   "slug": "rin-stolen-rampage-negro",
-  "order": 110,
+  "order": 130,
   "img": "assets/img/products/rin-stolen-rampage-negro-muhir927tm8w.jpg?v=1792523555864"
  },
  {
@@ -3185,7 +3211,7 @@ window.ESCENA_PRODUCTS = [
   "units": 0,
   "imgFit": "cover",
   "slug": "rin-stolen-rampage-cromado",
-  "order": 120,
+  "order": 140,
   "img": "assets/img/products/rin-stolen-rampage-cromado-mug6g5idvp19.jpg?v=1792523555864"
  },
  {
@@ -3202,7 +3228,7 @@ window.ESCENA_PRODUCTS = [
    "assets/img/products/rin-cult-match-v2-cromado-mug52jwlt643.jpg?v=1792523555864"
   ],
   "slug": "rin-cult-match-v2-cromado",
-  "order": 80,
+  "order": 100,
   "img": "assets/img/products/rin-cult-match-v2-cromado-mug52ijxtexd.jpg?v=1792523555864"
  },
  {
@@ -3259,7 +3285,7 @@ window.ESCENA_PRODUCTS = [
   "units": 0,
   "imgFit": "cover",
   "slug": "rin-demolition-zero-plus-negro",
-  "order": 100,
+  "order": 120,
   "img": "assets/img/products/rin-demolition-zero-plus-negro-mueqzqlobybg.jpg?v=1792523555864"
  },
  {
@@ -3276,7 +3302,7 @@ window.ESCENA_PRODUCTS = [
    "assets/img/products/rin-federal-aero-xl-mueq7e7c3juz.jpg?v=1792523555864"
   ],
   "slug": "rin-federal-aero-xl",
-  "order": 90,
+  "order": 110,
   "img": "assets/img/products/rin-federal-aero-xl-mueq7co3vnu9.jpg?v=1792523555864"
  },
  {
