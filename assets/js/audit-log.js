@@ -12330,5 +12330,23 @@ window.ESCENA_AUDIT = [
    "cajas-de-frente-fiend-stack"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-12T23:37:27.299Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto nuevo, 7 productos editados, 2 fotos subidas",
+  "created": [
+   "cajas-de-frente-colony-tall-cromada"
+  ],
+  "edited": [
+   "cajas-integradas-tall-seat-colony",
+   "cajas-de-frente-gw",
+   "cajas-de-centro-trueno-cromado",
+   "cajas-de-frente-trueno-v2",
+   "cajas-de-frente-trueno-tornasol",
+   "cajas-de-frente-fate-negra",
+   "cajas-de-frente-rant-ur"
+  ],
+  "deleted": []
  }
 ];
