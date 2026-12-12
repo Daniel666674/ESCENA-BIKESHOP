@@ -11780,5 +11780,16 @@ window.ESCENA_AUDIT = [
    "canilleras-r2-classic"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-12T09:32:19.222Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "2 productos editados",
+  "created": [],
+  "edited": [
+   "marco-wethepeople-message-verde",
+   "federal-horquilla-cromada"
+  ],
+  "deleted": []
  }
 ];
