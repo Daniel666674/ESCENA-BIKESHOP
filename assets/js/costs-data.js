@@ -529,5 +529,6 @@ window.ESCENA_COSTS = {
  "llanta-federal-neptune-cafe-2-40": 128000,
  "tenedor-mutanty-warrior-negro": 440000,
  "par-tacos-trueno-rookie-negro": 64000,
- "timon-stranger-ism-negro": 304000
+ "timon-stranger-ism-negro": 304000,
+ "timon-stranger-ism-cromado": 320000
 };
