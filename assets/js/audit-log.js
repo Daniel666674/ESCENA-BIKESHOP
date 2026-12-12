@@ -12304,5 +12304,31 @@ window.ESCENA_AUDIT = [
   ],
   "edited": [],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-12T23:33:43.017Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "2 productos nuevos, 14 productos editados, 2 fotos subidas",
+  "created": [
+   "cajas-de-frente-primo-churchill-negra",
+   "cajas-de-frente-primo-churchill-tornasol"
+  ],
+  "edited": [
+   "cajas-de-frente-totalbmx-negra",
+   "cajas-integradas-tall-seat-colony",
+   "cajas-de-frente-rant-ur",
+   "cajas-de-frente-fate-negra",
+   "cajas-de-frente-trueno-tornasol",
+   "cajas-de-frente-trueno-v2",
+   "cajas-de-centro-trueno-cromado",
+   "cajas-de-frente-gw",
+   "cajas-de-frente-demolition-v2",
+   "cajas-de-frente-bsd-highriser",
+   "cajas-integrado-odyssey",
+   "cajas-de-frente-cult-match-v2",
+   "cajas-de-frente-alienation-illuminati-oos",
+   "cajas-de-frente-fiend-stack"
+  ],
+  "deleted": []
  }
 ];
