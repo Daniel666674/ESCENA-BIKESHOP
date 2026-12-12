@@ -12099,5 +12099,15 @@ window.ESCENA_AUDIT = [
    "timon-primo-rebar-negro"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-12T11:55:41.307Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto editado",
+  "created": [],
+  "edited": [
+   "timon-mutanty-warrior-cromado"
+  ],
+  "deleted": []
  }
 ];
