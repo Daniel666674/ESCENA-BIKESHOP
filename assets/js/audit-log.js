@@ -12403,5 +12403,20 @@ window.ESCENA_AUDIT = [
   ],
   "edited": [],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-12T23:55:57.054Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto nuevo, 4 productos editados, 1 foto subida",
+  "created": [
+   "pedales-stolen-thermalite-azul"
+  ],
+  "edited": [
+   "pedales-stolen-thermalite-aqua",
+   "pedales-stolen-thermalite-amarillo",
+   "pedales-stolen-thermalite-verde",
+   "pedales-stolen-thermalite-rosa"
+  ],
+  "deleted": []
  }
 ];
