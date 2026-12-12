@@ -541,5 +541,6 @@ window.ESCENA_COSTS = {
  "primo-vsxl-pineado-negro": 192000,
  "rin-primo-vsxl-pro-negro": 280000,
  "llantas-gorila-ponely-silverback-negra-morada-2-30": 32000,
- "kit-gt-protector-marco-timon": 64000
+ "kit-gt-protector-marco-timon": 64000,
+ "kit-cult-rasta-marco-timon-stem": 64000
 };
