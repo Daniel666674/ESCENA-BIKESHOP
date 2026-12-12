@@ -318,7 +318,7 @@ window.ESCENA_COSTS = {
  "fiend-bielas-negro": 696000,
  "cult-bielas-negro": 632000,
  "cult-sillin-cuadros": 152000,
- "federal-horquilla-cromada": 520000,
+ "federal-horquilla-cromada": 528000,
  "stolen-buje-trasero-cassette-negro": 480000,
  "buje-cassette-negro-cromado": 600000,
  "odyssey-buje-cassette-negro": 520000,
