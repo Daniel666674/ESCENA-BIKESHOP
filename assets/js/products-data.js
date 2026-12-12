@@ -1,5 +1,26 @@
 window.ESCENA_PRODUCTS = [
  {
+  "n": "Tenedor Mutanty Warrior Negro",
+  "brand": "Mutanty",
+  "cat": "horquillas",
+  "spec": "Material Full Cr-mo Uñas tratadas al calor Offset 15mm – Rin 20″ Peso: 1054 Gramos Garantía de 1 Año",
+  "price": 550000,
+  "sku": "TEN-MUT-001",
+  "units": 2,
+  "tag": "Nuevo 🔥",
+  "imgFit": "cover",
+  "sizes": [
+   {
+    "label": "15mm",
+    "units": 2,
+    "price": 550000
+   }
+  ],
+  "slug": "tenedor-mutanty-warrior-negro",
+  "order": 70,
+  "img": "assets/img/products/tenedor-mutanty-warrior-negro-mxk8k6f2euek.jpg?v=1797069131066"
+ },
+ {
   "n": "Llanta Federal Neptune Cafe 2.35\"",
   "brand": "Federal",
   "cat": "llantas",
@@ -3418,7 +3439,7 @@ window.ESCENA_PRODUCTS = [
    "assets/img/products/tenedor-fiction-shank-cromado-mudzsobyzhqs.jpg?v=1792523555864"
   ],
   "imgPos": "50% 50%",
-  "order": 80,
+  "order": 90,
   "img": "assets/img/products/tenedor-fiction-shank-cromado-mudzi4jibigs.jpg?v=1792523555864"
  },
  {
@@ -3442,7 +3463,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "tenedor-fiend-process-v2-cromado",
-  "order": 100,
+  "order": 110,
   "img": "assets/img/products/tenedor-fiend-process-v2-cromado-mudfalrjqx33.jpg?v=1792523555864"
  },
  {
@@ -7547,7 +7568,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "tenedor-fiction-shank",
-  "order": 70,
+  "order": 80,
   "sizes": [
    {
     "label": "26mm",
@@ -9087,7 +9108,7 @@ window.ESCENA_PRODUCTS = [
     2
    ]
   },
-  "order": 90,
+  "order": 100,
   "sizes": [
    {
     "label": "Única",
