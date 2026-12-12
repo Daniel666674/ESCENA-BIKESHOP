@@ -12057,5 +12057,15 @@ window.ESCENA_AUDIT = [
    "timon-snafu-noa-cromado"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-12T11:37:48.832Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto nuevo, 1 foto subida",
+  "created": [
+   "timon-mutanty-warrior-cromado"
+  ],
+  "edited": [],
+  "deleted": []
  }
 ];
