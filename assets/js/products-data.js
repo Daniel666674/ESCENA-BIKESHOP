@@ -1,5 +1,31 @@
 window.ESCENA_PRODUCTS = [
  {
+  "n": "Timon Stranger Piston 4PC Negro",
+  "brand": "Stranger",
+  "cat": "manubrios",
+  "spec": "Material Full Cr-mo Tratado al calor Medidas: 9.25″ – 9.75″ Ancho 28.5″ Inclinación hacia atrás 11.° Inclinación hacia arriba 4° Peso: 1031 Gramos",
+  "price": 390000,
+  "sku": "TMN-STR-003",
+  "units": 1,
+  "tag": "Nuevo 🔥",
+  "imgFit": "cover",
+  "sizes": [
+   {
+    "label": "9.25\"",
+    "units": 0,
+    "price": 390000
+   },
+   {
+    "label": "9.75\"",
+    "units": 1,
+    "price": 390000
+   }
+  ],
+  "slug": "timon-stranger-piston-4pc-negro",
+  "order": 110,
+  "img": "assets/img/products/timon-stranger-piston-4pc-negro-mxk9x5dgnnyx.jpg?v=1797071415881"
+ },
+ {
   "n": "Timon Stranger ISM Cromado",
   "brand": "Stranger",
   "cat": "manubrios",
@@ -1566,7 +1592,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "timon-federal-bruno-v3-negro",
-  "order": 140,
+  "order": 150,
   "img": "assets/img/products/timon-federal-bruno-v3-negro-mwdxxfc7afnd.jpg?v=1794511694149"
  },
  {
@@ -1586,7 +1612,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "timon-tall-order-180-negro",
-  "order": 170,
+  "order": 180,
   "img": "assets/img/products/timon-tall-order-180-negro-mwdxcanva3h0.jpg?v=1794510710721"
  },
  {
@@ -1669,7 +1695,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "timon-s-m-hoder-negro",
-  "order": 220,
+  "order": 230,
   "img": "assets/img/products/timon-s-m-hoder-negro-mw44l0dssxy6.jpg?v=1793918210531"
  },
  {
@@ -1689,7 +1715,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "timon-s-m-hoder-dorado",
-  "order": 210,
+  "order": 220,
   "img": "assets/img/products/timon-s-m-hoder-dorado-mw44l23n8ens.jpg?v=1793918212370"
  },
  {
@@ -1709,7 +1735,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "timon-s-m-perfect-10-industrial",
-  "order": 200,
+  "order": 210,
   "img": "assets/img/products/timon-s-m-perfect-10-industrial-mw42yq2ium8r.jpg?v=1793915491002"
  },
  {
@@ -1729,7 +1755,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "timon-s-m-perfect-10-negro",
-  "order": 190,
+  "order": 200,
   "img": "assets/img/products/timon-s-m-perfect-10-negro-mw42yrp6tlec.jpg?v=1793915492918"
  },
  {
@@ -1779,7 +1805,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "timon-stolen-roll-cromado",
-  "order": 180,
+  "order": 190,
   "img": "assets/img/products/timon-stolen-roll-cromado-mw3snobj6yys.jpg?v=1793898180949"
  },
  {
@@ -1809,7 +1835,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "timon-stolen-roll-negro",
-  "order": 160,
+  "order": 170,
   "img": "assets/img/products/timon-stolen-roll-negro-mw3sf0htna0q.jpg?v=1793897775719"
  },
  {
@@ -3397,7 +3423,7 @@ window.ESCENA_PRODUCTS = [
   "img": "assets/img/products/manzana-delantera-federal-motion-negra-mue2057b8rc5.jpg?v=1792523555864"
  },
  {
-  "n": "Timon Fiend Reynolds - Cromado",
+  "n": "Timon Fiend Reynolds Cromado",
   "brand": "Fiend",
   "cat": "manubrios",
   "spec": "Material 100% Cromolio - Inclinación hacia arriba: 1 grado Inclinación hacia atrás: 12 grados Altura: 8,75”,  9,25” - Peso: 770 gramos - Ancho: 27,25”",
@@ -3416,11 +3442,11 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "timon-fiend-reynolds-cromado",
-  "order": 110,
+  "order": 120,
   "img": "assets/img/products/timon-fiend-reynolds-cromado-mue1lq40spd3.jpg?v=1792523555864"
  },
  {
-  "n": "Timon Cult Havens Gate 4PC - Cromado",
+  "n": "Timon Cult Havens Gate 4PC Cromado",
   "brand": "Cult",
   "cat": "manubrios",
   "spec": "Fabricado en cromoly 100% tratado térmicamente y conificado , 28\" de ancho, 11,5° de inclinación hacia atrás, 3° de inclinación hacia arriba",
@@ -3443,7 +3469,7 @@ window.ESCENA_PRODUCTS = [
   "img": "assets/img/products/timon-cult-havens-gate-4pc-cromado-mue14yksfrx6.jpg?v=1792524152401"
  },
  {
-  "n": "Timon Cult Crew - Cromado",
+  "n": "Timon Cult Crew Cromado",
   "brand": "Cult",
   "cat": "manubrios",
   "spec": "Material con cromolio 100% tratado térmicamente y conificado - Medida:  30\" de ancho - Retroceso de 12°  - barrido ascendente de 2° - Elevación 9,35\" - Peso: 850gr",
@@ -3466,7 +3492,7 @@ window.ESCENA_PRODUCTS = [
   "img": "assets/img/products/timon-cult-crew-cromado-mue0vqucdf0h.jpg?v=1792523555864"
  },
  {
-  "n": "Timon Merritt Slaughter 4pc - Negro",
+  "n": "Timon Merritt Slaughter 4pc Negro",
   "brand": "Merritt",
   "cat": "manubrios",
   "spec": "Material  cromolio 4130 de sección variable y tratados térmicamente después de la soldadura - Con una inclinación hacia arriba de 2° y hacia atrás de 12°, tienen 74 cm de ancho y están disponibles en alturas de 23 cm y 23,5 cm. Peso: 962 g .",
@@ -3487,7 +3513,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "timon-merritt-slaughter-4pc-negro",
-  "order": 120,
+  "order": 130,
   "img": "assets/img/products/timon-merritt-slaughter-4pc-negro-mue04z0fal11.jpg?v=1792523555864"
  },
  {
@@ -7713,7 +7739,7 @@ window.ESCENA_PRODUCTS = [
   "img": "assets/img/products/bicicleta-profir-culver-bmx-gris-oscuro-2.jpg?v=1792523555864"
  },
  {
-  "n": "Timon Federal Assaut",
+  "n": "Timon Federal Assaut Cromado",
   "brand": "Federal",
   "cat": "manubrios",
   "spec": "Material: Cromo 4130, tratado térmicamente Ancho: 29,5\" Barrido ascendente: 3º Inclinación hacia atrás: 11,5º",
@@ -7759,11 +7785,11 @@ window.ESCENA_PRODUCTS = [
    ]
   },
   "slug": "timon-federal-assaut",
-  "order": 130,
+  "order": 140,
   "img": "assets/img/products/timon-federal-assaut.jpg?v=1792523555864"
  },
  {
-  "n": "Timon Colony Rick 4 Piezas",
+  "n": "Timon Colony Rick 4 Piezas Negro",
   "brand": "Colony",
   "cat": "manubrios",
   "spec": "Barras de diseño exclusivo de 4 piezas de Ricky Catanzariti. Altura: 9,3”. Ancho: 28,0” (altura de 9,3”) Retroceso: 10,5 grados. Ángulo de elevación: 2,0 grados. Construcción de acero 4130 CrMo con tratamiento térmico posterior completo y múltiples espesores variables. Tubos más robustos.  Peso: 1056 gramos",
@@ -7782,11 +7808,11 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "timon-colony-rick-4-piezas",
-  "order": 150,
+  "order": 160,
   "img": "assets/img/products/timon-colony-rick-4-piezas.jpg?v=1792523555864"
  },
  {
-  "n": "Timon Fiend Reynolds",
+  "n": "Timon Fiend Reynolds Negro",
   "brand": "Fiend",
   "cat": "manubrios",
   "spec": "Inclinación hacia arriba: 1 grado Inclinación hacia atrás: 12 grados Altura: 8,75”, 9”, 9,25” Peso: 770 gramos Ancho: 27,25”",
@@ -7946,7 +7972,7 @@ window.ESCENA_PRODUCTS = [
     1
    ]
   },
-  "order": 260,
+  "order": 270,
   "img": "assets/img/products/timon-gw-gorila-4pc-negro.jpg?v=1792523555864"
  },
  {
@@ -7994,7 +8020,7 @@ window.ESCENA_PRODUCTS = [
     2
    ]
   },
-  "order": 230,
+  "order": 240,
   "img": "assets/img/products/timon-gw-destructor-tornasol.jpg?v=1792523555864"
  },
  {
@@ -11175,7 +11201,7 @@ window.ESCENA_PRODUCTS = [
  },
  {
   "slug": "timon-cult-heavens-gate-4p-cromado",
-  "n": "Timón Cult Heavens Gate 4 Piezas",
+  "n": "Timón Cult Heavens Gate 4 Piezas Negro",
   "brand": "Cult",
   "cat": "manubrios",
   "spec": "Fabricado en cromoly 100% tratado térmicamente y conificado , 28\" de ancho, 11,5° de inclinación hacia atrás, 3° de inclinación hacia arriba",
@@ -11245,7 +11271,7 @@ window.ESCENA_PRODUCTS = [
  },
  {
   "slug": "manubrio-cromoly-negro-02",
-  "n": "Timón Cult Crew",
+  "n": "Timón Cult Crew Negro",
   "brand": "Cult",
   "cat": "manubrios",
   "spec": "Material con cromolio 100% tratado térmicamente y conificado - Medida:  30\" de ancho - Retroceso de 12°  - barrido ascendente de 2° - Elevación 9,35\" - Peso: 850gr",
@@ -11275,7 +11301,7 @@ window.ESCENA_PRODUCTS = [
  },
  {
   "slug": "manubrio-cromoly-negro-03",
-  "n": "Timón Colony Guardian",
+  "n": "Timón Colony Guardian Negro",
   "brand": "Colony",
   "cat": "manubrios",
   "spec": "Material Full Cr-mo Tratado al calor Medidas: 9.4″ Ancho 29″ Inclinación hacia atrás 15° Inclinación hacia arriba 1.5° Garantía de 1 año Peso: 942 Gramos",
@@ -11298,7 +11324,7 @@ window.ESCENA_PRODUCTS = [
     "units": 0
    }
   ],
-  "order": 240,
+  "order": 250,
   "img": "assets/img/products/manubrio-cromoly-negro-03.jpg?v=1792523555864"
  },
  {
@@ -11316,7 +11342,7 @@ window.ESCENA_PRODUCTS = [
     "units": 0
    }
   ],
-  "order": 250,
+  "order": 260,
   "img": "assets/img/products/manubrio-cromoly-negro-04-mt8wbjgs18xl.jpg?v=1792523555864"
  }
 ];
