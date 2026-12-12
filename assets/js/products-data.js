@@ -159,7 +159,7 @@ window.ESCENA_PRODUCTS = [
   "price": 130000,
   "sku": "LLA-MAX-001",
   "units": 3,
-  "tag": "Nuevo",
+  "tag": "Nuevo 🔥",
   "imgFit": "cover",
   "sizes": [
    {
