@@ -11890,5 +11890,15 @@ window.ESCENA_AUDIT = [
   ],
   "edited": [],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-12T09:57:01.136Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto editado",
+  "created": [],
+  "edited": [
+   "llanta-maxxis-dth-2-20"
+  ],
+  "deleted": []
  }
 ];
