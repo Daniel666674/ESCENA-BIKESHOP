@@ -1,6 +1,6 @@
 window.ESCENA_PRODUCTS = [
  {
-  "n": "Bicicleta Push Bike Roja",
+  "n": "Bicicleta GW Push Bike Roja RN 12",
   "brand": "GW",
   "cat": "bicicletas",
   "spec": "",
@@ -13,7 +13,7 @@ window.ESCENA_PRODUCTS = [
   "img": "assets/img/products/bicicleta-push-bike-roja-mxksnb7axmrs.jpg?v=1797102870911"
  },
  {
-  "n": "Bicicleta GW Push Bike Azul",
+  "n": "Bicicleta GW Push Bike Azul RIN 12",
   "brand": "GW",
   "cat": "bicicletas",
   "spec": "Tamaño del cuadro: 12 \" - Marco de magnesio ofrece ciclismo liviano - Llanta de 12 pulgadas facilita el dominio del balance - ajusta el asiento para adaptarse a niños de 2 a 5 años - Peso de 3,7 kg permite transporte y manipulación sencilla",
@@ -26,7 +26,7 @@ window.ESCENA_PRODUCTS = [
   "img": "assets/img/products/bicicleta-gw-push-bike-azul-mxksndrz3x23.jpg?v=1797102872766"
  },
  {
-  "n": "Bicicleta Push Bike",
+  "n": "Bicicleta Push Bike Magnesio Gris/Naranja RIN 12",
   "brand": "GW",
   "cat": "bicicletas",
   "spec": "Bicicleta de equilibrio con marco de magnesio para mayor durabilidad. Peso ligero de solo 3 kg para fácil manejo. Ruedas de aluminio que ofrecen resistencia. Asiento ajustable para adaptarse al crecimiento del niño. Recomendada para niños de 2 a 4 años para un inicio seguro. Soporta un peso máximo de 40 kg para mayor seguridad.",
