@@ -12019,5 +12019,32 @@ window.ESCENA_AUDIT = [
    "timon-fiend-reynolds-cromado"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-12T11:00:40.530Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto nuevo, 16 productos editados, 1 foto subida",
+  "created": [
+   "timon-primo-rebar-negro"
+  ],
+  "edited": [
+   "timon-gw-gorila-4pc-negro",
+   "manubrio-cromoly-negro-04",
+   "manubrio-cromoly-negro-03",
+   "timon-gw-destructor-tornasol",
+   "timon-s-m-hoder-negro",
+   "timon-s-m-hoder-dorado",
+   "timon-s-m-perfect-10-industrial",
+   "timon-s-m-perfect-10-negro",
+   "timon-stolen-roll-cromado",
+   "timon-tall-order-180-negro",
+   "timon-stolen-roll-negro",
+   "timon-colony-rick-4-piezas",
+   "timon-federal-bruno-v3-negro",
+   "timon-federal-assaut",
+   "timon-merritt-slaughter-4pc-negro",
+   "timon-fiend-reynolds-cromado"
+  ],
+  "deleted": []
  }
 ];
