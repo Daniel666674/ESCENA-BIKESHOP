@@ -7726,18 +7726,17 @@ window.ESCENA_PRODUCTS = [
   "spec": "Cr-Mo (4130) • Verde • 20.6” - 12.95”",
   "price": 1800000,
   "sku": "MRC-WTP-001",
-  "units": 1,
+  "units": 0,
   "sizes": [
    {
     "label": "20.6",
-    "units": 1
+    "units": 0
    }
   ],
   "colors": [
    {
     "label": "Verde",
-    "units": 1,
-    "price": 1800000
+    "units": 0
    }
   ],
   "slug": "marco-wethepeople-message-verde",
@@ -9842,9 +9841,9 @@ window.ESCENA_PRODUCTS = [
   "brand": "Federal",
   "cat": "horquillas",
   "spec": "Cromoly · 22mm - 15mm offset · Cromado · 4130 tratado al calor",
-  "price": 650000,
+  "price": 660000,
   "sku": "FEDERAL-HORQUILLA-CROMADA",
-  "units": 7,
+  "units": 6,
   "imgs": [
    "assets/img/products/federal-horquilla-cromada-mux7amqee9nb.jpg?v=1792523555864",
    "assets/img/products/federal-horquilla-cromada.jpg?v=1792523555864"
@@ -9853,13 +9852,11 @@ window.ESCENA_PRODUCTS = [
   "sizes": [
    {
     "label": "15mm",
-    "units": 3,
-    "price": 650000
+    "units": 3
    },
    {
     "label": "22mm",
-    "units": 4,
-    "price": 650000
+    "units": 3
    }
   ],
   "imgFit": "cover",
