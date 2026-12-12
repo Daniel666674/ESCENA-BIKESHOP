@@ -12418,5 +12418,15 @@ window.ESCENA_AUDIT = [
    "pedales-stolen-thermalite-rosa"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-12T23:57:33.874Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto editado",
+  "created": [],
+  "edited": [
+   "grips-s-m-mike-hoder"
+  ],
+  "deleted": []
  }
 ];
