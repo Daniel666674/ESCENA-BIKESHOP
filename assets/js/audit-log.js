@@ -12046,5 +12046,16 @@ window.ESCENA_AUDIT = [
    "timon-fiend-reynolds-cromado"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-12T11:03:25.172Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "2 productos editados",
+  "created": [],
+  "edited": [
+   "timon-snafu-noa-negro",
+   "timon-snafu-noa-cromado"
+  ],
+  "deleted": []
  }
 ];
