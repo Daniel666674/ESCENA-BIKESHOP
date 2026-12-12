@@ -1,5 +1,26 @@
 window.ESCENA_PRODUCTS = [
  {
+  "n": "Llanta Trueno Tractor Negro 2.40\"",
+  "brand": "Trueno",
+  "cat": "llantas",
+  "spec": "Material  resistente y excelente agarre Medida 2.40″ – 60PSI Peso: 970 gramos",
+  "price": 78000,
+  "sku": "LLA-TRU-002",
+  "units": 2,
+  "tag": "Nuevo 🔥",
+  "imgFit": "cover",
+  "sizes": [
+   {
+    "label": "20X2.40\"",
+    "units": 2,
+    "price": 78000
+   }
+  ],
+  "slug": "llanta-trueno-tractor-negro-2-40",
+  "order": 400,
+  "img": "assets/img/products/llanta-trueno-tractor-negro-2-40-mxk87lsequ4h.jpg?v=1797068544529"
+ },
+ {
   "n": "Tenis Nucleo the hybrid",
   "brand": "Nucleo",
   "cat": "tenis",
@@ -44,7 +65,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llantas-maxxis-hookworm-2-50",
-  "order": 460,
+  "order": 470,
   "img": "assets/img/products/llantas-maxxis-hookworm-2-50-mx9ljhv3qsk7.jpg?v=1796425806428"
  },
  {
@@ -65,7 +86,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llantas-maxxis-dth-2-30",
-  "order": 450,
+  "order": 460,
   "img": "assets/img/products/llantas-maxxis-dth-2-30-mx9k4tn4ijii.jpg?v=1796423442527"
  },
  {
@@ -94,16 +115,16 @@ window.ESCENA_PRODUCTS = [
   "brand": "Trueno",
   "cat": "llantas",
   "spec": "Medida 20 X 2.40″ Diseño de excelente agarre Resistencia de aire 65psi",
-  "price": 70000,
+  "price": 78000,
   "sku": "LLA-TRU-001",
   "units": 2,
-  "tag": "Nuevo",
+  "tag": "Nuevo 🔥",
   "imgFit": "cover",
   "sizes": [
    {
     "label": "20X2.40\"",
     "units": 2,
-    "price": 70000
+    "price": 78000
    }
   ],
   "slug": "llantas-trueno-block-negra-2-40",
@@ -118,7 +139,7 @@ window.ESCENA_PRODUCTS = [
   "price": 160000,
   "sku": "LLA-PRM-003",
   "units": 4,
-  "tag": "Nuevo",
+  "tag": "Nuevo 🔥",
   "imgFit": "cover",
   "sizes": [
    {
@@ -139,7 +160,7 @@ window.ESCENA_PRODUCTS = [
   "price": 160000,
   "sku": "LLA-PRM-002",
   "units": 6,
-  "tag": "Nuevo",
+  "tag": "Nuevo 🔥",
   "imgFit": "cover",
   "sizes": [
    {
@@ -160,7 +181,7 @@ window.ESCENA_PRODUCTS = [
   "price": 160000,
   "sku": "LLA-PRM-001",
   "units": 6,
-  "tag": "Nuevo",
+  "tag": "Nuevo 🔥",
   "imgFit": "cover",
   "sizes": [
    {
@@ -5560,7 +5581,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llanta-cinema-nathan-williams-negro-2-50",
-  "order": 440,
+  "order": 450,
   "imgFit": "cover",
   "img": "assets/img/products/llanta-cinema-nathan-williams-negro-2-50-mt9bxnx3uium.jpg?v=1792523555864"
  },
@@ -5637,7 +5658,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llanta-cst-orbit-knobby-negra-rin-16-2-125",
-  "order": 420,
+  "order": 430,
   "imgFit": "cover",
   "img": "assets/img/products/llanta-cst-orbit-knobby-negra-rin-16-2-125-mt9a85n17q91.jpg?v=1792523555864"
  },
@@ -5662,7 +5683,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llanta-chaoyang-freestyle-bmx-rin-16-2-125",
-  "order": 430,
+  "order": 440,
   "imgFit": "cover",
   "img": "assets/img/products/llanta-chaoyang-freestyle-bmx-rin-16-2-125-mt9a872hdwt4.jpg?v=1792523555864"
  },
@@ -5686,7 +5707,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llanta-chaoyang-cutting-edge-negra-2-25",
-  "order": 400,
+  "order": 410,
   "imgFit": "cover",
   "img": "assets/img/products/llanta-chaoyang-cutting-edge-negra-2-25-mt98dnsnam9b.jpg?v=1792523555864"
  },
@@ -5706,7 +5727,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "llanta-optimus-black-burn-negra-2-35",
-  "order": 410,
+  "order": 420,
   "imgs": [
    "assets/img/products/llanta-optimus-black-burn-negra-2-35-mu33pk785z09.jpg?v=1792523555864",
    "assets/img/products/llanta-optimus-black-burn-negra-2-35-mu33pmho29sz.jpg?v=1792523555864",
@@ -11029,7 +11050,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "imgFit": "cover",
-  "tag": "Nuevo",
+  "tag": "Nuevo 🔥",
   "img": "assets/img/products/coraza_primo_555_2.45-3.jpg?v=1792523555864"
  },
  {
