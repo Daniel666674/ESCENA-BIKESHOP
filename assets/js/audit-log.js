@@ -12206,5 +12206,15 @@ window.ESCENA_AUDIT = [
    "rin-stolen-chamber-negro"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-12T19:32:22.294Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto editado",
+  "created": [],
+  "edited": [
+   "rin-primo-vsxl-pro-negro"
+  ],
+  "deleted": []
  }
 ];
