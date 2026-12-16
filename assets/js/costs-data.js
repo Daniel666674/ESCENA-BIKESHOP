@@ -550,5 +550,6 @@ window.ESCENA_COSTS = {
  "cajas-de-frente-colony-tall-negra": 96000,
  "cajas-de-frente-rant-ur-cromada": 76000,
  "cajas-de-centro-optimus": 48000,
- "pedales-stolen-thermalite-azul": 60800
+ "pedales-stolen-thermalite-azul": 60800,
+ "casco-protec-fitbikeco-full-cut-blanco-mate": 296000
 };
