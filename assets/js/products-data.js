@@ -8538,7 +8538,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "",
   "price": 250000,
   "sku": "CAS-250-001",
-  "units": 6,
+  "units": 4,
   "imgs": [
    "assets/img/products/casco-protec-classic-negro-mate.jpg?v=1792523555864",
    "assets/img/products/casco-protec-classic-negro-mate-2.jpg?v=1792523555864",
@@ -8554,11 +8554,11 @@ window.ESCENA_PRODUCTS = [
    },
    {
     "label": "M",
-    "units": 0
+    "units": 2
    },
    {
     "label": "L",
-    "units": 4
+    "units": 0
    },
    {
     "label": "XL",
@@ -8576,7 +8576,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "",
   "price": 250000,
   "sku": "CAS-PRO-007",
-  "units": 10,
+  "units": 8,
   "imgs": [
    "assets/img/products/casco-protec-classic-gris.jpg?v=1792523555864",
    "assets/img/products/casco-protec-classic-gris-2.jpg?v=1792523555864",
@@ -8588,15 +8588,15 @@ window.ESCENA_PRODUCTS = [
   "sizes": [
    {
     "label": "S",
-    "units": 1
+    "units": 0
    },
    {
     "label": "M",
-    "units": 4
+    "units": 5
    },
    {
     "label": "L",
-    "units": 4
+    "units": 2
    },
    {
     "label": "L/XL",
@@ -8614,7 +8614,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "",
   "price": 250000,
   "sku": "CAS-PRO-008",
-  "units": 4,
+  "units": 6,
   "imgs": [
    "assets/img/products/casco-protec-classic-blanco.jpg?v=1792523555864",
    "assets/img/products/casco-protec-classic-blanco-2.jpg?v=1792523555864",
@@ -8630,7 +8630,7 @@ window.ESCENA_PRODUCTS = [
    },
    {
     "label": "M",
-    "units": 1
+    "units": 3
    },
    {
     "label": "L",
@@ -8652,7 +8652,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "",
   "price": 250000,
   "sku": "CAS-PRO-006",
-  "units": 10,
+  "units": 4,
   "imgs": [
    "assets/img/products/casco-protec-classic-negro-brillante.jpg?v=1792523555864",
    "assets/img/products/casco-protec-classic-negro-brillante-2.jpg?v=1792523555864",
@@ -8668,11 +8668,11 @@ window.ESCENA_PRODUCTS = [
    },
    {
     "label": "M",
-    "units": 4
+    "units": 1
    },
    {
     "label": "L",
-    "units": 4
+    "units": 1
    },
    {
     "label": "XL",
