@@ -12428,5 +12428,18 @@ window.ESCENA_AUDIT = [
    "grips-s-m-mike-hoder"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-16T16:18:23.290Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "4 productos editados, 2 fotos subidas",
+  "created": [],
+  "edited": [
+   "odyssey-punos-negro-gris",
+   "federal-punos-gris",
+   "grips-s-m-mike-hoder",
+   "grips-s-m-passero"
+  ],
+  "deleted": []
  }
 ];
