@@ -8121,8 +8121,7 @@ window.ESCENA_PRODUCTS = [
   "colors": [
    {
     "label": "Gris",
-    "units": 1,
-    "price": 370000
+    "units": 0
    }
   ],
   "slug": "marco-profit-culver-gris-cromolio",
