@@ -7573,39 +7573,44 @@ window.ESCENA_PRODUCTS = [
   "spec": "Goma · 163mm · 30mm ·Nylon Estilo tapón con logotipo Sharpie Shield Rojo/Amarillo/Verde",
   "price": 50000,
   "sku": "GRP-SNM-002",
-  "units": 6,
+  "units": 5,
   "imgs": [
-   "assets/img/products/grips-s-m-passero.jpg?v=1792523555864",
+   "assets/img/products/grips-s-m-passero-mxqc3vlsipu0.jpg?v=1797437887084",
+   "assets/img/products/grips-s-m-passero-mxqc3xwsd3qv.jpg?v=1797437890153",
    "assets/img/products/grips-s-m-passero.jpg?v=1792523555864",
    "assets/img/products/grips-s-m-passero-3.jpg?v=1792523555864"
   ],
   "colors": [
    {
     "label": "Morado",
-    "units": 2
+    "units": 3
    },
    {
     "label": "Negro",
-    "units": 2
+    "units": 0
    },
    {
     "label": "Transparente",
+    "units": 0
+   },
+   {
+    "label": "Rojo",
     "units": 2
    }
   ],
   "slug": "grips-s-m-passero",
   "imgColorMap": {
-   "Negro": [
+   "Morado": [
     0
    ],
-   "Morado": [
-    1
+   "Negro": [
+    2
    ],
    "Transparente": [
-    2
+    3
    ]
   },
-  "img": "assets/img/products/grips-s-m-passero.jpg?v=1792523555864"
+  "img": "assets/img/products/grips-s-m-passero-mxqc3vlsipu0.jpg?v=1797437887084"
  },
  {
   "n": "Plato Mutanty Diamond Guardia Cromado",
@@ -10919,7 +10924,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Goma · Firma de Broc Raifor Logo Broc en los extremos Diseño acanalado cómodo Par Ends incluidos 160 mm de longitud",
   "price": 48000,
   "sku": "ODYSSEY-PUNOS-NEGRO-GRIS",
-  "units": 4,
+  "units": 2,
   "order": 50,
   "imgs": [
    "assets/img/products/odyssey-punos-negro-gris-3.jpg?v=1792523555864",
@@ -10929,18 +10934,15 @@ window.ESCENA_PRODUCTS = [
   "colors": [
    {
     "label": "Morado/Negro",
-    "units": 0,
-    "price": 48000
+    "units": 0
    },
    {
     "label": "Negro/Translucido",
-    "units": 1,
-    "price": 48000
+    "units": 0
    },
    {
     "label": "Negro",
-    "units": 3,
-    "price": 48000
+    "units": 2
    }
   ],
   "imgColorMap": {
@@ -10964,7 +10966,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Goma · 168mm · 32mm · Gris marble",
   "price": 50000,
   "sku": "FEDERAL-PUNOS-GRIS",
-  "units": 1,
+  "units": 0,
   "order": 60,
   "img": "assets/img/products/federal-punos-gris.jpg?v=1792523555864"
  },
