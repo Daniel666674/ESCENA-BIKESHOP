@@ -12451,5 +12451,15 @@ window.ESCENA_AUDIT = [
    "cadena-bsd-forever-negra"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-16T21:05:33.804Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto editado",
+  "created": [],
+  "edited": [
+   "stem-snafu-tornasol-top-load"
+  ],
+  "deleted": []
  }
 ];
