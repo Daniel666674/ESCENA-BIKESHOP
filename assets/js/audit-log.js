@@ -12495,5 +12495,34 @@ window.ESCENA_AUDIT = [
    "casco-protec-classic-gris"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-16T21:40:27.130Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto nuevo, 18 productos editados, 3 fotos subidas",
+  "created": [
+   "casco-protec-fitbikeco-full-cut-blanco-mate"
+  ],
+  "edited": [
+   "casco-protec-old-school-negro",
+   "casco-protec-old-school-blanco",
+   "casco-protec-old-school-gris",
+   "casco-protec-full-cut-negro",
+   "casco-protec-full-cut-blanco",
+   "casco-protec-x-s-m",
+   "casco-tsg-evolution-negro-mate",
+   "casco-tsg-evolution-negro",
+   "casco-tsg-evolution-rojo",
+   "casco-tsg-evolution-verde",
+   "casco-tsg-evolution-morado",
+   "casco-gw-wasp-full-face",
+   "casco-protec-classic-negro-mate",
+   "casco-protec-classic-gris",
+   "casco-protec-classic-blanco",
+   "casco-protec-classic-negro-brillante",
+   "casco-gw-ski-negro",
+   "casco-gw-ski-morado"
+  ],
+  "deleted": []
  }
 ];
