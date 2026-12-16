@@ -764,13 +764,12 @@ window.ESCENA_PRODUCTS = [
   "spec": "La potencia V2 Snafu Top Load BMX es una potencia de aleación de aluminio 6061 mecanizada por CNC. Disponible con alcance de 48 mm",
   "price": 350000,
   "sku": "CAN-SNA-002",
-  "units": 1,
+  "units": 0,
   "imgFit": "cover",
   "sizes": [
    {
     "label": "48mm",
-    "units": 1,
-    "price": 350000
+    "units": 0
    }
   ],
   "slug": "stem-snafu-tornasol-top-load",
