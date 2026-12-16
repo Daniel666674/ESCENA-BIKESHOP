@@ -485,25 +485,13 @@ window.ESCENA_PRODUCTS = [
  {
   "n": "Llantas Maxxis Hookworm 2.50\"",
   "brand": "Maxxis",
-  "cat": "llantas",
+  "cat": "mtb-llantas",
   "spec": "Maxxis buen agarre - Medida 26x2.50\" Ancho: 6.35 cm",
   "price": 180000,
   "sku": "LLA-MAX-003",
   "units": 5,
   "tag": "Nuevo",
   "imgFit": "cover",
-  "sizes": [
-   {
-    "label": "24X2.50\"",
-    "units": 2,
-    "price": 180000
-   },
-   {
-    "label": "26X2.50\"",
-    "units": 3,
-    "price": 180000
-   }
-  ],
   "slug": "llantas-maxxis-hookworm-2-50",
   "order": 490,
   "img": "assets/img/products/llantas-maxxis-hookworm-2-50-mx9ljhv3qsk7.jpg?v=1796425806428"
@@ -511,20 +499,13 @@ window.ESCENA_PRODUCTS = [
  {
   "n": "Llantas Maxxis DTH 2.30\"",
   "brand": "Maxxis",
-  "cat": "llantas",
+  "cat": "mtb-llantas",
   "spec": "Diseño liso con acanalado que puede ser usado en carreras de BMX, Dirt Jumps, Skateparks o calle.",
   "price": 130000,
   "sku": "LLA-MAX-002",
   "units": 2,
   "tag": "Nuevo",
   "imgFit": "cover",
-  "sizes": [
-   {
-    "label": "26X2.30\"",
-    "units": 2,
-    "price": 130000
-   }
-  ],
   "slug": "llantas-maxxis-dth-2-30",
   "order": 480,
   "img": "assets/img/products/llantas-maxxis-dth-2-30-mx9k4tn4ijii.jpg?v=1796423442527"
