@@ -12441,5 +12441,15 @@ window.ESCENA_AUDIT = [
    "grips-s-m-passero"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-16T16:20:23.204Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto editado",
+  "created": [],
+  "edited": [
+   "cadena-bsd-forever-negra"
+  ],
+  "deleted": []
  }
 ];
