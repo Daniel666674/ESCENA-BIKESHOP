@@ -12461,5 +12461,16 @@ window.ESCENA_AUDIT = [
    "stem-snafu-tornasol-top-load"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-16T21:10:49.191Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "2 productos editados",
+  "created": [],
+  "edited": [
+   "llantas-maxxis-hookworm-2-50",
+   "llantas-maxxis-dth-2-30"
+  ],
+  "deleted": []
  }
 ];
