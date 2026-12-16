@@ -12482,5 +12482,18 @@ window.ESCENA_AUDIT = [
    "marco-profit-culver-gris-cromolio"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-16T21:24:29.468Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "4 productos editados",
+  "created": [],
+  "edited": [
+   "casco-protec-classic-negro-brillante",
+   "casco-protec-classic-negro-mate",
+   "casco-protec-classic-blanco",
+   "casco-protec-classic-gris"
+  ],
+  "deleted": []
  }
 ];
