@@ -4972,7 +4972,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "",
   "price": 95000,
   "sku": "CAD-BSD-002",
-  "units": 1,
+  "units": 0,
   "imgFit": "cover",
   "imgs": [
    "assets/img/products/cadena-bsd-forever-negra-mtxg2khjk9yt.jpg?v=1792523555864",
