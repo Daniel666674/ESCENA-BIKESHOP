@@ -12472,5 +12472,15 @@ window.ESCENA_AUDIT = [
    "llantas-maxxis-dth-2-30"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-16T21:11:35.428Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto editado",
+  "created": [],
+  "edited": [
+   "marco-profit-culver-gris-cromolio"
+  ],
+  "deleted": []
  }
 ];
