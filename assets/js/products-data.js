@@ -1,5 +1,42 @@
 window.ESCENA_PRODUCTS = [
  {
+  "n": "Casco Protec Classic Azul Mate",
+  "brand": "Protec",
+  "cat": "cascos",
+  "spec": "La carcasa de ABS de alto impacto, el revestimiento de EPS y las almohadillas moldeadas por compresión -  Seguridad certificada: Cumple con las normas de seguridad CPSC 1203, ASTM 1492/1447, AS/NZS 2063:2008 y CE 1078.",
+  "price": 250000,
+  "sku": "CAS-PRO-010",
+  "units": 4,
+  "imgFit": "cover",
+  "imgs": [
+   "assets/img/products/casco-protec-classic-azul-mate-mxuyal0pi67k.jpg?v=1797717016049",
+   "assets/img/products/casco-protec-classic-azul-mate-mxuyan75orqq.jpg?v=1797717017962",
+   "assets/img/products/casco-protec-classic-azul-mate-mxuyaooadumk.jpg?v=1797717020177",
+   "assets/img/products/casco-protec-classic-azul-mate-mxuyaqdt0eyl.jpg?v=1797717022005"
+  ],
+  "sizes": [
+   {
+    "label": "S",
+    "units": 0
+   },
+   {
+    "label": "M",
+    "units": 2
+   },
+   {
+    "label": "L",
+    "units": 1
+   },
+   {
+    "label": "XL",
+    "units": 1
+   }
+  ],
+  "slug": "casco-protec-classic-azul-mate",
+  "order": 230,
+  "img": "assets/img/products/casco-protec-classic-azul-mate-mxuyal0pi67k.jpg?v=1797717016049"
+ },
+ {
   "n": "Casco GW Wasp Full Face Negro/Gris",
   "brand": "GW",
   "cat": "cascos",
@@ -2922,7 +2959,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-gw-ski-negro",
-  "order": 230,
+  "order": 240,
   "img": "assets/img/products/casco-gw-ski-negro-mun7dbofg1tr.jpg?v=1792523555864"
  },
  {
@@ -2957,7 +2994,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-gw-ski-morado",
-  "order": 240,
+  "order": 250,
   "img": "assets/img/products/casco-gw-ski-morado-mun77n9rrz72.jpg?v=1792523555864"
  },
  {
@@ -8774,7 +8811,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-protec-classic-negro-mate",
-  "order": 190,
+  "order": 210,
   "img": "assets/img/products/casco-protec-classic-negro-mate.jpg?v=1792523555864"
  },
  {
@@ -8812,7 +8849,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-protec-classic-gris",
-  "order": 200,
+  "order": 220,
   "img": "assets/img/products/casco-protec-classic-gris.jpg?v=1792523555864"
  },
  {
@@ -8850,7 +8887,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-protec-classic-blanco",
-  "order": 210,
+  "order": 200,
   "img": "assets/img/products/casco-protec-classic-blanco.jpg?v=1792523555864"
  },
  {
@@ -8860,7 +8897,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "",
   "price": 250000,
   "sku": "CAS-PRO-006",
-  "units": 4,
+  "units": 2,
   "imgs": [
    "assets/img/products/casco-protec-classic-negro-brillante.jpg?v=1792523555864",
    "assets/img/products/casco-protec-classic-negro-brillante-2.jpg?v=1792523555864",
@@ -8872,23 +8909,27 @@ window.ESCENA_PRODUCTS = [
   "sizes": [
    {
     "label": "S",
-    "units": 1
+    "units": 1,
+    "price": 250000
    },
    {
     "label": "M",
-    "units": 1
+    "units": 0,
+    "price": 250000
    },
    {
     "label": "L",
-    "units": 1
+    "units": 0,
+    "price": 250000
    },
    {
     "label": "XL",
-    "units": 1
+    "units": 1,
+    "price": 250000
    }
   ],
   "slug": "casco-protec-classic-negro-brillante",
-  "order": 220,
+  "order": 190,
   "img": "assets/img/products/casco-protec-classic-negro-brillante.jpg?v=1792523555864"
  },
  {
