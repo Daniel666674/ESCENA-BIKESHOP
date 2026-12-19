@@ -1,5 +1,41 @@
 window.ESCENA_PRODUCTS = [
  {
+  "n": "Casco Protec Classic Aqua Mate",
+  "brand": "GW",
+  "cat": "cascos",
+  "spec": "",
+  "price": 250000,
+  "sku": "CAS-GWB-009",
+  "units": 3,
+  "imgs": [
+   "assets/img/products/casco-protec-classic-aqua-mate-mxuykna1v6jo.jpg?v=1797717485334",
+   "assets/img/products/casco-protec-classic-aqua-mate-mxuykpauyfui.jpg?v=1797717487514",
+   "assets/img/products/casco-protec-classic-aqua-mate-mxuykqzeh8vx.jpg?v=1797717489452",
+   "assets/img/products/casco-protec-classic-aqua-mate-mxuyksh8lhwf.jpg?v=1797717491523"
+  ],
+  "sizes": [
+   {
+    "label": "S",
+    "units": 1
+   },
+   {
+    "label": "M",
+    "units": 2
+   },
+   {
+    "label": "L",
+    "units": 0
+   },
+   {
+    "label": "XL",
+    "units": 0
+   }
+  ],
+  "slug": "casco-protec-classic-aqua-mate",
+  "order": 230,
+  "img": "assets/img/products/casco-protec-classic-aqua-mate-mxuykna1v6jo.jpg?v=1797717485334"
+ },
+ {
   "n": "Casco Protec Classic Azul Mate",
   "brand": "Protec",
   "cat": "cascos",
@@ -33,7 +69,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-protec-classic-azul-mate",
-  "order": 230,
+  "order": 240,
   "img": "assets/img/products/casco-protec-classic-azul-mate-mxuyal0pi67k.jpg?v=1797717016049"
  },
  {
@@ -2959,7 +2995,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-gw-ski-negro",
-  "order": 240,
+  "order": 250,
   "img": "assets/img/products/casco-gw-ski-negro-mun7dbofg1tr.jpg?v=1792523555864"
  },
  {
@@ -2994,7 +3030,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-gw-ski-morado",
-  "order": 250,
+  "order": 260,
   "img": "assets/img/products/casco-gw-ski-morado-mun77n9rrz72.jpg?v=1792523555864"
  },
  {
