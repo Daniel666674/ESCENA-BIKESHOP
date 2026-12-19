@@ -12642,5 +12642,15 @@ window.ESCENA_AUDIT = [
    "conix-federal-h24-cromada"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-19T22:33:11.070Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto nuevo, 1 foto subida",
+  "created": [
+   "kit-protector-rin-mutanty"
+  ],
+  "edited": [],
+  "deleted": []
  }
 ];
