@@ -1,5 +1,17 @@
 window.ESCENA_PRODUCTS = [
  {
+  "n": "Kit Protector Rin Mutanty",
+  "brand": "Mutanty",
+  "cat": "piezas",
+  "spec": "Material PVC Elongable Para rin 20″ Se vende el par",
+  "price": 15000,
+  "sku": "PZA-MUT-003",
+  "units": 2,
+  "imgFit": "cover",
+  "slug": "kit-protector-rin-mutanty",
+  "img": "assets/img/products/kit-protector-rin-mutanty-mxuztmj6kfnq.jpg?v=1797719583311"
+ },
+ {
   "n": "Drive Cassette Optimus V1 – 9T",
   "brand": "Optimus",
   "cat": "piezas",
