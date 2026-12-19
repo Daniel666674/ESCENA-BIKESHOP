@@ -31,7 +31,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-gw-wasp-full-face-negro-gris",
-  "order": 140,
+  "order": 60,
   "img": "assets/img/products/casco-gw-wasp-full-face-negro-gris-mxuwwczocf1g.jpg?v=1797714672517"
  },
  {
@@ -70,7 +70,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-gw-wasp-full-face-aqua-verde",
-  "order": 160,
+  "order": 80,
   "img": "assets/img/products/casco-gw-wasp-full-face-aqua-verde-mxuwwex1oy2e.jpg?v=1797714674412"
  },
  {
@@ -105,7 +105,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-gw-wasp-full-face-morado-rosa",
-  "order": 150,
+  "order": 70,
   "img": "assets/img/products/casco-gw-wasp-full-face-morado-rosa-mxuwwi1ry5xo.jpg?v=1797714678234"
  },
  {
@@ -140,7 +140,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-gw-full-face-wasp-verde-amarillo-brillante",
-  "order": 170,
+  "order": 90,
   "img": "assets/img/products/casco-gw-full-face-wasp-verde-amarillo-brillante-mxuwwjbu9wck.jpg?v=1797714680156"
  },
  {
@@ -175,7 +175,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-gw-full-face-speed-negro",
-  "order": 180,
+  "order": 100,
   "img": "assets/img/products/casco-gw-full-face-speed-negro-mxuwwkt86ani.jpg?v=1797714681848"
  },
  {
@@ -8736,7 +8736,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-gw-wasp-full-face",
-  "order": 130,
+  "order": 50,
   "img": "assets/img/products/casco-gw-wasp-full-face.jpg?v=1792523555864"
  },
  {
@@ -8918,7 +8918,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-protec-old-school-negro",
-  "order": 100,
+  "order": 160,
   "img": "assets/img/products/casco-protec-old-school-negro.jpg?v=1792523555864"
  },
  {
@@ -8948,7 +8948,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-protec-old-school-blanco",
-  "order": 110,
+  "order": 170,
   "img": "assets/img/products/casco-protec-old-school-blanco.jpg?v=1792523555864"
  },
  {
@@ -8978,7 +8978,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-protec-old-school-gris",
-  "order": 120,
+  "order": 180,
   "img": "assets/img/products/casco-protec-old-school-gris.jpg?v=1792523555864"
  },
  {
@@ -9108,7 +9108,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-tsg-evolution-negro-mate",
-  "order": 50,
+  "order": 110,
   "img": "assets/img/products/casco-tsg-evolution-negro-mate.jpg?v=1792523555864"
  },
  {
@@ -9136,7 +9136,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-tsg-evolution-negro",
-  "order": 60,
+  "order": 120,
   "img": "assets/img/products/casco-tsg-evolution-negro.jpg?v=1792523555864"
  },
  {
@@ -9162,7 +9162,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-tsg-evolution-rojo",
-  "order": 70,
+  "order": 130,
   "img": "assets/img/products/casco-tsg-evolution-rojo.jpg?v=1792523555864"
  },
  {
@@ -9190,7 +9190,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-tsg-evolution-verde",
-  "order": 80,
+  "order": 140,
   "img": "assets/img/products/casco-tsg-evolution-verde.jpg?v=1792523555864"
  },
  {
@@ -9218,7 +9218,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-tsg-evolution-morado",
-  "order": 90,
+  "order": 150,
   "img": "assets/img/products/casco-tsg-evolution-morado.jpg?v=1792523555864"
  },
  {
