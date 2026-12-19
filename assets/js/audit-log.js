@@ -12545,5 +12545,26 @@ window.ESCENA_AUDIT = [
    "casco-tsg-evolution-negro-mate"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-19T21:11:36.150Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "5 productos nuevos, 6 productos editados, 6 fotos subidas",
+  "created": [
+   "casco-gw-wasp-full-face-negro-gris",
+   "casco-gw-wasp-full-face-aqua-verde",
+   "casco-gw-wasp-full-face-morado-rosa",
+   "casco-gw-full-face-wasp-verde-amarillo-brillante",
+   "casco-gw-full-face-speed-negro"
+  ],
+  "edited": [
+   "casco-gw-ski-morado",
+   "casco-gw-ski-negro",
+   "casco-protec-classic-negro-brillante",
+   "casco-protec-classic-blanco",
+   "casco-protec-classic-gris",
+   "casco-protec-classic-negro-mate"
+  ],
+  "deleted": []
  }
 ];
