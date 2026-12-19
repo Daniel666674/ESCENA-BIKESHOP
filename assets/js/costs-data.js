@@ -551,5 +551,10 @@ window.ESCENA_COSTS = {
  "cajas-de-frente-rant-ur-cromada": 76000,
  "cajas-de-centro-optimus": 48000,
  "pedales-stolen-thermalite-azul": 60800,
- "casco-protec-fitbikeco-full-cut-blanco-mate": 296000
+ "casco-protec-fitbikeco-full-cut-blanco-mate": 296000,
+ "casco-gw-full-face-speed-negro": 160000,
+ "casco-gw-full-face-wasp-verde-amarillo-brillante": 272000,
+ "casco-gw-wasp-full-face-morado-rosa": 200000,
+ "casco-gw-wasp-full-face-aqua-verde": 200000,
+ "casco-gw-wasp-full-face-negro-gris": 200000
 };
