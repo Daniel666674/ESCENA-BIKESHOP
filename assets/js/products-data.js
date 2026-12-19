@@ -8911,7 +8911,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "",
   "price": 350000,
   "sku": "CAS-TSG-005",
-  "units": 4,
+  "units": 2,
   "imgs": [
    "assets/img/products/casco-tsg-evolution-negro-mate.jpg?v=1792523555864",
    "assets/img/products/casco-tsg-evolution-negro-mate-2.jpg?v=1792523555864",
@@ -8921,7 +8921,7 @@ window.ESCENA_PRODUCTS = [
   "sizes": [
    {
     "label": "S/M",
-    "units": 2
+    "units": 0
    },
    {
     "label": "L/XL",
