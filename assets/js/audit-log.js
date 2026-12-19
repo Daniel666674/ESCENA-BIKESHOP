@@ -12535,5 +12535,15 @@ window.ESCENA_AUDIT = [
    "bicicleta-push-bike-roja"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-19T20:39:46.157Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto editado",
+  "created": [],
+  "edited": [
+   "casco-tsg-evolution-negro-mate"
+  ],
+  "deleted": []
  }
 ];
