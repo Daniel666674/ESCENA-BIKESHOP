@@ -12620,5 +12620,15 @@ window.ESCENA_AUDIT = [
    "casco-protec-classic-azul-mate"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-19T21:59:42.391Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto editado",
+  "created": [],
+  "edited": [
+   "bicicleta-push-bike-roja"
+  ],
+  "deleted": []
  }
 ];
