@@ -12589,5 +12589,22 @@ window.ESCENA_AUDIT = [
    "casco-gw-full-face-speed-negro"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-19T21:50:31.876Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto nuevo, 6 productos editados, 4 fotos subidas",
+  "created": [
+   "casco-protec-classic-azul-mate"
+  ],
+  "edited": [
+   "casco-protec-classic-negro-brillante",
+   "casco-protec-classic-negro-mate",
+   "casco-protec-classic-blanco",
+   "casco-gw-ski-morado",
+   "casco-gw-ski-negro",
+   "casco-protec-classic-gris"
+  ],
+  "deleted": []
  }
 ];
