@@ -12606,5 +12606,19 @@ window.ESCENA_AUDIT = [
    "casco-protec-classic-gris"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-19T21:58:21.780Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto nuevo, 3 productos editados, 4 fotos subidas",
+  "created": [
+   "casco-protec-classic-aqua-mate"
+  ],
+  "edited": [
+   "casco-gw-ski-morado",
+   "casco-gw-ski-negro",
+   "casco-protec-classic-azul-mate"
+  ],
+  "deleted": []
  }
 ];
