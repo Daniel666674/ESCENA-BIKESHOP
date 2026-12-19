@@ -467,7 +467,7 @@ window.ESCENA_PRODUCTS = [
   "img": "assets/img/products/primo-vsxl-pineado-negro-mxkt8ph9nbpb.jpg?v=1797103868310"
  },
  {
-  "n": "Bicicleta GW Push Bike Roja RN 12",
+  "n": "Bicicleta GW Push Bike Roja RIN 12",
   "brand": "GW",
   "cat": "bicicletas",
   "spec": "",
