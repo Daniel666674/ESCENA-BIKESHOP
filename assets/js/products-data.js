@@ -1,5 +1,29 @@
 window.ESCENA_PRODUCTS = [
  {
+  "n": "Drive Cassette Optimus V1 – 9T",
+  "brand": "Optimus",
+  "cat": "piezas",
+  "spec": "Material Cr-mo 9 Dientes – Rodamientos sellados",
+  "price": 130000,
+  "sku": "PZA-OPT-005",
+  "units": 3,
+  "imgFit": "cover",
+  "colors": [
+   {
+    "label": "Derecho",
+    "units": 1,
+    "price": 130000
+   },
+   {
+    "label": "Izquierdo",
+    "units": 2,
+    "price": 130000
+   }
+  ],
+  "slug": "drive-cassette-optimus-v1-9t",
+  "img": "assets/img/products/drive-cassette-optimus-v1-9t-mxuznw8tsytx.jpg?v=1797719315994"
+ },
+ {
   "n": "Casco Protec Classic Aqua Mate",
   "brand": "GW",
   "cat": "cascos",
@@ -1128,7 +1152,7 @@ window.ESCENA_PRODUCTS = [
   "imgFit": "cover",
   "slug": "conix-federal-h24-cromada",
   "order": 230,
-  "img": "assets/img/products/conix-federal-h24-cromada-mwvckagjqvbd.jpg?v=1795564200470"
+  "img": "assets/img/products/conix-federal-h24-cromada-mxuznxuit7qi.jpg?v=1797719317575"
  },
  {
   "n": "Stem Gw Elite Negra",
