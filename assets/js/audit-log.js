@@ -12566,5 +12566,28 @@ window.ESCENA_AUDIT = [
    "casco-protec-classic-negro-mate"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-19T21:30:43.202Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "14 productos editados",
+  "created": [],
+  "edited": [
+   "casco-gw-wasp-full-face",
+   "casco-protec-old-school-gris",
+   "casco-protec-old-school-blanco",
+   "casco-gw-wasp-full-face-negro-gris",
+   "casco-gw-wasp-full-face-morado-rosa",
+   "casco-gw-wasp-full-face-aqua-verde",
+   "casco-gw-full-face-wasp-verde-amarillo-brillante",
+   "casco-protec-old-school-negro",
+   "casco-tsg-evolution-morado",
+   "casco-tsg-evolution-verde",
+   "casco-tsg-evolution-rojo",
+   "casco-tsg-evolution-negro",
+   "casco-tsg-evolution-negro-mate",
+   "casco-gw-full-face-speed-negro"
+  ],
+  "deleted": []
  }
 ];
