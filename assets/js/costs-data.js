@@ -556,5 +556,6 @@ window.ESCENA_COSTS = {
  "casco-gw-full-face-wasp-verde-amarillo-brillante": 272000,
  "casco-gw-wasp-full-face-morado-rosa": 200000,
  "casco-gw-wasp-full-face-aqua-verde": 200000,
- "casco-gw-wasp-full-face-negro-gris": 200000
+ "casco-gw-wasp-full-face-negro-gris": 200000,
+ "casco-protec-classic-azul-mate": 200000
 };
