@@ -221,7 +221,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "",
   "price": 240000,
   "sku": "BIC-GWB-003",
-  "units": 1,
+  "units": 2,
   "imgFit": "cover",
   "slug": "bicicleta-push-bike-roja",
   "order": 130,
@@ -5721,7 +5721,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Material Aluminio 7075 . 25T - Peso: 67 gramos",
   "price": 90000,
   "sku": "PLT-XPO-001",
-  "units": 10,
+  "units": 4,
   "imgs": [
    "assets/img/products/plato-xposure-infinity-25t-mtby9bitqkmu.jpg?v=1792523555864",
    "assets/img/products/plato-xposure-infinity-25t-mtby9d3h0vy8.jpg?v=1792523555864",
@@ -5730,25 +5730,21 @@ window.ESCENA_PRODUCTS = [
   "sizes": [
    {
     "label": "25T",
-    "units": 10,
-    "price": 90000
+    "units": 4
    }
   ],
   "colors": [
    {
     "label": "Azul",
-    "units": 4,
-    "price": 90000
+    "units": 2
    },
    {
     "label": "Rojo",
-    "units": 4,
-    "price": 90000
+    "units": 2
    },
    {
     "label": "Negro",
-    "units": 4,
-    "price": 90000
+    "units": 0
    }
   ],
   "slug": "plato-xposure-infinity-25t",
