@@ -12524,5 +12524,16 @@ window.ESCENA_AUDIT = [
    "casco-gw-ski-morado"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-19T18:00:38.444Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "2 productos editados",
+  "created": [],
+  "edited": [
+   "plato-xposure-infinity-25t",
+   "bicicleta-push-bike-roja"
+  ],
+  "deleted": []
  }
 ];
