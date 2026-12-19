@@ -1,5 +1,184 @@
 window.ESCENA_PRODUCTS = [
  {
+  "n": "Casco GW Wasp Full Face Negro/Gris",
+  "brand": "GW",
+  "cat": "cascos",
+  "spec": "Modelo: WASP Modalidad: BMX - ENDURO - DH Material: Poliestireno expandido (EPS) Construcción: ABS Acrilonitrilo butadieno estireno Peso aprox: 1.050 G(M) Ventilaciones: 14 (CON REJILLAS) Sistema de ajuste: Cierre doble anillo Tamaños: XS-52/54 S-54/56 M-56/58 L-59/60 Incluye: VISERASÍ (Ajustable) Certificado: CE / C.P.S.O",
+  "price": 340000,
+  "sku": "CAS-GWB-008",
+  "units": 1,
+  "imgFit": "cover",
+  "sizes": [
+   {
+    "label": "S",
+    "units": 0,
+    "price": 340000
+   },
+   {
+    "label": "M",
+    "units": 1,
+    "price": 340000
+   },
+   {
+    "label": "L",
+    "units": 0,
+    "price": 340000
+   },
+   {
+    "label": "XL",
+    "units": 0,
+    "price": 340000
+   }
+  ],
+  "slug": "casco-gw-wasp-full-face-negro-gris",
+  "order": 140,
+  "img": "assets/img/products/casco-gw-wasp-full-face-negro-gris-mxuwwczocf1g.jpg?v=1797714672517"
+ },
+ {
+  "n": "Casco GW Wasp Full Face Aqua/Verde",
+  "brand": "GW",
+  "cat": "cascos",
+  "spec": "Modelo: WASP Modalidad: BMX - ENDURO - DH Material: Poliestireno expandido (EPS) Construcción: ABS Acrilonitrilo butadieno estireno Peso aprox: 1.050 G(M) Ventilaciones: 14 (CON REJILLAS) Sistema de ajuste: Cierre doble anillo Tamaños: XS-52/54 S-54/56 M-56/58 L-59/60 Incluye: VISERASÍ (Ajustable) Certificado: CE / C.P.S.O",
+  "price": 340000,
+  "sku": "CAS-GWB-007",
+  "units": 1,
+  "imgFit": "cover",
+  "imgs": [
+   "assets/img/products/casco-gw-wasp-full-face-aqua-verde-mxuwwex1oy2e.jpg?v=1797714674412",
+   "assets/img/products/casco-gw-wasp-full-face-aqua-verde-mxuwwgdopzrx.jpg?v=1797714676575"
+  ],
+  "sizes": [
+   {
+    "label": "S",
+    "units": 0,
+    "price": 340000
+   },
+   {
+    "label": "M",
+    "units": 1,
+    "price": 340000
+   },
+   {
+    "label": "L",
+    "units": 0,
+    "price": 340000
+   },
+   {
+    "label": "XL",
+    "units": 0,
+    "price": 340000
+   }
+  ],
+  "slug": "casco-gw-wasp-full-face-aqua-verde",
+  "order": 160,
+  "img": "assets/img/products/casco-gw-wasp-full-face-aqua-verde-mxuwwex1oy2e.jpg?v=1797714674412"
+ },
+ {
+  "n": "Casco GW Wasp Full Face Morado/Rosa",
+  "brand": "GW",
+  "cat": "cascos",
+  "spec": "Modelo: WASP Modalidad: BMX - ENDURO - DH Material: Poliestireno expandido (EPS) Construcción: ABS Acrilonitrilo butadieno estireno Peso aprox: 1.050 G(M) Ventilaciones: 14 (CON REJILLAS) Sistema de ajuste: Cierre doble anillo Tamaños: XS-52/54 S-54/56 M-56/58 L-59/60 Incluye: VISERASÍ (Ajustable) Certificado: CE / C.P.S.O",
+  "price": 340000,
+  "sku": "CAS-GWB-006",
+  "units": 1,
+  "imgFit": "cover",
+  "sizes": [
+   {
+    "label": "S",
+    "units": 1,
+    "price": 340000
+   },
+   {
+    "label": "M",
+    "units": 0,
+    "price": 340000
+   },
+   {
+    "label": "L",
+    "units": 0,
+    "price": 340000
+   },
+   {
+    "label": "XL",
+    "units": 0,
+    "price": 340000
+   }
+  ],
+  "slug": "casco-gw-wasp-full-face-morado-rosa",
+  "order": 150,
+  "img": "assets/img/products/casco-gw-wasp-full-face-morado-rosa-mxuwwi1ry5xo.jpg?v=1797714678234"
+ },
+ {
+  "n": "Casco GW Full Face Wasp Verde/Amarillo Brillante",
+  "brand": "GW",
+  "cat": "cascos",
+  "spec": "Modelo: WASP Modalidad: BMX - ENDURO - DH Material: Poliestireno expandido (EPS) Construcción: ABS Acrilonitrilo butadieno estireno Peso aprox: 1.050 G(M) Ventilaciones: 14 (CON REJILLAS) Sistema de ajuste: Cierre doble anillo Tamaños: XS-52/54 S-54/56 M-56/58 L-59/60 Incluye: VISERASÍ (Ajustable) Certificado: CE / C.P.S.O",
+  "price": 340000,
+  "sku": "CAS-GWB-005",
+  "units": 1,
+  "imgFit": "cover",
+  "sizes": [
+   {
+    "label": "S",
+    "units": 0,
+    "price": 340000
+   },
+   {
+    "label": "M",
+    "units": 0,
+    "price": 340000
+   },
+   {
+    "label": "L",
+    "units": 1,
+    "price": 340000
+   },
+   {
+    "label": "XL",
+    "units": 0,
+    "price": 340000
+   }
+  ],
+  "slug": "casco-gw-full-face-wasp-verde-amarillo-brillante",
+  "order": 170,
+  "img": "assets/img/products/casco-gw-full-face-wasp-verde-amarillo-brillante-mxuwwjbu9wck.jpg?v=1797714680156"
+ },
+ {
+  "n": "Casco GW Full Face Speed Negro",
+  "brand": "GW",
+  "cat": "cascos",
+  "spec": "Correa y broche Diseño competitivo Certificado de seguridad: EN 1078:2012 A1:2012 Peso: 1.114g Fullface: Si Visera: Si Para niños entre 3 y 5 años",
+  "price": 200000,
+  "sku": "CAS-GWB-004",
+  "units": 1,
+  "imgFit": "cover",
+  "sizes": [
+   {
+    "label": "S",
+    "units": 0,
+    "price": 200000
+   },
+   {
+    "label": "M",
+    "units": 1,
+    "price": 200000
+   },
+   {
+    "label": "L",
+    "units": 0,
+    "price": 200000
+   },
+   {
+    "label": "XL",
+    "units": 0,
+    "price": 200000
+   }
+  ],
+  "slug": "casco-gw-full-face-speed-negro",
+  "order": 180,
+  "img": "assets/img/products/casco-gw-full-face-speed-negro-mxuwwkt86ani.jpg?v=1797714681848"
+ },
+ {
   "n": "Casco Protec & Fitbikeco Full Cut Blanco Mate",
   "brand": "",
   "cat": "cascos",
@@ -2743,7 +2922,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-gw-ski-negro",
-  "order": 180,
+  "order": 230,
   "img": "assets/img/products/casco-gw-ski-negro-mun7dbofg1tr.jpg?v=1792523555864"
  },
  {
@@ -2778,7 +2957,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-gw-ski-morado",
-  "order": 190,
+  "order": 240,
   "img": "assets/img/products/casco-gw-ski-morado-mun77n9rrz72.jpg?v=1792523555864"
  },
  {
@@ -8595,7 +8774,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-protec-classic-negro-mate",
-  "order": 140,
+  "order": 190,
   "img": "assets/img/products/casco-protec-classic-negro-mate.jpg?v=1792523555864"
  },
  {
@@ -8633,7 +8812,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-protec-classic-gris",
-  "order": 150,
+  "order": 200,
   "img": "assets/img/products/casco-protec-classic-gris.jpg?v=1792523555864"
  },
  {
@@ -8671,7 +8850,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-protec-classic-blanco",
-  "order": 160,
+  "order": 210,
   "img": "assets/img/products/casco-protec-classic-blanco.jpg?v=1792523555864"
  },
  {
@@ -8709,7 +8888,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-protec-classic-negro-brillante",
-  "order": 170,
+  "order": 220,
   "img": "assets/img/products/casco-protec-classic-negro-brillante.jpg?v=1792523555864"
  },
  {
