@@ -1107,19 +1107,17 @@ window.ESCENA_PRODUCTS = [
   "spec": "Firma: Martin Logan Material: Acero al cromo-molibdeno 4130 tratado térmicamente El manillar se eleva: 9.4\" Ancho de Handlebars:29\" Retroceso: 11° Barrido ascendente: 1° Peso:\t808 g  Color: Cromado",
   "price": 440000,
   "sku": "TMN-SNA-002",
-  "units": 1,
+  "units": 0,
   "imgFit": "cover",
   "imgPos": "100% 50%",
   "sizes": [
    {
     "label": "9.25\"",
-    "units": 0,
-    "price": 440000
+    "units": 0
    },
    {
     "label": "9.4\"",
-    "units": 1,
-    "price": 440000
+    "units": 0
    }
   ],
   "slug": "timon-snafu-noa-cromado",
@@ -6737,17 +6735,15 @@ window.ESCENA_PRODUCTS = [
   "spec": "Delanters · Rodamientos sellados · 36 Huecos ·  Eje 14mm",
   "price": 30000,
   "sku": "MZD-ONT-001",
-  "units": 2,
+  "units": 0,
   "colors": [
    {
     "label": "Verde",
-    "units": 1,
-    "price": 30000
+    "units": 0
    },
    {
     "label": "Azul",
-    "units": 1,
-    "price": 30000
+    "units": 0
    }
   ],
   "slug": "manzana-delantera-ontrail-nemesis-2",
@@ -11658,7 +11654,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Cromoly · Tubo superior 20.5\" · Cola 12.8\" · Negro",
   "price": 1790000,
   "sku": "CULT-HAVENS-GATE-ALEX-DULEBA-NEGRO",
-  "units": 1,
+  "units": 0,
   "imgs": [
    "assets/img/products/cult-havens-gate-alex-duleba-negro.jpg?v=1792523555864",
    "assets/img/products/cult-havens-gate-alex-duleba-negro-2.jpg?v=1792523555864",
@@ -11669,8 +11665,7 @@ window.ESCENA_PRODUCTS = [
   "sizes": [
    {
     "label": "20.75\"",
-    "units": 1,
-    "price": 1790000
+    "units": 0
    }
   ],
   "order": 20,
