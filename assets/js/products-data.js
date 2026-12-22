@@ -4131,11 +4131,11 @@ window.ESCENA_PRODUCTS = [
   "spec": "",
   "price": 410000,
   "sku": "TEN-FIC-002",
-  "units": 1,
+  "units": 0,
   "sizes": [
    {
     "label": "22mm",
-    "units": 1
+    "units": 0
    }
   ],
   "slug": "tenedor-fiction-shank-cromado",
