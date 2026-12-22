@@ -12678,5 +12678,16 @@ window.ESCENA_AUDIT = [
    "plato-odyssey-la-guardia-28t"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-22T22:47:34.432Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "2 productos editados",
+  "created": [],
+  "edited": [
+   "stem-s-m-enduro-gris",
+   "cana-s-m-enduro-40mm-negra"
+  ],
+  "deleted": []
  }
 ];
