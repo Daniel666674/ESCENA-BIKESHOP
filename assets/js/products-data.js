@@ -10412,11 +10412,11 @@ window.ESCENA_PRODUCTS = [
   "spec": "Carga superior · Alcance 40mm · Aluminio CNC",
   "price": 350000,
   "sku": "S&MENDURO40",
-  "units": 2,
+  "units": 0,
   "sizes": [
    {
     "label": "40mm",
-    "units": 2
+    "units": 0
    }
   ],
   "order": 110,
