@@ -12664,5 +12664,19 @@ window.ESCENA_AUDIT = [
    "manzana-delantera-ontrail-nemesis-2"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-22T22:16:35.162Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "5 productos editados",
+  "created": [],
+  "edited": [
+   "protector-delantero-brainstorm-nylon",
+   "protector-de-manzana-delantera-mutanty-inmortal",
+   "rin-alienation-vandal-negro",
+   "rin-alienation-skylark-negro",
+   "plato-odyssey-la-guardia-28t"
+  ],
+  "deleted": []
  }
 ];
