@@ -12689,5 +12689,15 @@ window.ESCENA_AUDIT = [
    "cana-s-m-enduro-40mm-negra"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-22T22:48:50.905Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto editado",
+  "created": [],
+  "edited": [
+   "tenedor-fiction-shank-cromado"
+  ],
+  "deleted": []
  }
 ];
