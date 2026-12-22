@@ -2738,7 +2738,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Material : Nylon/Plastico - Protector de manzana delantero",
   "price": 30000,
   "sku": "MZD-BRN-001",
-  "units": 4,
+  "units": 2,
   "imgFit": "cover",
   "slug": "protector-delantero-brainstorm-nylon",
   "img": "assets/img/products/protector-delantero-brainstorm-nylon-mv02lss05g05.jpg?v=1792523555864"
@@ -2854,13 +2854,12 @@ window.ESCENA_PRODUCTS = [
   "spec": "Rediseño completo de nuestro popular piñón MDS - Aluminio 7075 - Protección integral Interfaz",
   "price": 270000,
   "sku": "PLT-ODY-003",
-  "units": 2,
+  "units": 1,
   "imgFit": "cover",
   "sizes": [
    {
     "label": "28T",
-    "units": 2,
-    "price": 270000
+    "units": 1
    }
   ],
   "slug": "plato-odyssey-la-guardia-28t",
@@ -3722,7 +3721,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Cromo 4140 · Nylon reforzado · Negro - Frontguard - Peso: 1.9 Onzas",
   "price": 95000,
   "sku": "MZT-MUT-002",
-  "units": 2,
+  "units": 1,
   "imgFit": "cover",
   "slug": "protector-de-manzana-delantera-mutanty-inmortal",
   "order": 210,
@@ -3765,7 +3764,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "",
   "price": 380000,
   "sku": "RIN-ALI-002",
-  "units": 2,
+  "units": 1,
   "imgFit": "cover",
   "slug": "rin-alienation-vandal-negro",
   "order": 0,
@@ -3778,7 +3777,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "",
   "price": 380000,
   "sku": "RIN-ALI-001",
-  "units": 2,
+  "units": 1,
   "imgFit": "cover",
   "slug": "rin-alienation-skylark-negro",
   "order": 10,
