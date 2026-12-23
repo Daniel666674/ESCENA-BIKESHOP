@@ -548,13 +548,13 @@ window.ESCENA_PRODUCTS = [
   "spec": "",
   "price": 300000,
   "sku": "TMN-MUT-002",
-  "units": 2,
+  "units": 1,
   "tag": "Nuevo 🔥",
   "imgFit": "cover",
   "sizes": [
    {
     "label": "9.25",
-    "units": 1
+    "units": 0
    },
    {
     "label": "9.5”",
@@ -2536,12 +2536,11 @@ window.ESCENA_PRODUCTS = [
   "spec": "Material tratado Full cromo - color negro",
   "price": 490000,
   "sku": "TMN-ODY-001",
-  "units": 1,
+  "units": 0,
   "sizes": [
    {
     "label": "9.5\"",
-    "units": 1,
-    "price": 490000
+    "units": 0
    }
   ],
   "slug": "timon-odyssey-highway-negro",
