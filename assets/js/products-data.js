@@ -1628,7 +1628,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Material en Titanio tornillo para abrazadera que aporta estilo y durabilidad",
   "price": 25000,
   "sku": "TOR-TWI-008",
-  "units": 2,
+  "units": 0,
   "imgFit": "cover",
   "slug": "tornillo-de-marco-twin-en-titanio-dorado",
   "img": "assets/img/products/tornillo-de-marco-twin-en-titanio-dorado-mwqt2m1x9sxl.jpg?v=1795289598605"
@@ -1640,7 +1640,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Material en titanio tornillo para abrazadera que aporta estilo y durabilidad",
   "price": 25000,
   "sku": "TOR-TWI-009",
-  "units": 2,
+  "units": 0,
   "imgFit": "cover",
   "slug": "tornillo-de-marco-twin-en-titanio-negro",
   "img": "assets/img/products/tornillo-de-marco-twin-en-titanio-negro-mwqt2nwteg5o.jpg?v=1795289600495"
