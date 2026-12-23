@@ -9875,38 +9875,19 @@ window.ESCENA_PRODUCTS = [
   "spec": "Pivotal • Zebra",
   "price": 180000,
   "sku": "SLA",
-  "units": 4,
+  "units": 2,
   "imgs": [
    "assets/img/products/silla-pivotal-eighties-zebra.jpg?v=1792523555864",
    "assets/img/products/silla-pivotal-eighties-zebra-2.jpg?v=1792523555864",
-   "assets/img/products/silla-pivotal-eighties-zebra.jpg?v=1792523555864",
-   "assets/img/products/silla-pivotal-eighties-zebra-4.jpg?v=1792523555864",
-   "assets/img/products/silla-pivotal-eighties-zebra-4.jpg?v=1792523555864",
-   "assets/img/products/silla-pivotal-eighties-zebra-3.jpg?v=1792523555864"
+   "assets/img/products/silla-pivotal-eighties-zebra.jpg?v=1792523555864"
   ],
   "colors": [
    {
     "label": "Blanco/Negro",
     "units": 2
-   },
-   {
-    "label": "Morado/Negro",
-    "units": 2
    }
   ],
   "order": 140,
-  "imgColorMap": {
-   "Blanco/Negro": [
-    0,
-    1,
-    2
-   ],
-   "Morado/Negro": [
-    3,
-    4,
-    5
-   ]
-  },
   "img": "assets/img/products/silla-pivotal-eighties-zebra.jpg?v=1792523555864"
  },
  {
