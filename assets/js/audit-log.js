@@ -12699,5 +12699,16 @@ window.ESCENA_AUDIT = [
    "tenedor-fiction-shank-cromado"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-23T20:23:51.726Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "2 productos editados",
+  "created": [],
+  "edited": [
+   "timon-mutanty-warrior-negro",
+   "timon-odyssey-highway-negro"
+  ],
+  "deleted": []
  }
 ];
