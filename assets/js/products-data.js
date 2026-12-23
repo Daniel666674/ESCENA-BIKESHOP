@@ -1875,7 +1875,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Cámara de aire fabricada específicamente para neumáticos capacidad para llantas hasta 2.50\" valvula americana",
   "price": 13000,
   "sku": "PZA-OPT-002",
-  "units": 10,
+  "units": 30,
   "imgFit": "cover",
   "slug": "neumatico-optimus-20-x-2-50",
   "order": 100,
