@@ -12801,5 +12801,15 @@ window.ESCENA_AUDIT = [
    "cajas-de-centro-fiction-mid"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-23T21:50:08.396Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto nuevo, 1 foto subida",
+  "created": [
+   "cajas-de-centro-fiction-negra-mid-2"
+  ],
+  "edited": [],
+  "deleted": []
  }
 ];
