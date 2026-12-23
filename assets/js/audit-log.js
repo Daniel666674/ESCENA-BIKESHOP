@@ -12726,5 +12726,16 @@ window.ESCENA_AUDIT = [
    "grips-s-m-passero"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-23T20:34:36.514Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "2 productos editados",
+  "created": [],
+  "edited": [
+   "silla-pivotal-eighties-zebra",
+   "silla-pivotal-eighties-zebra-morado"
+  ],
+  "deleted": []
  }
 ];
