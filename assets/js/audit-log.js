@@ -12747,5 +12747,16 @@ window.ESCENA_AUDIT = [
    "tenedor-gw-destructor-tornasol"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-23T20:44:45.124Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "2 productos editados",
+  "created": [],
+  "edited": [
+   "tornillo-de-marco-twin-en-titanio-negro",
+   "tornillo-de-marco-twin-en-titanio-dorado"
+  ],
+  "deleted": []
  }
 ];
