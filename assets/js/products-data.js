@@ -1,5 +1,27 @@
 window.ESCENA_PRODUCTS = [
  {
+  "n": "Cajas de centro Fiction Cromada MID",
+  "brand": "Fiction",
+  "cat": "caja-centro",
+  "spec": "Rodamientos de alto rodaje e impacto Buje y tapas en aluminio",
+  "price": 65000,
+  "sku": "CJC-FIC-004",
+  "units": 5,
+  "imgFit": "cover",
+  "sizes": [
+   {
+    "label": "19mm",
+    "units": 5
+   },
+   {
+    "label": "22mm",
+    "units": 0
+   }
+  ],
+  "slug": "cajas-de-centro-fiction-cromada-mid",
+  "img": "assets/img/products/cajas-de-centro-fiction-cromada-mid-my0o41abgxz1.jpg?v=1798062710894"
+ },
+ {
   "n": "Cajas de centro Fiction Negra MID",
   "brand": "Fiction",
   "cat": "caja-centro",
