@@ -12758,5 +12758,16 @@ window.ESCENA_AUDIT = [
    "tornillo-de-marco-twin-en-titanio-dorado"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-23T20:46:12.836Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "2 productos editados",
+  "created": [],
+  "edited": [
+   "cajas-de-centro-optimus",
+   "rodamiento-espanol-19mm"
+  ],
+  "deleted": []
  }
 ];
