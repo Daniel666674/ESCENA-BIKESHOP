@@ -341,13 +341,12 @@ window.ESCENA_PRODUCTS = [
   "spec": "Centro Mid - Rodamiento sellado - 19mm",
   "price": 60000,
   "sku": "CJC-OPT-001",
-  "units": 2,
+  "units": 0,
   "imgFit": "cover",
   "sizes": [
    {
     "label": "19mm",
-    "units": 2,
-    "price": 60000
+    "units": 0
    }
   ],
   "slug": "cajas-de-centro-optimus",
@@ -4446,12 +4445,11 @@ window.ESCENA_PRODUCTS = [
   "spec": "Centro Español - rodamiento Sellado - 19mm",
   "price": 20000,
   "sku": "CJC-GEN-001",
-  "units": 0,
+  "units": 50,
   "sizes": [
    {
     "label": "19mm",
-    "units": 0,
-    "price": 20000
+    "units": 50
    }
   ],
   "imgFit": "cover",
