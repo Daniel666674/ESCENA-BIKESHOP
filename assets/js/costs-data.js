@@ -563,5 +563,6 @@ window.ESCENA_COSTS = {
  "kit-protector-rin-mutanty": 12000,
  "cajas-de-centro-fiction-mid": 52000,
  "cajas-de-centro-fiction-negra-mid": 52000,
- "cajas-de-centro-fiction-negra-mid-2": 52000
+ "cajas-de-centro-fiction-negra-mid-2": 52000,
+ "cajas-de-centro-fiction-cromada-mid": 52000
 };
