@@ -1,5 +1,26 @@
 window.ESCENA_PRODUCTS = [
  {
+  "n": "Cajas de Centro Fiction MID",
+  "brand": "Fiction",
+  "cat": "caja-centro",
+  "spec": "Rodamientos de alto rodaje e impacto Buje y tapas en aluminio",
+  "price": 65000,
+  "sku": "CJC-FIC-001",
+  "units": 5,
+  "sizes": [
+   {
+    "label": "19mm",
+    "units": 5
+   },
+   {
+    "label": "22mm",
+    "units": 0
+   }
+  ],
+  "slug": "cajas-de-centro-fiction-mid",
+  "img": "assets/img/products/cajas-de-centro-fiction-mid-my0nksbzoecr.jpg?v=1798061812452"
+ },
+ {
   "n": "Kit Protector Rin Mutanty",
   "brand": "Mutanty",
   "cat": "piezas",
