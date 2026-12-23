@@ -6945,7 +6945,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Goma · Extralargos XL 230mm · diseño mushroom",
   "price": 70000,
   "sku": "GRP-ODI-001",
-  "units": 5,
+  "units": 3,
   "slug": "grips-odi-xl-2",
   "img": "assets/img/products/grips-odi-xl-2-mt8xd8h9jcau.jpg?v=1792523555864"
  },
@@ -7864,7 +7864,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Goma · 163mm · 30mm ·Nylon Estilo tapón con logotipo Sharpie Shield Rojo/Amarillo/Verde",
   "price": 50000,
   "sku": "GRP-SNM-002",
-  "units": 5,
+  "units": 4,
   "imgs": [
    "assets/img/products/grips-s-m-passero-mxqc3vlsipu0.jpg?v=1797437887084",
    "assets/img/products/grips-s-m-passero-mxqc3xwsd3qv.jpg?v=1797437890153",
@@ -7886,7 +7886,7 @@ window.ESCENA_PRODUCTS = [
    },
    {
     "label": "Rojo",
-    "units": 2
+    "units": 1
    }
   ],
   "slug": "grips-s-m-passero",
@@ -7976,7 +7976,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "",
   "price": 45000,
   "sku": "GRP-STL-001",
-  "units": 6,
+  "units": 2,
   "imgs": [
    "assets/img/products/grips-stolen-kunfu.jpg?v=1792523555864",
    "assets/img/products/grips-stolen-kunfu-2.jpg?v=1792523555864",
@@ -7989,11 +7989,11 @@ window.ESCENA_PRODUCTS = [
    },
    {
     "label": "Cafe",
-    "units": 2
+    "units": 0
    },
    {
     "label": "Translucido",
-    "units": 2
+    "units": 0
    }
   ],
   "slug": "grips-stolen-kunfu",
@@ -11206,7 +11206,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Goma · 167mm · 32mm · Rojo/Amarillo/Verde",
   "price": 55000,
   "sku": "CULT-PUNOS-RASTA",
-  "units": 3,
+  "units": 0,
   "order": 10,
   "img": "assets/img/products/cult-punos-rasta.jpg?v=1792523555864"
  },
@@ -11314,7 +11314,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Goma · 149mm-155mm · patrón hongo ·",
   "price": 50000,
   "sku": "GRP-DMO-001",
-  "units": 4,
+  "units": 3,
   "order": 40,
   "imgs": [
    "assets/img/products/demolition-punos-rojo-negro.jpg?v=1792523555864",
@@ -11323,7 +11323,7 @@ window.ESCENA_PRODUCTS = [
   "colors": [
    {
     "label": "Rojo/Morado",
-    "units": 2
+    "units": 1
    },
    {
     "label": "Amarillo/Morado",
