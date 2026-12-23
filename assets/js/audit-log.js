@@ -12769,5 +12769,15 @@ window.ESCENA_AUDIT = [
    "rodamiento-espanol-19mm"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-23T20:47:22.612Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto editado",
+  "created": [],
+  "edited": [
+   "neumatico-optimus-20-x-2-50"
+  ],
+  "deleted": []
  }
 ];
