@@ -9731,22 +9731,19 @@ window.ESCENA_PRODUCTS = [
   "spec": "Material en Acero - Uña eje 14mm – Offset 25mm",
   "price": 86000,
   "sku": "TND",
-  "units": 12,
+  "units": 8,
   "colors": [
    {
     "label": "Tornasol",
-    "units": 4,
-    "price": 86000
+    "units": 4
    },
    {
     "label": "Negro",
-    "units": 4,
-    "price": 55000
+    "units": 0
    },
    {
     "label": "Cromado",
-    "units": 4,
-    "price": 55000
+    "units": 4
    }
   ],
   "imgs": [
@@ -9769,8 +9766,7 @@ window.ESCENA_PRODUCTS = [
   "sizes": [
    {
     "label": "Única",
-    "units": 12,
-    "price": 86000
+    "units": 8
    }
   ],
   "img": "assets/img/products/tenedor-gw-destructor-tornasol.jpg?v=1792523555864"
