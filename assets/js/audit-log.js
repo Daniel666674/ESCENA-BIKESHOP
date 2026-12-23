@@ -12811,5 +12811,15 @@ window.ESCENA_AUDIT = [
   ],
   "edited": [],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-23T21:52:04.690Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto nuevo, 1 foto subida",
+  "created": [
+   "cajas-de-centro-fiction-cromada-mid"
+  ],
+  "edited": [],
+  "deleted": []
  }
 ];
