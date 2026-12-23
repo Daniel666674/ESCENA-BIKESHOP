@@ -66,28 +66,6 @@ window.ESCENA_PRODUCTS = [
   "img": "assets/img/products/cajas-de-centro-fiction-negra-mid-2-my0o1n1epk4u.jpg?v=1798062599096"
  },
  {
-  "n": "Cajas de Centro Fiction Negra MID",
-  "brand": "Fiction",
-  "cat": "caja-centro",
-  "spec": "Rodamientos de alto rodaje e impacto Buje y tapas en aluminio",
-  "price": 65000,
-  "sku": "CJC-FIC-002",
-  "units": 5,
-  "imgFit": "cover",
-  "sizes": [
-   {
-    "label": "19mm",
-    "units": 5
-   },
-   {
-    "label": "22mm",
-    "units": 0
-   }
-  ],
-  "slug": "cajas-de-centro-fiction-negra-mid",
-  "img": "assets/img/products/cajas-de-centro-fiction-negra-mid-my0nvgd70tjz.jpg?v=1798062310525"
- },
- {
   "n": "Cajas de Centro Fiction Azul MID",
   "brand": "Fiction",
   "cat": "caja-centro",
