@@ -12737,5 +12737,15 @@ window.ESCENA_AUDIT = [
    "silla-pivotal-eighties-zebra-morado"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-23T20:35:39.601Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto editado",
+  "created": [],
+  "edited": [
+   "tenedor-gw-destructor-tornasol"
+  ],
+  "deleted": []
  }
 ];
