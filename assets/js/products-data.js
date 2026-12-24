@@ -646,7 +646,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "",
   "price": 300000,
   "sku": "TMN-MUT-002",
-  "units": 1,
+  "units": 0,
   "tag": "Nuevo 🔥",
   "imgFit": "cover",
   "sizes": [
@@ -656,7 +656,7 @@ window.ESCENA_PRODUCTS = [
    },
    {
     "label": "9.5”",
-    "units": 1
+    "units": 0
    }
   ],
   "slug": "timon-mutanty-warrior-negro",
