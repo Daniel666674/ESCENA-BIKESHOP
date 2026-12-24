@@ -12861,5 +12861,15 @@ window.ESCENA_AUDIT = [
    "odyssey-punos-negro-gris"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-24T00:22:17.620Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto editado",
+  "created": [],
+  "edited": [
+   "timon-mutanty-warrior-negro"
+  ],
+  "deleted": []
  }
 ];
