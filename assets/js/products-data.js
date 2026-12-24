@@ -11292,7 +11292,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Goma · Firma de Broc Raifor Logo Broc en los extremos Diseño acanalado cómodo Par Ends incluidos 160 mm de longitud",
   "price": 48000,
   "sku": "ODYSSEY-PUNOS-NEGRO-GRIS",
-  "units": 2,
+  "units": 0,
   "order": 50,
   "imgs": [
    "assets/img/products/odyssey-punos-negro-gris-3.jpg?v=1792523555864",
@@ -11310,7 +11310,7 @@ window.ESCENA_PRODUCTS = [
    },
    {
     "label": "Negro",
-    "units": 2
+    "units": 0
    }
   ],
   "imgColorMap": {
