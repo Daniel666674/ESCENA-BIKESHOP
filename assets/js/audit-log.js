@@ -12841,5 +12841,15 @@ window.ESCENA_AUDIT = [
   "deleted": [
    "cajas-de-centro-fiction-negra-mid"
   ]
+ },
+ {
+  "ts": "2026-12-24T00:07:28.861Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto nuevo, 1 foto subida",
+  "created": [
+   "tapa-valvula-tornasol-corona"
+  ],
+  "edited": [],
+  "deleted": []
  }
 ];
