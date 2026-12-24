@@ -12871,5 +12871,16 @@ window.ESCENA_AUDIT = [
    "timon-mutanty-warrior-negro"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-24T00:55:16.339Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "2 productos editados",
+  "created": [],
+  "edited": [
+   "pedales-odyssey-twist-pro",
+   "pedales-merritt-p1-negro"
+  ],
+  "deleted": []
  }
 ];
