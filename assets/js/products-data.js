@@ -3600,7 +3600,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "",
   "price": 85000,
   "sku": "PED-MER-002",
-  "units": 1,
+  "units": 2,
   "imgFit": "cover",
   "slug": "pedales-merritt-p1-negro",
   "order": 110,
@@ -5855,54 +5855,16 @@ window.ESCENA_PRODUCTS = [
   "img": "assets/img/products/trucks-koston-mtet939s1u36.jpg?v=1792523555864"
  },
  {
-  "n": "Pedales Odyssey Twist Pro",
+  "n": "Pedales Odyssey Twist Pro Negro",
   "brand": "Odyssey",
   "cat": "pedales",
   "spec": "Material Nylon -  una altura más delgada y más cóncavo",
   "price": 95000,
   "sku": "PED-ODY-003",
-  "units": 9,
-  "imgs": [
-   "assets/img/products/pedales-odyssey-twist-pro-mtc6h2h7p3j0.jpg?v=1792523555864",
-   "assets/img/products/pedales-odyssey-twist-pro-mtc6h463dvh1.jpg?v=1792523555864",
-   "assets/img/products/pedales-odyssey-twist-pro-mtc6h5e3bv8a.jpg?v=1792523555864",
-   "assets/img/products/pedales-odyssey-twist-pro-mtc6h6lr5f8x.jpg?v=1792523555864"
-  ],
-  "colors": [
-   {
-    "label": "Rosado",
-    "units": 2
-   },
-   {
-    "label": "Morado",
-    "units": 2
-   },
-   {
-    "label": "Negro/Morado",
-    "units": 0
-   },
-   {
-    "label": "Negro",
-    "units": 5
-   }
-  ],
+  "units": 1,
   "slug": "pedales-odyssey-twist-pro",
   "order": 20,
   "imgFit": "cover",
-  "imgColorMap": {
-   "Negro": [
-    0
-   ],
-   "Rosado": [
-    1
-   ],
-   "Morado": [
-    2
-   ],
-   "Negro/Morado": [
-    3
-   ]
-  },
   "img": "assets/img/products/pedales-odyssey-twist-pro-mtc6h2h7p3j0.jpg?v=1792523555864"
  },
  {
