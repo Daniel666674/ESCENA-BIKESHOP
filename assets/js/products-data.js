@@ -1,5 +1,17 @@
 window.ESCENA_PRODUCTS = [
  {
+  "n": "Tapa Valvula Tornasol Corona",
+  "brand": "",
+  "cat": "piezas",
+  "spec": "Diseñadas para vehículos y motocicletas compatibles - fabricación en aluminio liviano y resistente",
+  "price": 3000,
+  "sku": "PZA-GEN-008",
+  "units": 30,
+  "imgFit": "cover",
+  "slug": "tapa-valvula-tornasol-corona",
+  "img": "assets/img/products/tapa-valvula-tornasol-corona-my0syajnwtne.jpg?v=1798070840964"
+ },
+ {
   "n": "Cajas de Centro Fiction Roja MID",
   "brand": "Fiction",
   "cat": "caja-centro",
