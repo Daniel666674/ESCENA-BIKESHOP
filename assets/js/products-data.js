@@ -2331,14 +2331,14 @@ window.ESCENA_PRODUCTS = [
   "spec": "Bicicleta BMX Freestyle - Marco y Tenedor de Cromolio - Galapago Pivotal - Manzanas de Aluminio con Balineras Selladas - Centro MID con Balineras Selladas - Bielas Enterizas de Cromolio - Llantas Anchas de 20x2.35 - Diseño Atractivo y Funcional",
   "price": 890000,
   "sku": "BIC-PRO-004",
-  "units": 0,
+  "units": 1,
   "imgFit": "cover",
   "imgs": [
    "assets/img/products/bicicleta-profit-culver-roja-rin-20-mwbh5x3kdxgo.jpg?v=1794362605416",
    "assets/img/products/bicicleta-profit-culver-roja-rin-20-mwbh5ze0as7n.jpg?v=1794362607855"
   ],
   "slug": "bicicleta-profit-culver-roja-rin-20",
-  "order": 90,
+  "order": 70,
   "img": "assets/img/products/bicicleta-profit-culver-roja-rin-20-mwbh5x3kdxgo.jpg?v=1794362605416"
  },
  {
@@ -3056,10 +3056,10 @@ window.ESCENA_PRODUCTS = [
   "spec": "Cuadro ligero de aluminio 6061 - Nuevo tubo inferior reforzado - Geometría mejorada (tubo superior de 18”) - Parte trasera corta  Auriculares integrados - Mini puños CULT Dehart - Vástago de carga superior - Bielas en cromolio de 3 piezas y 140 mm - Pedales de nylon CULT - Eje de pedalier central sellado - Cadena CULT 410 - Cubo de cassette 9T - Llantas CULT Match - Piñón estilo Member de 25 dientes - 1 asiento acolchado con logo CULT - Neumático Innova de 2,40\" - 990 Freno en U - Peso: 21 LB",
   "price": 2000000,
   "sku": "BIC-CLT-001",
-  "units": 0,
+  "units": 1,
   "imgFit": "cover",
   "slug": "bicicleta-cult-juvenile-rin-18",
-  "order": 80,
+  "order": 90,
   "tag": "Nuevo 🔥",
   "img": "assets/img/products/bicicleta-cult-juvenile-rin-18-mun8jr0lp4y2.jpg?v=1792523555864"
  },
@@ -8310,7 +8310,7 @@ window.ESCENA_PRODUCTS = [
    "assets/img/products/bicicleta-profit-oxnard-negro-rojo-4.jpg?v=1792523555864"
   ],
   "slug": "bicicleta-profit-oxnard-negro-rojo",
-  "order": 60,
+  "order": 80,
   "img": "assets/img/products/bicicleta-profit-oxnard-negro-rojo.jpg?v=1792523555864"
  },
  {
@@ -8339,7 +8339,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Bicicleta de BMX Bicicleta Profit – Linea Optimus Marco medida 20.5″ – Cola 13.5″ Manubrio 8.9″ Acero Alta tensión Tenedor Full Cr-mo Frente y Caja Integrado Rodamientos Bielas Forjadas Acero Cassette Derecho 9T Balineras Selladas Manzana Delantera Balin Suelto Silla Pivotal Fat Llantas 2.35″ Incluye Freno Peso 12.8 Kgrs",
   "price": 890000,
   "sku": "BIC-PRO-001",
-  "units": 0,
+  "units": 1,
   "imgs": [
    "assets/img/products/bicicleta-profir-culver-bmx-gris-oscuro-2.jpg?v=1792523555864",
    "assets/img/products/bicicleta-profir-culver-bmx-gris-oscuro-muohdtf1rwhn.jpg?v=1792523555864",
@@ -8348,7 +8348,7 @@ window.ESCENA_PRODUCTS = [
    "assets/img/products/bicicleta-profir-culver-bmx-gris-oscuro-muohdzhmwn5t.jpg?v=1792523555864"
   ],
   "slug": "bicicleta-profir-culver-bmx-gris-oscuro",
-  "order": 70,
+  "order": 60,
   "img": "assets/img/products/bicicleta-profir-culver-bmx-gris-oscuro-2.jpg?v=1792523555864"
  },
  {
