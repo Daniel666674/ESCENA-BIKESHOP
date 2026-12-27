@@ -12882,5 +12882,18 @@ window.ESCENA_AUDIT = [
    "pedales-merritt-p1-negro"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-27T18:50:25.015Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "4 productos editados",
+  "created": [],
+  "edited": [
+   "bicicleta-profir-culver-bmx-gris-oscuro",
+   "bicicleta-cult-juvenile-rin-18",
+   "bicicleta-profit-culver-roja-rin-20",
+   "bicicleta-profit-oxnard-negro-rojo"
+  ],
+  "deleted": []
  }
 ];
