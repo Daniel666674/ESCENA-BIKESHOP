@@ -12915,5 +12915,42 @@ window.ESCENA_AUDIT = [
    "rodicanitobilleras-r2"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-28T20:59:00.119Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto nuevo, 26 productos editados, 2 fotos subidas",
+  "created": [
+   "casco-protec-plateado-full-cut-edicion-limitada"
+  ],
+  "edited": [
+   "casco-gw-ski-morado",
+   "casco-gw-ski-negro",
+   "casco-protec-classic-azul-mate",
+   "casco-protec-classic-aqua-mate",
+   "casco-protec-classic-gris",
+   "casco-protec-classic-negro-mate",
+   "casco-protec-classic-blanco",
+   "casco-protec-classic-negro-brillante",
+   "casco-protec-old-school-gris",
+   "casco-protec-old-school-blanco",
+   "casco-protec-old-school-negro",
+   "casco-tsg-evolution-morado",
+   "casco-tsg-evolution-verde",
+   "casco-tsg-evolution-rojo",
+   "casco-tsg-evolution-negro",
+   "casco-tsg-evolution-negro-mate",
+   "casco-gw-full-face-speed-negro",
+   "casco-gw-full-face-wasp-verde-amarillo-brillante",
+   "casco-gw-wasp-full-face-aqua-verde",
+   "casco-gw-wasp-full-face-morado-rosa",
+   "casco-gw-wasp-full-face-negro-gris",
+   "casco-gw-wasp-full-face",
+   "casco-protec-full-cut-negro",
+   "casco-protec-full-cut-blanco",
+   "casco-protec-fitbikeco-full-cut-blanco-mate",
+   "casco-protec-x-s-m"
+  ],
+  "deleted": []
  }
 ];
