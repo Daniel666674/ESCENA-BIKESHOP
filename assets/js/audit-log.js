@@ -12905,5 +12905,15 @@ window.ESCENA_AUDIT = [
    "tobilleras-estabilizadoras-valkiria"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-28T20:44:21.392Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto editado",
+  "created": [],
+  "edited": [
+   "rodicanitobilleras-r2"
+  ],
+  "deleted": []
  }
 ];
