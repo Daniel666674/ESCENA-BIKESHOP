@@ -9519,20 +9519,20 @@ window.ESCENA_PRODUCTS = [
   "spec": "Proteccion del tobillo, antiesguince y golpes, incluye el par",
   "price": 120000,
   "sku": "TOB-VAL-001",
-  "units": 12,
+  "units": 11,
   "slug": "tobilleras-estabilizadoras-valkiria",
   "sizes": [
    {
     "label": "S",
-    "units": 2
+    "units": 3
    },
    {
     "label": "M",
-    "units": 5
+    "units": 0
    },
    {
     "label": "L",
-    "units": 5
+    "units": 8
    }
   ],
   "order": 1350,
