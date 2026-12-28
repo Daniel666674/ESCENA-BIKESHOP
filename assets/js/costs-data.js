@@ -566,5 +566,6 @@ window.ESCENA_COSTS = {
  "cajas-de-centro-fiction-negra-mid-2": 52000,
  "cajas-de-centro-fiction-cromada-mid": 52000,
  "cajas-de-centro-fiction-roja-mid": 52000,
- "tapa-valvula-tornasol-corona": 2400
+ "tapa-valvula-tornasol-corona": 2400,
+ "casco-protec-plateado-full-cut-edicion-limitada": 296000
 };
