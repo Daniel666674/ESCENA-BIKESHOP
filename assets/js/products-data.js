@@ -1,5 +1,40 @@
 window.ESCENA_PRODUCTS = [
  {
+  "n": "Casco Protec Plateado Full Cut - EDICION LIMITADA",
+  "brand": "Protec",
+  "cat": "cascos",
+  "spec": "Fabricada con una robusta carcasa exterior de ABS de alto impacto combinada con un revestimiento de EPS para absorber los golpes y ofrecer una protección fiable para el día a día.",
+  "price": 370000,
+  "sku": "CAS-PRO-011",
+  "units": 2,
+  "imgFit": "cover",
+  "imgs": [
+   "assets/img/products/casco-protec-plateado-full-cut-edicion-limitada-my7rev6wml4j.jpg?v=1798491518560",
+   "assets/img/products/casco-protec-plateado-full-cut-edicion-limitada-my7rex5thqk9.jpg?v=1798491521138"
+  ],
+  "sizes": [
+   {
+    "label": "S",
+    "units": 0
+   },
+   {
+    "label": "M",
+    "units": 2
+   },
+   {
+    "label": "L",
+    "units": 0
+   },
+   {
+    "label": "XL",
+    "units": 0
+   }
+  ],
+  "slug": "casco-protec-plateado-full-cut-edicion-limitada",
+  "order": 10,
+  "img": "assets/img/products/casco-protec-plateado-full-cut-edicion-limitada-my7rev6wml4j.jpg?v=1798491518560"
+ },
+ {
   "n": "Tapa Valvula Tornasol Corona",
   "brand": "",
   "cat": "piezas",
@@ -167,7 +202,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-protec-classic-aqua-mate",
-  "order": 230,
+  "order": 240,
   "img": "assets/img/products/casco-protec-classic-aqua-mate-mxuykna1v6jo.jpg?v=1797717485334"
  },
  {
@@ -204,7 +239,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-protec-classic-azul-mate",
-  "order": 240,
+  "order": 250,
   "img": "assets/img/products/casco-protec-classic-azul-mate-mxuyal0pi67k.jpg?v=1797717016049"
  },
  {
@@ -239,7 +274,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-gw-wasp-full-face-negro-gris",
-  "order": 60,
+  "order": 70,
   "img": "assets/img/products/casco-gw-wasp-full-face-negro-gris-mxuwwczocf1g.jpg?v=1797714672517"
  },
  {
@@ -278,7 +313,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-gw-wasp-full-face-aqua-verde",
-  "order": 80,
+  "order": 90,
   "img": "assets/img/products/casco-gw-wasp-full-face-aqua-verde-mxuwwex1oy2e.jpg?v=1797714674412"
  },
  {
@@ -313,7 +348,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-gw-wasp-full-face-morado-rosa",
-  "order": 70,
+  "order": 80,
   "img": "assets/img/products/casco-gw-wasp-full-face-morado-rosa-mxuwwi1ry5xo.jpg?v=1797714678234"
  },
  {
@@ -348,7 +383,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-gw-full-face-wasp-verde-amarillo-brillante",
-  "order": 90,
+  "order": 100,
   "img": "assets/img/products/casco-gw-full-face-wasp-verde-amarillo-brillante-mxuwwjbu9wck.jpg?v=1797714680156"
  },
  {
@@ -383,7 +418,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-gw-full-face-speed-negro",
-  "order": 100,
+  "order": 110,
   "img": "assets/img/products/casco-gw-full-face-speed-negro-mxuwwkt86ani.jpg?v=1797714681848"
  },
  {
@@ -418,7 +453,7 @@ window.ESCENA_PRODUCTS = [
     "units": 1
    }
   ],
-  "order": 20,
+  "order": 30,
   "img": "assets/img/products/casco-protec-fitbikeco-full-cut-blanco-mate-mxqnly627ryp.jpg?v=1797457205251"
  },
  {
@@ -3125,7 +3160,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-gw-ski-negro",
-  "order": 250,
+  "order": 260,
   "img": "assets/img/products/casco-gw-ski-negro-mun7dbofg1tr.jpg?v=1792523555864"
  },
  {
@@ -3160,7 +3195,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-gw-ski-morado",
-  "order": 260,
+  "order": 270,
   "img": "assets/img/products/casco-gw-ski-morado-mun77n9rrz72.jpg?v=1792523555864"
  },
  {
@@ -3198,7 +3233,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-protec-x-s-m",
-  "order": 10,
+  "order": 20,
   "img": "assets/img/products/casco-protec-x-s-m-mun6wgwnxxir.jpg?v=1792523555864"
  },
  {
@@ -8898,7 +8933,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-gw-wasp-full-face",
-  "order": 50,
+  "order": 60,
   "img": "assets/img/products/casco-gw-wasp-full-face.jpg?v=1792523555864"
  },
  {
@@ -8936,7 +8971,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-protec-classic-negro-mate",
-  "order": 210,
+  "order": 220,
   "img": "assets/img/products/casco-protec-classic-negro-mate.jpg?v=1792523555864"
  },
  {
@@ -8974,7 +9009,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-protec-classic-gris",
-  "order": 220,
+  "order": 230,
   "img": "assets/img/products/casco-protec-classic-gris.jpg?v=1792523555864"
  },
  {
@@ -9012,7 +9047,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-protec-classic-blanco",
-  "order": 200,
+  "order": 210,
   "img": "assets/img/products/casco-protec-classic-blanco.jpg?v=1792523555864"
  },
  {
@@ -9054,7 +9089,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-protec-classic-negro-brillante",
-  "order": 190,
+  "order": 200,
   "img": "assets/img/products/casco-protec-classic-negro-brillante.jpg?v=1792523555864"
  },
  {
@@ -9084,7 +9119,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-protec-old-school-negro",
-  "order": 160,
+  "order": 170,
   "img": "assets/img/products/casco-protec-old-school-negro.jpg?v=1792523555864"
  },
  {
@@ -9114,7 +9149,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-protec-old-school-blanco",
-  "order": 170,
+  "order": 180,
   "img": "assets/img/products/casco-protec-old-school-blanco.jpg?v=1792523555864"
  },
  {
@@ -9144,7 +9179,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-protec-old-school-gris",
-  "order": 180,
+  "order": 190,
   "img": "assets/img/products/casco-protec-old-school-gris.jpg?v=1792523555864"
  },
  {
@@ -9181,7 +9216,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-protec-full-cut-blanco",
-  "order": 30,
+  "order": 40,
   "img": "assets/img/products/casco-protec-full-cut-blanco.jpg?v=1792523555864"
  },
  {
@@ -9218,7 +9253,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-protec-full-cut-negro",
-  "order": 40,
+  "order": 50,
   "img": "assets/img/products/casco-protec-full-cut-negro.jpg?v=1792523555864"
  },
  {
@@ -9274,7 +9309,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-tsg-evolution-negro-mate",
-  "order": 110,
+  "order": 120,
   "img": "assets/img/products/casco-tsg-evolution-negro-mate.jpg?v=1792523555864"
  },
  {
@@ -9302,7 +9337,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-tsg-evolution-negro",
-  "order": 120,
+  "order": 130,
   "img": "assets/img/products/casco-tsg-evolution-negro.jpg?v=1792523555864"
  },
  {
@@ -9328,7 +9363,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-tsg-evolution-rojo",
-  "order": 130,
+  "order": 140,
   "img": "assets/img/products/casco-tsg-evolution-rojo.jpg?v=1792523555864"
  },
  {
@@ -9356,7 +9391,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-tsg-evolution-verde",
-  "order": 140,
+  "order": 150,
   "img": "assets/img/products/casco-tsg-evolution-verde.jpg?v=1792523555864"
  },
  {
@@ -9384,7 +9419,7 @@ window.ESCENA_PRODUCTS = [
    }
   ],
   "slug": "casco-tsg-evolution-morado",
-  "order": 150,
+  "order": 160,
   "img": "assets/img/products/casco-tsg-evolution-morado.jpg?v=1792523555864"
  },
  {
