@@ -12895,5 +12895,15 @@ window.ESCENA_AUDIT = [
    "bicicleta-profit-oxnard-negro-rojo"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-28T20:37:42.671Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto editado",
+  "created": [],
+  "edited": [
+   "tobilleras-estabilizadoras-valkiria"
+  ],
+  "deleted": []
  }
 ];
