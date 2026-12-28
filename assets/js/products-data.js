@@ -9571,7 +9571,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Diseño comodo para proteger rodilla, canilla y tobillo Proteccion 4 laminas",
   "price": 160000,
   "sku": "RCT-R2P-001",
-  "units": 36,
+  "units": 21,
   "slug": "rodicanitobilleras-r2",
   "sizes": [
    {
@@ -9584,11 +9584,11 @@ window.ESCENA_PRODUCTS = [
    },
    {
     "label": "M",
-    "units": 10
+    "units": 1
    },
    {
     "label": "L",
-    "units": 10
+    "units": 4
    }
   ],
   "order": 1190,
