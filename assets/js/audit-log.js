@@ -12952,5 +12952,15 @@ window.ESCENA_AUDIT = [
    "casco-protec-x-s-m"
   ],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-29T19:04:46.172Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "1 producto nuevo, 1 foto subida",
+  "created": [
+   "rodilleras-triple-888-exoskin-negra"
+  ],
+  "edited": [],
+  "deleted": []
  }
 ];
