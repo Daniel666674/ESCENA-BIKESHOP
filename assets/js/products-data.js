@@ -1,5 +1,27 @@
 window.ESCENA_PRODUCTS = [
  {
+  "n": "Rodilleras Triple 888 Exoskin Negra",
+  "brand": "Triple 888",
+  "cat": "rodilleras",
+  "spec": "Ligeras, contorneadas y resistentes al paso del tiempo. Muy cómodas para flexionar la rodilla y protegerlas. Acolchado de espuma 8-link ™ Cubierta exterior de Kevlar® 6 bolsillos acolchados en áreas claves de impacto Forro interior de felpa, mayor comodidad y absorción del sudor Corras de Velcro para ajuste personalizable Cuerpo contorneado Talla M 36 a 40cm, Talla L 40 a 44cm",
+  "price": 230000,
+  "sku": "ROD-TRI-001",
+  "units": 2,
+  "imgFit": "cover",
+  "sizes": [
+   {
+    "label": "M",
+    "units": 1
+   },
+   {
+    "label": "L",
+    "units": 1
+   }
+  ],
+  "slug": "rodilleras-triple-888-exoskin-negra",
+  "img": "assets/img/products/rodilleras-triple-888-exoskin-negra-my92roqibe77.jpg?v=1798571058814"
+ },
+ {
   "n": "Casco Protec Plateado Full Cut - EDICION LIMITADA",
   "brand": "Protec",
   "cat": "cascos",
