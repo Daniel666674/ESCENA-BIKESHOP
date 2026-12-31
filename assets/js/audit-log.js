@@ -12962,5 +12962,16 @@ window.ESCENA_AUDIT = [
   ],
   "edited": [],
   "deleted": []
+ },
+ {
+  "ts": "2026-12-31T03:24:25.395Z",
+  "actor": "ivan.escena@gmail.com",
+  "summary": "2 productos editados",
+  "created": [],
+  "edited": [
+   "bicicleta-fitbikeco-misfit-gloss-negro-rin-16",
+   "rodilleras-community-venom-pro"
+  ],
+  "deleted": []
  }
 ];
