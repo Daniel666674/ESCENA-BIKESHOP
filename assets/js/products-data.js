@@ -2419,7 +2419,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Biciceta de BMX Freestyle MISFIT 16″  TAMAÑO TT: 16,25”  CUADRO: Tubos superior e inferior de acero al cromo-molibdeno  GEOMETRÍA: 16  AURICULARES: Integrados con orificios para giroscopio integrados  BB: Sellado central  BARRAS: 2 piezas de 7” x 24”  HORQUILLA: Nueva horquilla de dirección de cromo-molibdeno con desplazamiento de 31 mm  STEM: Mini carga superior  ASIENTO: Combinación integrada más plana y acolchada de 25,4 mm  BIELAS: Tubulares de cromo-molibdeno de 127 mm  PIÑÓN: Fit Bite 24T  PEDALES: Plataforma de nailon de 9/16”  RUEDA DELANTERA: 20H más ancha, de pared simple con buje sin sellar.  RUEDA TRASERA: 20 radios más anchos, de pared simple, con cassette sellado de 9 dientes.  NEUMÁTICOS: COMPATIBLES CON NEUMÁTICOS OEM DE 2,25”  FRENOS: Freno en U con muelles de baja tensión, palanca de corto alcance, cable lineal.  MISC: Tuercas de eje trasero de 17 mm",
   "price": 2200000,
   "sku": "BIC-FIT-004",
-  "units": 1,
+  "units": 0,
   "tag": "Nuevo 🔥",
   "imgFit": "cover",
   "imgs": [
@@ -9542,7 +9542,7 @@ window.ESCENA_PRODUCTS = [
   "spec": "Protector externo 3D super flexible Protector interno visco elástico Lycra 100% poliéster – antibacterial Resorte siliconado interno para mayor ajuste Neopreno Protectores laterales en visco elástico Certificación europea Tecnología alemana",
   "price": 290000,
   "sku": "ROD-290-001",
-  "units": 3,
+  "units": 1,
   "imgs": [
    "assets/img/products/rodilleras-community-venom-pro.jpg?v=1792523555864",
    "assets/img/products/rodilleras-community-venom-pro-2.jpg?v=1792523555864"
@@ -9550,7 +9550,7 @@ window.ESCENA_PRODUCTS = [
   "sizes": [
    {
     "label": "XS",
-    "units": 1
+    "units": 0
    },
    {
     "label": "S",
@@ -9558,7 +9558,7 @@ window.ESCENA_PRODUCTS = [
    },
    {
     "label": "M",
-    "units": 2
+    "units": 1
    },
    {
     "label": "L",
